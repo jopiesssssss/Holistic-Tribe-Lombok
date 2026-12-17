@@ -5,6 +5,7 @@
   const ashtari={name:'Ashtari Yoga & Retreat',address:'Ashtari Estate, Road to Mawun, Prabu, Kuta',point:[-8.8828506,116.2644069]};
   const zora={name:'Zora Yoga',address:'Upstairs at Kenza, Jl. Raya Kuta No. 5, Kuta',point:[-8.8912876,116.2766751]};
   const venues={
+    "Holiday Resort Lombok, Mangsit":{"name": "Holiday Resort Lombok", "address": "Jl. Raya Senggigi, Mangsit, West Lombok 83355", "point": [-8.4748126, 116.0383088], "map": "https://www.google.com/maps/search/?api=1&query=Holiday+Resort+Lombok%2C+Jl.+Raya+Senggigi%2C+Mangsit%2C+West+Lombok+83355%2C+Indonesia"},
     'Anema Resort, Sire Beach':{name:'Anema Wellness & Resort Gili Lombok',address:'Jl. Pantai Sira, Sigar Penjalin, Tanjung, North Lombok 83352',point:[-8.368766,116.114601],map:'https://www.google.com/maps/search/?api=1&query=Anema+Wellness+%26+Resort+Gili+Lombok%2C+Sigar+Penjalin'},
     'Namaha Yoga & Pilates by Indra, Mataram':{name:'Namaha Yoga & Pilates by Indra',address:'Jl. Ayodya Gading No. 3, Pagesangan Timur, Mataram',point:[-8.5964107,116.1121312]},
     'Flowers & Fire Yoga Garden, Gili Air':{name:'Flowers & Fire Yoga Garden',address:'Jl. Mojo, Gili Air',point:[-8.3598691,116.0837415],map:'https://maps.app.goo.gl/WtP6xgwXLHemonoi7'},

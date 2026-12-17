@@ -3061,5 +3061,1112 @@
         "https://www.hotelsekitar.com/hotel/1134147"
       ]
     }
+  },
+  {
+    "id": 44,
+    "name": "Holiday Resort Lombok",
+    "slug": "holiday-resort-lombok",
+    "url": "/facilitators/holiday-resort-lombok/",
+    "logoText": "HR",
+    "region": "Mangsit",
+    "area": "senggigi",
+    "location": "Jl. Raya Senggigi, Mangsit, West Lombok 83355",
+    "lat": -8.4748126,
+    "lng": 116.0383088,
+    "description": "Join the Tuesday yoga class on the lawn by the sea, even if you’re staying elsewhere.",
+    "profileLead": "Join the Tuesday yoga class on the lawn by the sea, even if you’re staying elsewhere.",
+    "about": "Mandalika Spa runs an all-levels class every Tuesday from 17:00 to 18:00. A mat is included in the IDR 50,000 fee. Register online, wait for the team to confirm your place and pay when you arrive. The free Friday morning class is reserved for resort guests.",
+    "overview": "Mandalika Spa runs an all-levels class every Tuesday from 17:00 to 18:00. A mat is included in the IDR 50,000 fee. Register online, wait for the team to confirm your place and pay when you arrive. The free Friday morning class is reserved for resort guests. The spa also offers reflexology, warm stone massage and a Javanese lulur scrub. A 50-minute Balinese massage is listed at IDR 380,000. Book treatments separately.",
+    "availabilityNote": "Online sign-up closes at 16:00 on Tuesday. Choose “I’m visiting” if you don’t have a room at the resort.",
+    "categories": [
+      "Yoga",
+      "Massage"
+    ],
+    "offerings": [
+      "Public yoga",
+      "Reflexology",
+      "Balinese massage",
+      "Lulur"
+    ],
+    "links": {
+      "website": "https://holidayresortlombok.com/news/yoga-in-senggigi-mandalika-spa",
+      "booking": "https://holidayresortlombok.com/spa/yoga",
+      "instagram": "https://www.instagram.com/holidayresort.lombok/",
+      "facebook": "https://www.facebook.com/holidayresortlombok",
+      "whatsapp": "https://wa.me/6287897418284",
+      "email": "info@holidayresortlombok.com",
+      "phone": "+6287897418284",
+      "map": "https://www.google.com/maps/search/?api=1&query=Holiday+Resort+Lombok%2C+Jl.+Raya+Senggigi%2C+Mangsit%2C+West+Lombok+83355%2C+Indonesia"
+    },
+    "website": "https://holidayresortlombok.com/news/yoga-in-senggigi-mandalika-spa",
+    "actionLabel": "Join Tuesday yoga",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://holidayresortlombok.com/news/yoga-in-senggigi-mandalika-spa",
+        "https://holidayresortlombok.com/spa/yoga",
+        "https://holidayresortlombok.com/id/contact",
+        "https://www.google.com/maps/search/?api=1&query=Holiday+Resort+Lombok%2C+Jl.+Raya+Senggigi%2C+Mangsit%2C+West+Lombok+83355%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "name": "Qunci Villas",
+    "slug": "qunci-villas-mangsit",
+    "url": "/facilitators/qunci-villas-mangsit/",
+    "logoText": "QV",
+    "region": "Mangsit",
+    "area": "senggigi",
+    "location": "Jl. Raya Mangsit, Senggigi, West Lombok 83355",
+    "lat": -8.4783032,
+    "lng": 116.0383706,
+    "description": "Practise on a beachfront deck or visit Qamboja Spa for a massage, steam or hydrotherapy session.",
+    "profileLead": "Practise on a beachfront deck or visit Qamboja Spa for a massage, steam or hydrotherapy session.",
+    "about": "Qunci holds yoga sessions on a shaded wooden deck overlooking the Lombok Strait. The guest programme includes guided meditation. A shared sound bath is part of the couples programme, alongside partner yoga and massage.",
+    "overview": "Qunci holds yoga sessions on a shaded wooden deck overlooking the Lombok Strait. The guest programme includes guided meditation. A shared sound bath is part of the couples programme, alongside partner yoga and massage. The spa takes outside bookings when there is space. Treatments draw on Sasak traditions, and the menu includes individual and couples massages. Spa hours are 08:00 to 21:00.",
+    "availabilityNote": "Staying elsewhere? You can book a spa treatment. Ask separately about access to yoga, the morning start time and any fees.",
+    "categories": [
+      "Yoga",
+      "Massage",
+      "Meditation",
+      "Sound healing"
+    ],
+    "offerings": [
+      "Beach yoga",
+      "Meditation",
+      "Qamboja Spa",
+      "Couples sound bath"
+    ],
+    "links": {
+      "website": "https://quncivillas.com/en/spa-and-wellness",
+      "booking": "https://quncivillas.com/en/spa-and-wellness",
+      "instagram": "https://www.instagram.com/quncivillas/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6282235346150",
+      "email": "stay@quncivillas.com",
+      "phone": "+6282235346150",
+      "map": "https://www.google.com/maps/search/?api=1&query=Qunci+Villas%2C+Jl.+Raya+Mangsit%2C+Senggigi%2C+West+Lombok+83355%2C+Indonesia"
+    },
+    "website": "https://quncivillas.com/en/spa-and-wellness",
+    "actionLabel": "Explore Qamboja Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://quncivillas.com/en/spa-and-wellness",
+        "https://quncivillas.com/en/spa-and-wellness/wellness-yoga-senggigi",
+        "https://www.coordinatesfinder.com/coordinates/1703975-qunci-villas"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "name": "Kalandara Resort",
+    "slug": "kalandara-resort-mangsit",
+    "url": "/facilitators/kalandara-resort-mangsit/",
+    "logoText": "KA",
+    "region": "Mangsit",
+    "area": "senggigi",
+    "location": "Jl. Raya Senggigi, Mangsit, Batu Layar, West Lombok 83355",
+    "lat": -8.4712381,
+    "lng": 116.0379232,
+    "description": "Aluna Spa welcomes day visitors for massage, aromatherapy and facials in Mangsit.",
+    "profileLead": "Aluna Spa welcomes day visitors for massage, aromatherapy and facials in Mangsit.",
+    "about": "Treatments at Kalandara draw on Balinese and Lombok traditions. A visit starts with a lemongrass drink and ends with ginger tea and handmade cookies. The resort publishes a separate treatment menu so you can choose before you arrive.",
+    "overview": "Treatments at Kalandara draw on Balinese and Lombok traditions. A visit starts with a lemongrass drink and ends with ginger tea and handmade cookies. The resort publishes a separate treatment menu so you can choose before you arrive. Aluna is open daily from 08:00 to 20:00. For an hour-long treatment the last start is 19:00. Allow time for the journey along the coast from Senggigi.",
+    "availabilityNote": "Ask for Aluna Spa when you book. Check the cancellation terms if you’re arranging treatments for a group.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Massage",
+      "Aromatherapy",
+      "Facials"
+    ],
+    "links": {
+      "website": "https://www.kalandararesort.com/aluna-spa.html",
+      "booking": "https://www.kalandararesort.com/aluna-spa.html",
+      "instagram": "https://www.instagram.com/kalandararesort/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "reservation@kalandararesort.com",
+      "phone": "+62811107654",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kalandara+Resort%2C+Jl.+Raya+Senggigi%2C+Mangsit%2C+Batu+Layar%2C+West+Lombok+83355%2C+Indonesia"
+    },
+    "website": "https://www.kalandararesort.com/aluna-spa.html",
+    "actionLabel": "Explore Aluna Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.kalandararesort.com/aluna-spa.html",
+        "https://drive.google.com/file/d/1rKuBgWkS1623iFLhLdxFdMnclaj5pIIp/view?usp=sharing",
+        "https://www.kalandararesort.com/contact-us.html",
+        "https://www.google.com/maps/search/?api=1&query=Kalandara+Resort%2C+Jl.+Raya+Senggigi%2C+Mangsit%2C+Batu+Layar%2C+West+Lombok+83355%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "name": "The Sira, Lombok",
+    "slug": "the-sira-lombok",
+    "url": "/facilitators/the-sira-lombok/",
+    "logoText": "TS",
+    "region": "Sire Beach",
+    "area": "north",
+    "location": "Dusun Sira Barat, Sigar Penjalin, Tanjung, North Lombok 83352",
+    "lat": -8.36354,
+    "lng": 116.10007,
+    "description": "The Sira pairs guided meditation with sound at a waterfall in the hills of North Lombok.",
+    "profileLead": "The Sira pairs guided meditation with sound at a waterfall in the hills of North Lombok.",
+    "about": "The Cascade Ritual takes place at Gangga waterfall. A facilitator leads a meditation and a sound session beside the water, followed by a private breakfast. The map below shows the resort on the Sire peninsula. Arrange the meeting point for the waterfall trip directly with the team.",
+    "overview": "The Cascade Ritual takes place at Gangga waterfall. A facilitator leads a meditation and a sound session beside the water, followed by a private breakfast. The map below shows the resort on the Sire peninsula. Arrange the meeting point for the waterfall trip directly with the team. In The Alchemy of Aroma, you explore botanical essences and blend a personal fragrance to take home. For a treatment at the resort itself, ask about massage at The Spa.",
+    "availabilityNote": "Check which experiences are available to outside visitors. For Gangga, ask about transport, walking distance and the departure time.",
+    "categories": [
+      "Meditation",
+      "Sound healing",
+      "Massage"
+    ],
+    "offerings": [
+      "Guided meditation",
+      "Sound therapy",
+      "Aromatherapy",
+      "Spa treatments"
+    ],
+    "links": {
+      "website": "https://www.marriott.com/en-us/hotels/loplc-the-sira-a-luxury-collection-resort-and-spa-lombok/experiences/",
+      "booking": "https://www.marriott.com/en-us/hotels/loplc-the-sira-a-luxury-collection-resort-and-spa-lombok/experiences/",
+      "instagram": "https://www.instagram.com/thesiralombok/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "lc.loplc.reservation@luxurycollection.com",
+      "phone": "+623707525555",
+      "map": "https://www.google.com/maps/search/?api=1&query=The+Sira%2C+Lombok%2C+Dusun+Sira+Barat%2C+Sigar+Penjalin%2C+Tanjung%2C+North+Lombok+83352%2C+Indonesia"
+    },
+    "website": "https://www.marriott.com/en-us/hotels/loplc-the-sira-a-luxury-collection-resort-and-spa-lombok/experiences/",
+    "actionLabel": "See resort experiences",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/loplc-the-sira-a-luxury-collection-resort-and-spa-lombok/experiences/",
+        "https://www.marriott.com/en-us/hotels/loplc-the-sira-a-luxury-collection-resort-and-spa-lombok/overview/",
+        "https://www.gujjutours.com/en/hotels/tanjung-86440/the-sira-a-luxury-collection-resort-and-spa-lombok-170440"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "name": "Tunak Resort",
+    "slug": "tunak-resort-gunung-tunak",
+    "url": "/facilitators/tunak-resort-gunung-tunak/",
+    "logoText": "TR",
+    "region": "Gunung Tunak",
+    "area": "tunak",
+    "location": "Jl. Mertak Gunung Tunak, Mertak, Pujut, Central Lombok 83573",
+    "lat": -8.9387942,
+    "lng": 116.3710111,
+    "description": "Explore yoga by the forest or the ocean at a resort inside the Gunung Tunak nature reserve.",
+    "profileLead": "Explore yoga by the forest or the ocean at a resort inside the Gunung Tunak nature reserve.",
+    "about": "Tunak describes yoga for newcomers and experienced practitioners. The location can vary, so ask the team which space is being used and whether a single session is available on your travel dates.",
+    "overview": "Tunak describes yoga for newcomers and experienced practitioners. The location can vary, so ask the team which space is being used and whether a single session is available on your travel dates. Yoga retreats follow a separate programme. Ask for the next dates and what the stay includes. Mayura Wellness Spa offers massage treatments if you prefer a shorter visit.",
+    "availabilityNote": "Confirm your booking before entering the reserve. Ask about day access, transport and any entrance fee.",
+    "categories": [
+      "Yoga",
+      "Retreats",
+      "Massage"
+    ],
+    "offerings": [
+      "Yoga sessions",
+      "Yoga retreats",
+      "Mayura Wellness Spa"
+    ],
+    "links": {
+      "website": "https://tunakresort.com/wellbeing/",
+      "booking": "https://tunakresort.com/wellbeing/",
+      "instagram": "https://www.instagram.com/tunakresort/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6281545189990",
+      "email": "connect@tunakresort.com",
+      "phone": "+6281545189990",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tunak+Resort%2C+Jl.+Mertak+Gunung+Tunak%2C+Mertak%2C+Pujut%2C+Central+Lombok+83573%2C+Indonesia"
+    },
+    "website": "https://tunakresort.com/wellbeing/",
+    "actionLabel": "Explore yoga and retreats",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://tunakresort.com/wellbeing/",
+        "https://tunakresort.com/experiences/",
+        "https://www.tunakresort.com/contact-us/",
+        "https://mapy.com/en/?id=1275024904&source=osm"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "name": "The Oberoi Beach Resort, Lombok",
+    "slug": "oberoi-beach-resort-lombok",
+    "url": "/facilitators/oberoi-beach-resort-lombok/",
+    "logoText": "OB",
+    "region": "Medana Bay",
+    "area": "north",
+    "location": "Medana Beach, Tanjung, North Lombok 83352",
+    "lat": -8.36297,
+    "lng": 116.12245,
+    "description": "Book a session built around yoga postures and breathing or explore the massage menu at Medana Beach.",
+    "profileLead": "Book a session built around yoga postures and breathing or explore the massage menu at Medana Beach.",
+    "about": "The Oberoi calls its practice Yoga Stretch & Daily Reflections. You can ask an instructor to adapt a private class to your experience, whether you are new to yoga or already have a routine.",
+    "overview": "The Oberoi calls its practice Yoga Stretch & Daily Reflections. You can ask an instructor to adapt a private class to your experience, whether you are new to yoga or already have a routine. The menu includes Balinese and Western massage as well as a collection inspired by Indian traditions. The latter starts with a footbath using neem leaves. Ask which treatments can be booked individually.",
+    "availabilityNote": "Contact the concierge about access without a stay, the price for one or two people and the exact meeting point.",
+    "categories": [
+      "Yoga",
+      "Massage"
+    ],
+    "offerings": [
+      "Private yoga",
+      "Breath awareness",
+      "Balinese massage",
+      "Body treatments"
+    ],
+    "links": {
+      "website": "https://www.oberoihotels.com/hotels-in-lombok/wellness/",
+      "booking": "https://www.oberoihotels.com/hotels-in-lombok/wellness/",
+      "instagram": "https://www.instagram.com/theoberoibeachresortlombok/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "concierge.toli@oberoihotels.com",
+      "phone": "+623706138444",
+      "map": "https://www.google.com/maps/search/?api=1&query=The+Oberoi+Beach+Resort%2C+Lombok%2C+Medana+Beach%2C+Tanjung%2C+North+Lombok+83352%2C+Indonesia"
+    },
+    "website": "https://www.oberoihotels.com/hotels-in-lombok/wellness/",
+    "actionLabel": "See yoga and spa options",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.oberoihotels.com/hotels-in-lombok/wellness/",
+        "https://www.oberoihotels.com/hotels-in-lombok/contact-us/",
+        "https://www.gujjutours.com/en/hotels/tanjung-86440/the-oberoi-beach-resort-lombok-703223"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "name": "Segara Lombok",
+    "slug": "segara-lombok-serangan",
+    "url": "/facilitators/segara-lombok-serangan/",
+    "logoText": "SL",
+    "region": "Serangan Beach",
+    "area": "selong-belanak",
+    "location": "Pantai Serangan, Selong Belanak, Central Lombok 83572",
+    "lat": -8.8682144,
+    "lng": 116.1401408,
+    "description": "Segara lists yoga and meditation on the south coast near Selong Belanak.",
+    "profileLead": "Segara lists yoga and meditation on the south coast near Selong Belanak.",
+    "about": "The resort’s wellness programme includes time for yoga, meditation and quiet reflection by the shore. If you have a particular day in mind, ask the team which sessions are led by a teacher and whether you can join for a single visit.",
+    "overview": "The resort’s wellness programme includes time for yoga, meditation and quiet reflection by the shore. If you have a particular day in mind, ask the team which sessions are led by a teacher and whether you can join for a single visit. Visiting teachers also use Segara as a retreat venue. Check the organiser on your event page before booking. A retreat package can have different prices and registration arrangements from a class arranged by the resort.",
+    "availabilityNote": "Use the Serangan Beach location for directions. Confirm the facilitator, meeting point and whether accommodation is required.",
+    "categories": [
+      "Yoga",
+      "Meditation",
+      "Retreats"
+    ],
+    "offerings": [
+      "Yoga",
+      "Meditation",
+      "Retreat venue"
+    ],
+    "links": {
+      "website": "https://segaralombok.com/lombok-activities/",
+      "booking": "https://segaralombok.com/lombok-activities/",
+      "instagram": "https://www.instagram.com/segaralombok/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6282340963101",
+      "email": "contact@segaralombok.com",
+      "phone": "+6282340963101",
+      "map": "https://www.google.com/maps/search/?api=1&query=Segara+Lombok%2C+Pantai+Serangan%2C+Selong+Belanak%2C+Central+Lombok+83572%2C+Indonesia"
+    },
+    "website": "https://segaralombok.com/lombok-activities/",
+    "actionLabel": "See wellness activities",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://segaralombok.com/lombok-activities/",
+        "https://segaralombok.com/contact/",
+        "https://www.google.com/maps/search/?api=1&query=Segara+Lombok%2C+Pantai+Serangan%2C+Selong+Belanak%2C+Central+Lombok+83572%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "name": "Seven Secrets Resort Lombok",
+    "slug": "seven-secrets-resort-nipah",
+    "url": "/facilitators/seven-secrets-resort-nipah/",
+    "logoText": "SS",
+    "region": "Nipah Bay",
+    "area": "north",
+    "location": "Jl. Raya Pemenang KM 10, Malaka, Pemenang, North Lombok 83352",
+    "lat": -8.4280233,
+    "lng": 116.0476837,
+    "description": "Seven Secrets combines aromatic foot rituals, massage and body wraps on the northwest coast.",
+    "profileLead": "Seven Secrets combines aromatic foot rituals, massage and body wraps on the northwest coast.",
+    "about": "The Aloe Avocado ritual starts with rosella tea and an aromatic foot treatment. The therapist then applies an avocado and aloe body mask, wraps the body and finishes the visit with ginger tea.",
+    "overview": "The Aloe Avocado ritual starts with rosella tea and an aromatic foot treatment. The therapist then applies an avocado and aloe body mask, wraps the body and finishes the visit with ginger tea. The spa is open from 10:00 to 22:00. Contact the spa directly to choose a treatment and duration. The resort also offers a separate menu for younger guests with its own age and supervision requirements.",
+    "availabilityNote": "Advance booking is recommended. Ask the spa whether your chosen treatment is available without an overnight stay.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Spa rituals",
+      "Body wraps",
+      "Foot rituals",
+      "Massage"
+    ],
+    "links": {
+      "website": "https://sevensecretsresorts.com/spa",
+      "booking": "https://sevensecretsresorts.com/spa",
+      "instagram": "https://www.instagram.com/sevensecretslombok/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6281237532662",
+      "email": "spa@sevensecretsresorts.com",
+      "phone": "+6281237532662",
+      "map": "https://www.google.com/maps/search/?api=1&query=Seven+Secrets+Resort+Lombok%2C+Jl.+Raya+Pemenang+KM+10%2C+Malaka%2C+Pemenang%2C+North+Lombok+83352%2C+Indonesia"
+    },
+    "website": "https://sevensecretsresorts.com/spa",
+    "actionLabel": "View the spa collection",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://sevensecretsresorts.com/spa",
+        "https://www.sevensecretsresorts.com/m/contact",
+        "https://www.google.com/maps/search/?api=1&query=Seven+Secrets+Resort+Lombok%2C+Jl.+Raya+Pemenang+KM+10%2C+Malaka%2C+Pemenang%2C+North+Lombok+83352%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "name": "Sudamala Resort, Senggigi",
+    "slug": "sudamala-senggigi",
+    "url": "/facilitators/sudamala-senggigi/",
+    "logoText": "SU",
+    "region": "Mangsit",
+    "area": "senggigi",
+    "location": "Jl. Raya Mangsit, Batu Layar, Senggigi, West Lombok 83355",
+    "lat": -8.47941,
+    "lng": 116.038,
+    "description": "Choose a massage with shells or a 90-minute papaya ritual on the Mangsit coast.",
+    "profileLead": "Choose a massage with shells or a 90-minute papaya ritual on the Mangsit coast.",
+    "about": "The signature session begins with a papaya oil massage, followed by a scrub and a lotion made with papaya. For a different feel, ask how the therapist uses shells in the Sea Shell Massage.",
+    "overview": "The signature session begins with a papaya oil massage, followed by a scrub and a lotion made with papaya. For a different feel, ask how the therapist uses shells in the Sea Shell Massage. The Exotic Latte Ritual brings together a coffee scrub, a bath and a Balinese massage in one appointment. Check the duration and current price before booking.",
+    "availabilityNote": "Specify the Senggigi location when contacting Sudamala. Ask whether day visitors can book and where to check in.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Sudajiva Spa",
+      "Shell massage",
+      "Balinese massage",
+      "Body scrubs"
+    ],
+    "links": {
+      "website": "https://www.sudamalaresorts.com/experience/senggigi-wellness/",
+      "booking": "https://www.sudamalaresorts.com/experience/senggigi-wellness/",
+      "instagram": "https://www.instagram.com/sudamalasenggigi/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6285337157750",
+      "email": "reservations.senggigi@sudamalaresorts.com",
+      "phone": "+62370693111",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sudamala+Resort%2C+Senggigi%2C+Jl.+Raya+Mangsit%2C+Batu+Layar%2C+Senggigi%2C+West+Lombok+83355%2C+Indonesia"
+    },
+    "website": "https://www.sudamalaresorts.com/experience/senggigi-wellness/",
+    "actionLabel": "See Sudajiva treatments",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.sudamalaresorts.com/experience/senggigi-wellness/",
+        "https://www.sudamalaresorts.com/contact/",
+        "https://www.gites.fr/gites_sudamala-resort-senggigi-lombok_senggigi_h595259_de.htm"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "name": "Royal Avila Boutique Resort",
+    "slug": "royal-avila-malimbu",
+    "url": "/facilitators/royal-avila-malimbu/",
+    "logoText": "RA",
+    "region": "Malimbu",
+    "area": "north",
+    "location": "Jl. Raya Senggigi, Malimbu, Malaka, Pemenang, North Lombok",
+    "lat": -8.446531,
+    "lng": 116.03289,
+    "description": "Hot stone massage, acupressure and Javanese body scrubs at a clifftop resort in Malimbu.",
+    "profileLead": "Hot stone massage, acupressure and Javanese body scrubs at a clifftop resort in Malimbu.",
+    "about": "At Althea Spa you can choose between a massage with warm stones and a session using targeted pressure. The body treatment menu includes a coffee scrub and Javanese lulur, a traditional exfoliating treatment.",
+    "overview": "At Althea Spa you can choose between a massage with warm stones and a session using targeted pressure. The body treatment menu includes a coffee scrub and Javanese lulur, a traditional exfoliating treatment. The resort also lists longer rituals and a jacuzzi overlooking the coast. Ask which facilities are included with your appointment and how much time to allow.",
+    "availabilityNote": "Confirm the current price, day access and your arrival time with Royal Avila before heading up the hill.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Hot stone massage",
+      "Acupressure",
+      "Javanese lulur",
+      "Coffee scrub"
+    ],
+    "links": {
+      "website": "https://royalavila.com/altheaspa-best-spa-lombok/",
+      "booking": "https://royalavila.com/altheaspa-best-spa-lombok/",
+      "instagram": "https://www.instagram.com/royalavilaboutiqueresort/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "reservation@royalavila.com",
+      "phone": "+628195195566",
+      "map": "https://www.google.com/maps/search/?api=1&query=Royal+Avila+Boutique+Resort%2C+Jl.+Raya+Senggigi%2C+Malimbu%2C+Malaka%2C+Pemenang%2C+North+Lombok%2C+Indonesia"
+    },
+    "website": "https://royalavila.com/altheaspa-best-spa-lombok/",
+    "actionLabel": "Explore Althea Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://royalavila.com/altheaspa-best-spa-lombok/",
+        "https://royalavila.com/",
+        "https://www.hotelsekitar.com/hotel/30434352"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "name": "Jeeva Klui Resort",
+    "slug": "jeeva-klui-resort",
+    "url": "/facilitators/jeeva-klui-resort/",
+    "logoText": "JK",
+    "region": "Klui Beach",
+    "area": "senggigi",
+    "location": "Jl. Raya Klui Beach No. 1, Malaka, Pemenang, North Lombok",
+    "lat": -8.46835,
+    "lng": 116.03815,
+    "description": "Guests can start the morning with yoga in the garden or on the deck. Private meditation is available by arrangement.",
+    "profileLead": "Guests can start the morning with yoga in the garden or on the deck. Private meditation is available by arrangement.",
+    "about": "The resort offers a complimentary one-hour class to guests on Mondays and Thursdays at 08:00. Equipment and water are provided. You can also ask for a private yoga or meditation session in the spa pavilion or your villa.",
+    "overview": "The resort offers a complimentary one-hour class to guests on Mondays and Thursdays at 08:00. Equipment and water are provided. You can also ask for a private yoga or meditation session in the spa pavilion or your villa. The adults-only spa has a sauna and cold pool alongside its treatment rooms. Massage appointments run daily from 09:00 to 21:00 with last orders at 20:00. Guests of Jeeva Santai use this same spa.",
+    "availabilityNote": "Reserve yoga at least 24 hours ahead. If you’re staying elsewhere, ask about private sessions and spa access before travelling.",
+    "categories": [
+      "Yoga",
+      "Meditation",
+      "Massage"
+    ],
+    "offerings": [
+      "Private yoga",
+      "Guided meditation",
+      "Massage",
+      "Sauna"
+    ],
+    "links": {
+      "website": "https://jeevaresorts.com/klui/wellness/spa/",
+      "booking": "https://jeevaresorts.com/klui/wellness/yoga/",
+      "instagram": "https://www.instagram.com/jeevakluiresort/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "res.klui@jeevaresorts.com",
+      "phone": "+628113810050",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jeeva+Klui+Resort%2C+Jl.+Raya+Klui+Beach+No.+1%2C+Malaka%2C+Pemenang%2C+North+Lombok%2C+Indonesia"
+    },
+    "website": "https://jeevaresorts.com/klui/wellness/spa/",
+    "actionLabel": "Ask about yoga",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://jeevaresorts.com/klui/wellness/spa/",
+        "https://jeevaresorts.com/klui/wellness/yoga/",
+        "https://jeevaresorts.com/klui/contact-us/",
+        "https://mapcarta.com/32802196"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "name": "Sheraton Senggigi Beach Resort",
+    "slug": "sheraton-senggigi-beach-resort",
+    "url": "/facilitators/sheraton-senggigi-beach-resort/",
+    "logoText": "SH",
+    "region": "Senggigi",
+    "area": "senggigi",
+    "location": "Jl. Raya Senggigi KM 8, Batu Layar, West Lombok 83355",
+    "lat": -8.49502615,
+    "lng": 116.04375443,
+    "description": "Book a massage, facial or body wrap at the Sheraton on Senggigi Beach.",
+    "profileLead": "Book a massage, facial or body wrap at the Sheraton on Senggigi Beach.",
+    "about": "Laguna Beach Spa is the treatment space inside Sheraton Senggigi Beach Resort. The resort lists massage, facial treatments and wraps. Ask the spa for its current menu if you want to compare treatment lengths and prices.",
+    "overview": "Laguna Beach Spa is the treatment space inside Sheraton Senggigi Beach Resort. The resort lists massage, facial treatments and wraps. Ask the spa for its current menu if you want to compare treatment lengths and prices. On the resort’s Experiences page, find Laguna Beach Spa and choose Book. If you prefer to call, ask the main reception to connect you to the spa.",
+    "availabilityNote": "Ask whether your appointment is available to outside visitors and whether other resort facilities require a separate pass.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Massage",
+      "Body wraps",
+      "Facials"
+    ],
+    "links": {
+      "website": "https://www.marriott.com/en-us/hotels/lopsi-sheraton-senggigi-beach-resort/experiences/",
+      "booking": "https://www.marriott.com/en-us/hotels/lopsi-sheraton-senggigi-beach-resort/experiences/",
+      "instagram": "https://www.instagram.com/sheratonsenggigilombok/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "reservation.senggigi@marriott.com",
+      "phone": "+62370693333",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sheraton+Senggigi+Beach+Resort%2C+Jl.+Raya+Senggigi+KM+8%2C+Batu+Layar%2C+West+Lombok+83355%2C+Indonesia"
+    },
+    "website": "https://www.marriott.com/en-us/hotels/lopsi-sheraton-senggigi-beach-resort/experiences/",
+    "actionLabel": "Find Laguna Beach Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/lopsi-sheraton-senggigi-beach-resort/experiences/",
+        "https://www.marriott.com/en-us/hotels/lopsi-sheraton-senggigi-beach-resort/overview/",
+        "https://www.coordinatesfinder.com/coordinates/1704131-sheraton-senggigi-lombok"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "name": "Sempiak Seaside Resort",
+    "slug": "sempiak-seaside-resort",
+    "url": "/facilitators/sempiak-seaside-resort/",
+    "logoText": "SE",
+    "region": "Selong Belanak",
+    "area": "selong-belanak",
+    "location": "Jl. Datuk Lopan, Selong Belanak, Central Lombok 83572",
+    "lat": -8.8710081,
+    "lng": 116.1637295,
+    "description": "Sempiak’s spa offers massages, body wraps and facials near Selong Belanak Beach.",
+    "profileLead": "Sempiak’s spa offers massages, body wraps and facials near Selong Belanak Beach.",
+    "about": "The resort publishes a spa menu covering individual treatments and packages. If you want to combine a massage with a body scrub or wrap, check how long the full appointment takes before planning the rest of your beach day.",
+    "overview": "The resort publishes a spa menu covering individual treatments and packages. If you want to combine a massage with a body scrub or wrap, check how long the full appointment takes before planning the rest of your beach day. Reservations staff answer WhatsApp enquiries from 07:00 to 20:00 Lombok time. The spa has its own appointment schedule. Ask the team for a current time and price.",
+    "availabilityNote": "Confirm day access before visiting. For yoga, request current dates directly from the resort.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Massage",
+      "Body scrubs",
+      "Wraps",
+      "Facials"
+    ],
+    "links": {
+      "website": "https://sempiakseasideresort.com/spa/",
+      "booking": "https://sempiakseasideresort.com/spa/",
+      "instagram": "https://www.instagram.com/sempiakseasideresort/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6282144303337",
+      "email": "info@sempiakseasideresort.com",
+      "phone": "+6282144303337",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sempiak+Seaside+Resort%2C+Jl.+Datuk+Lopan%2C+Selong+Belanak%2C+Central+Lombok+83572%2C+Indonesia"
+    },
+    "website": "https://sempiakseasideresort.com/spa/",
+    "actionLabel": "View spa treatments",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://sempiakseasideresort.com/spa/",
+        "https://sempiakseasideresort.com/ssr/wp-content/uploads/2025/11/Spa-Package-Menu-Oct.2025-1.pdf",
+        "https://sempiakseasideresort.com/contact/",
+        "https://www.google.com/maps/search/?api=1&query=Sempiak+Seaside+Resort%2C+Jl.+Datuk+Lopan%2C+Selong+Belanak%2C+Central+Lombok+83572%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "name": "Novotel Lombok Resort & Villas",
+    "slug": "novotel-lombok-mandalika",
+    "url": "/facilitators/novotel-lombok-mandalika/",
+    "logoText": "NO",
+    "region": "Kuta Lombok",
+    "area": "kuta",
+    "location": "Pantai Putri Nyale, Mandalika, Kuta, Pujut, Central Lombok 83573",
+    "lat": -8.903325,
+    "lng": 116.297585,
+    "description": "In Balance Spa highlights a traditional Sasak massage at Novotel on Pantai Putri Nyale.",
+    "profileLead": "In Balance Spa highlights a traditional Sasak massage at Novotel on Pantai Putri Nyale.",
+    "about": "The spa’s menu draws on the massage traditions of Lombok’s Sasak community. To try the treatment the resort highlights, ask specifically for the Traditional Sasak Massage when you enquire.",
+    "overview": "The spa’s menu draws on the massage traditions of Lombok’s Sasak community. To try the treatment the resort highlights, ask specifically for the Traditional Sasak Massage when you enquire. Email the spa department or call the hotel and ask for extension 121. Include your preferred date, time and the number of people in your party.",
+    "availabilityNote": "If you’re coming from outside the resort, confirm access, the session length and the full price before you travel.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Sasak massage",
+      "Spa treatments"
+    ],
+    "links": {
+      "website": "https://www.novotellombok.com/facilities-and-activities/in-balance-spa/",
+      "booking": "https://www.novotellombok.com/facilities-and-activities/in-balance-spa/",
+      "instagram": "https://www.instagram.com/novotellombokresortandvillas/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "spa@novotellombok.com",
+      "phone": "+623706153333",
+      "map": "https://www.google.com/maps/search/?api=1&query=Novotel+Lombok+Resort+%26+Villas%2C+Pantai+Putri+Nyale%2C+Mandalika%2C+Kuta%2C+Pujut%2C+Central+Lombok+83573%2C+Indonesia"
+    },
+    "website": "https://www.novotellombok.com/facilities-and-activities/in-balance-spa/",
+    "actionLabel": "Visit In Balance Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.novotellombok.com/facilities-and-activities/in-balance-spa/",
+        "https://www.novotellombok.com/novotel-lombok-resort-villas/contact/",
+        "https://all.accor.com/hotel/0571/index.en.shtml"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "name": "Pullman Lombok Merujani Mandalika Beach Resort",
+    "slug": "pullman-lombok-mandalika",
+    "url": "/facilitators/pullman-lombok-mandalika/",
+    "logoText": "PL",
+    "region": "Kuta Lombok",
+    "area": "kuta",
+    "location": "ITDC Mandalika Tourism Complex, Lot BS-2, Kuta, Central Lombok 83573",
+    "lat": -8.900657,
+    "lng": 116.296082,
+    "description": "Pullman Spa combines long, gentle strokes and deeper pressure in a signature treatment in Mandalika.",
+    "profileLead": "Pullman Spa combines long, gentle strokes and deeper pressure in a signature treatment in Mandalika.",
+    "about": "The treatment draws on Sasak massage traditions and uses products made with local ingredients. The setting includes woven tenun textiles, Sasak music and oils scented with island flowers.",
+    "overview": "The treatment draws on Sasak massage traditions and uses products made with local ingredients. The setting includes woven tenun textiles, Sasak music and oils scented with island flowers. The spa takes reservations through its dedicated WhatsApp number. Share your preferred time, the number of people and any preferences about pressure when you contact the team.",
+    "availabilityNote": "Ask for the current duration and price of the signature treatment. Confirm day access if you’re staying elsewhere.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Sasak-inspired massage",
+      "Deep tissue massage",
+      "Local oils"
+    ],
+    "links": {
+      "website": "https://pullman-lombok-mandalika.com/wellness/",
+      "booking": "https://pullman-lombok-mandalika.com/wellness/pullman-spa/",
+      "instagram": "https://www.instagram.com/pullmanlombokmandalika/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6282247702263",
+      "email": "ha1k2@accor.com",
+      "phone": "+623707525100",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pullman+Lombok+Merujani+Mandalika+Beach+Resort%2C+ITDC+Mandalika+Tourism+Complex%2C+Lot+BS-2%2C+Kuta%2C+Central+Lombok+83573%2C+Indonesia"
+    },
+    "website": "https://pullman-lombok-mandalika.com/wellness/",
+    "actionLabel": "See the signature massage",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://pullman-lombok-mandalika.com/wellness/",
+        "https://pullman-lombok-mandalika.com/wellness/pullman-spa/",
+        "https://pullman-lombok-mandalika.com/contact-us/",
+        "https://all.accor.com/hotel/A1K2/index.en.shtml"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "name": "Jivana Resort",
+    "slug": "jivana-resort-kuta",
+    "url": "/facilitators/jivana-resort-kuta/",
+    "logoText": "JI",
+    "region": "Kuta Lombok",
+    "area": "kuta",
+    "location": "Jl. Raya Kuta, Baturiti, Kuta, Central Lombok 83573",
+    "lat": -8.8875,
+    "lng": 116.2786,
+    "description": "Choose a Balinese full-body massage or a shorter foot reflexology session at Jivana Spa.",
+    "profileLead": "Choose a Balinese full-body massage or a shorter foot reflexology session at Jivana Spa.",
+    "about": "The spa lists a one-hour Balinese massage at IDR 250,000, with 75, 90 and 120-minute options. The session combines gentle stretching, pressure and aromatherapy.",
+    "overview": "The spa lists a one-hour Balinese massage at IDR 250,000, with 75, 90 and 120-minute options. The session combines gentle stretching, pressure and aromatherapy. A 30-minute foot reflexology appointment is listed at IDR 130,000. Back massages and facials are also available. Use the spa’s WhatsApp link to ask for a suitable appointment.",
+    "availabilityNote": "Confirm the latest price and visitor access with the spa. For a private class with an independent teacher, agree on the venue with that teacher.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Balinese massage",
+      "Foot reflexology",
+      "Back massage",
+      "Facials"
+    ],
+    "links": {
+      "website": "https://jivanaresortlombok.com/spa/",
+      "booking": "https://jivanaresortlombok.com/spa/",
+      "instagram": "https://www.instagram.com/jivanaresort/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6282144280228",
+      "email": "jivanaresort@gmail.com",
+      "phone": "+6285333166838",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jivana+Resort%2C+Jl.+Raya+Kuta%2C+Baturiti%2C+Kuta%2C+Central+Lombok+83573%2C+Indonesia"
+    },
+    "website": "https://jivanaresortlombok.com/spa/",
+    "actionLabel": "View treatments and rates",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://jivanaresortlombok.com/spa/",
+        "https://jivanaresortlombok.com/contact/",
+        "https://mytriv.com/en/hotel/kuta-lombok-jivana-resort"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "name": "Origin Lombok",
+    "slug": "origin-lombok-kuta",
+    "url": "/facilitators/origin-lombok-kuta/",
+    "logoText": "OR",
+    "region": "Kuta Lombok",
+    "area": "kuta",
+    "location": "Jl. Raya Sengkol No. 151, Kuta, Central Lombok 83573",
+    "lat": -8.887107,
+    "lng": 116.307159,
+    "description": "Book a massage or facial just outside central Kuta, with a separate room for two.",
+    "profileLead": "Book a massage or facial just outside central Kuta, with a separate room for two.",
+    "about": "Mukti Wellness & Bodicare runs the massage space at Origin Lombok. The spa lists daily hours from 09:00 to 19:00 and publishes a separate price list for its treatments.",
+    "overview": "Mukti Wellness & Bodicare runs the massage space at Origin Lombok. The spa lists daily hours from 09:00 to 19:00 and publishes a separate price list for its treatments. Ask for the couples room when you make your reservation. Share your preferred treatments so the team can check that two therapists are available at the same time.",
+    "availabilityNote": "Check whether you can visit the spa without a room booking. For directions, use Origin on Jalan Raya Sengkol.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Mukti Wellness",
+      "Massage",
+      "Facials",
+      "Couples room"
+    ],
+    "links": {
+      "website": "https://originlombok.com/",
+      "booking": "https://originlombok.com/spa/",
+      "instagram": "https://www.instagram.com/origin_lombok/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6281139601215",
+      "email": "reservation@originlombok.com",
+      "phone": "+6282144469996",
+      "map": "https://www.google.com/maps/search/?api=1&query=Origin+Lombok%2C+Jl.+Raya+Sengkol+No.+151%2C+Kuta%2C+Central+Lombok+83573%2C+Indonesia"
+    },
+    "website": "https://originlombok.com/",
+    "actionLabel": "See the Mukti spa menu",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://originlombok.com/",
+        "https://originlombok.com/spa/",
+        "https://www.hotelsekitar.com/hotel/1220570"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "name": "Somewhere Lombok",
+    "slug": "somewhere-lombok-are-guling",
+    "url": "/facilitators/somewhere-lombok-are-guling/",
+    "logoText": "SO",
+    "region": "Are Guling",
+    "area": "kuta",
+    "location": "Are Guling, Prabu, Pujut, Central Lombok 83572",
+    "lat": -8.8982342,
+    "lng": 116.245171,
+    "description": "Somewhere Lombok offers massage appointments in the hills near Are Guling on the south coast.",
+    "profileLead": "Somewhere Lombok offers massage appointments in the hills near Are Guling on the south coast.",
+    "about": "The spa offers several types of massage. Contact the resort for a current menu so you can compare the techniques, length and price of each appointment.",
+    "overview": "The spa offers several types of massage. Contact the resort for a current menu so you can compare the techniques, length and price of each appointment. Use the resort pin in Prabu when planning your trip. If you’re coming up from the beach, ask the team where to arrive and how much time to allow before your appointment.",
+    "availabilityNote": "Check whether the spa accepts visitors on your chosen day before arranging transport.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Massage therapy",
+      "Resort spa"
+    ],
+    "links": {
+      "website": "https://www.somewherelombok.com/relax",
+      "booking": "https://www.somewherelombok.com/relax",
+      "instagram": "https://www.instagram.com/somewherelombok/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6281372300100",
+      "email": "hello@somewherelombok.com",
+      "phone": "+6281372300100",
+      "map": "https://www.google.com/maps/search/?api=1&query=Somewhere+Lombok%2C+Are+Guling%2C+Prabu%2C+Pujut%2C+Central+Lombok+83572%2C+Indonesia"
+    },
+    "website": "https://www.somewherelombok.com/relax",
+    "actionLabel": "Explore the spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.somewherelombok.com/relax",
+        "https://www.somewherelombok.com/connect-1",
+        "https://www.google.com/maps/search/?api=1&query=Somewhere+Lombok%2C+Are+Guling%2C+Prabu%2C+Pujut%2C+Central+Lombok+83572%2C+Indonesia"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "name": "Cocotinos Sekotong",
+    "slug": "cocotinos-sekotong",
+    "url": "/facilitators/cocotinos-sekotong/",
+    "logoText": "CS",
+    "region": "Sekotong",
+    "area": "sekotong",
+    "location": "Jl. Raya Sekotong KM 51, Dusun Pandanan, Sekotong Barat, West Lombok",
+    "lat": -8.733085,
+    "lng": 115.990817,
+    "description": "Choose a private treatment room or ask for a massage in the outdoor gazebo at Cocotinos.",
+    "profileLead": "Choose a private treatment room or ask for a massage in the outdoor gazebo at Cocotinos.",
+    "about": "Laleina Spa offers massages, scrubs and body wraps on Lombok’s southwest coast. There are two air-conditioned rooms, one for individual appointments and one for couples, plus an open-air gazebo.",
+    "overview": "Laleina Spa offers massages, scrubs and body wraps on Lombok’s southwest coast. There are two air-conditioned rooms, one for individual appointments and one for couples, plus an open-air gazebo. The resort is on the coast at Sekotong Barat. You can reach it by road. The spa lists opening hours from 09:00 to 21:00. Request the gazebo in advance if you would like to be outdoors.",
+    "availabilityNote": "Specify Cocotinos Sekotong when booking and check availability for day visitors. Ask for the price and duration of the treatment you choose.",
+    "categories": [
+      "Massage"
+    ],
+    "offerings": [
+      "Massage",
+      "Body scrubs",
+      "Wraps",
+      "Outdoor gazebo"
+    ],
+    "links": {
+      "website": "https://www.cocotinos-sekotong.com/activities",
+      "booking": "https://www.cocotinos-sekotong.com/activities",
+      "instagram": "https://www.instagram.com/cocotinos/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "info.desk@cocotinos-sekotong.com",
+      "phone": "+6281907972401",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cocotinos+Sekotong%2C+Jl.+Raya+Sekotong+KM+51%2C+Dusun+Pandanan%2C+Sekotong+Barat%2C+West+Lombok%2C+Indonesia"
+    },
+    "website": "https://www.cocotinos-sekotong.com/activities",
+    "actionLabel": "Explore Laleina Spa",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.cocotinos-sekotong.com/activities",
+        "https://www.cocotinos-sekotong.com/facilities",
+        "https://www.cocotinos-sekotong.com/contact-us"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "name": "Gili Asahan Eco Lodge",
+    "slug": "gili-asahan-eco-lodge",
+    "url": "/facilitators/gili-asahan-eco-lodge/",
+    "logoText": "GA",
+    "region": "Gili Asahan",
+    "area": "gili-asahan",
+    "location": "Gili Asahan Eco Lodge, Sekotong Tengah, West Lombok 83365",
+    "lat": -8.743036,
+    "lng": 115.8845,
+    "description": "Visitors are welcome to join yoga in an open wooden shala on this small island off southwest Lombok.",
+    "profileLead": "Visitors are welcome to join yoga in an open wooden shala on this small island off southwest Lombok.",
+    "about": "Classes run seasonally. The lodge lists a one-hour group class at IDR 200,000 per person and a one-hour private session at IDR 450,000. Mats are supplied. Bring drinking water and a towel.",
+    "overview": "Classes run seasonally. The lodge lists a one-hour group class at IDR 200,000 per person and a one-hour private session at IDR 450,000. Mats are supplied. Bring drinking water and a towel. The lodge also lists an hour of guided meditation and breathwork at IDR 200,000 per person. Contact reception to check which sessions are running during your visit.",
+    "availabilityNote": "Check the class date and return boat before travelling. Gili Asahan is off Sekotong, far from Gili Air, Meno and Trawangan.",
+    "categories": [
+      "Yoga",
+      "Meditation",
+      "Breathwork"
+    ],
+    "offerings": [
+      "Hatha and vinyasa",
+      "Private yoga",
+      "Meditation",
+      "Breathwork"
+    ],
+    "links": {
+      "website": "https://giliasahan.com/yoga-gili-asahan-lombok/",
+      "booking": "https://giliasahan.com/yoga-gili-asahan-lombok/",
+      "instagram": "https://www.instagram.com/giliasahanecolodge/",
+      "facebook": "",
+      "whatsapp": "https://wa.me/6281339604779",
+      "email": "info@giliasahan.com",
+      "phone": "+6281339604779",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gili+Asahan+Eco+Lodge%2C+Gili+Asahan+Eco+Lodge%2C+Sekotong+Tengah%2C+West+Lombok+83365%2C+Indonesia"
+    },
+    "website": "https://giliasahan.com/yoga-gili-asahan-lombok/",
+    "actionLabel": "Check yoga availability",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://giliasahan.com/yoga-gili-asahan-lombok/",
+        "https://giliasahan.com/contact/",
+        "https://www.ehotelsreviews.com/gili-asahan-eco-lodge-1552676-en"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "name": "Vayam Boutique Resort & Spa",
+    "slug": "vayam-boutique-resort-gili-asahan",
+    "url": "/facilitators/vayam-boutique-resort-gili-asahan/",
+    "logoText": "VA",
+    "region": "Gili Asahan",
+    "area": "gili-asahan",
+    "location": "Vayam Boutique Resort, Gili Asahan, Sekotong Tengah, West Lombok 83365",
+    "lat": -8.743059,
+    "lng": 115.884964,
+    "description": "Vayam offers massage, guided meditation and sound sessions on an island off Sekotong.",
+    "profileLead": "Vayam offers massage, guided meditation and sound sessions on an island off Sekotong.",
+    "about": "The in-house therapists use locally sourced products. The spa has two private treatment rooms and offers a sauna and a cold plunge. Ask which facilities are included in a treatment and which need a separate reservation.",
+    "overview": "The in-house therapists use locally sourced products. The spa has two private treatment rooms and offers a sauna and a cold plunge. Ask which facilities are included in a treatment and which need a separate reservation. Vayam also lists meditation and sound healing. Contact the resort for the next available date, session format and group size before making plans around a class.",
+    "availabilityNote": "Ask about day access and boat transfers from southwest Lombok. Check the return crossing before you book an afternoon appointment.",
+    "categories": [
+      "Massage",
+      "Meditation",
+      "Sound healing"
+    ],
+    "offerings": [
+      "Massage",
+      "Sauna and cold plunge",
+      "Meditation",
+      "Sound healing"
+    ],
+    "links": {
+      "website": "https://vayamgiliasahan.com/wellbeing/",
+      "booking": "https://vayamgiliasahan.com/wellbeing/",
+      "instagram": "https://www.instagram.com/vayamboutiqueresort/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "reservation@vayamgiliasahan.com",
+      "phone": "+6281945057199",
+      "map": "https://www.google.com/maps/search/?api=1&query=Vayam+Boutique+Resort+%26+Spa%2C+Vayam+Boutique+Resort%2C+Gili+Asahan%2C+Sekotong+Tengah%2C+West+Lombok+83365%2C+Indonesia"
+    },
+    "website": "https://vayamgiliasahan.com/wellbeing/",
+    "actionLabel": "Explore wellbeing at Vayam",
+    "publicationStatus": "published",
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-17",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://vayamgiliasahan.com/wellbeing/",
+        "https://vayamresort.com/wellness/",
+        "https://vayamgiliasahan.com/contact-us/",
+        "https://www.hotelsekitar.com/hotel/2571899"
+      ]
+    }
   }
 ]
