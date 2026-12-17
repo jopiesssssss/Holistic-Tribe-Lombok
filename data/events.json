@@ -108,6 +108,26 @@
     ]
   },
   {
+    "id": "flowing-chakras-2026-12-18",
+    "title": "Flowing Chakras",
+    "date": "2026-12-18",
+    "endDate": null,
+    "time": "19:30",
+    "endTime": null,
+    "type": "Workshop",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Ashtari, Kuta Lombok",
+    "link": "https://www.ashtarilombok.com/events",
+    "summary": "An evening practice with Ash. Reserve in advance and confirm the start time in Lombok.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "single-day",
+    "practices": [
+      "Yoga"
+    ]
+  },
+  {
     "id": "xanadu-2026-12-19",
     "title": "Yoga Immersion Week",
     "date": "2026-12-19",
@@ -148,6 +168,26 @@
     "eventKind": "single",
     "practices": [
       "Yoga"
+    ]
+  },
+  {
+    "id": "usui-reiki-level-1-2026-12-20",
+    "title": "Usui Reiki Level 1",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "09:00",
+    "endTime": "17:00",
+    "type": "Training",
+    "facilitatorId": 4,
+    "area": "kuta",
+    "location": "Shanti Holistic Wellness, Kuta",
+    "link": "https://shantiyogalombok.com/teacher-training/",
+    "summary": "A full day of Reiki practice for up to four people. The fee includes materials and lunch.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "single-day",
+    "practices": [
+      "Reiki"
     ]
   },
   {
@@ -194,6 +234,27 @@
     ]
   },
   {
+    "id": "advanced-longboard-retreat-with-yoga-2027-01-17",
+    "title": "Advanced Longboard Retreat with Yoga",
+    "date": "2027-01-17",
+    "endDate": "2027-01-24",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 21,
+    "area": "kuta",
+    "location": "Xanadu Village, Kuta",
+    "link": "https://xanadusurf.com/advanced-longboard-training/",
+    "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
     "id": "xanadu-2027-01-23",
     "title": "Yoga Immersion Week",
     "date": "2027-01-23",
@@ -212,6 +273,49 @@
     "practices": [
       "Yoga",
       "Breathwork",
+      "Meditation",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "surf-retreat-with-daily-yoga-2027-01-24",
+    "title": "Surf Retreat with Daily Yoga",
+    "date": "2027-01-24",
+    "endDate": "2027-01-30",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 32,
+    "area": "ekas",
+    "location": "Ekas Surf Resort, Ekas Bay",
+    "link": "https://www.ekassurfresort.com/retreats/",
+    "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "sahaja-retreat-shri-sanctuary-2027-02-05",
+    "title": "Sahaja Retreat · Shri Sanctuary",
+    "date": "2027-02-05",
+    "endDate": "2027-02-11",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": null,
+    "area": "kuta",
+    "location": "Anima Eco Lodge, Mawun Bay",
+    "link": "https://www.shrisanctuary.com/retreats/sahaja-retreat/",
+    "summary": "A week of traditional Hatha yoga, meditation and self-observation with two daily practices.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
       "Meditation",
       "Retreats"
     ]
@@ -240,6 +344,27 @@
     ]
   },
   {
+    "id": "surf-retreat-with-daily-yoga-2027-02-07",
+    "title": "Surf Retreat with Daily Yoga",
+    "date": "2027-02-07",
+    "endDate": "2027-02-13",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 32,
+    "area": "ekas",
+    "location": "Ekas Surf Resort, Ekas Bay",
+    "link": "https://www.ekassurfresort.com/retreats/",
+    "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
     "id": "xanadu-2027-02-20",
     "title": "Yoga Immersion Week",
     "date": "2027-02-20",
@@ -263,17 +388,79 @@
     ]
   },
   {
+    "id": "surf-retreat-with-daily-yoga-2027-02-21",
+    "title": "Surf Retreat with Daily Yoga",
+    "date": "2027-02-21",
+    "endDate": "2027-02-27",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 32,
+    "area": "ekas",
+    "location": "Ekas Surf Resort, Ekas Bay",
+    "link": "https://www.ekassurfresort.com/retreats/",
+    "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "advanced-longboard-retreat-with-yoga-2027-02-21",
+    "title": "Advanced Longboard Retreat with Yoga",
+    "date": "2027-02-21",
+    "endDate": "2027-02-28",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 21,
+    "area": "kuta",
+    "location": "Xanadu Village, Kuta",
+    "link": "https://xanadusurf.com/advanced-longboard-training/",
+    "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "300-hour-advanced-yoga-teacher-training-2027-02-23",
+    "title": "300-hour Advanced Yoga Teacher Training",
+    "date": "2027-02-23",
+    "endDate": "2027-03-23",
+    "time": "",
+    "endTime": null,
+    "type": "Training",
+    "facilitatorId": 9,
+    "area": "gili-air",
+    "location": "H2O Yoga & Meditation, Gili Air",
+    "link": "https://breaburke.com/300-hr-advanced-training",
+    "summary": "A residential programme with Brea Burke for trained yoga teachers. Check prerequisites before applying.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga"
+    ]
+  },
+  {
     "id": "mana-course-2027-03-01",
     "title": "200-hour Yoga Teacher Training",
     "date": "2027-03-01",
-    "endDate": "2027-03-24",
+    "endDate": "2027-03-23",
     "time": "",
     "endTime": null,
     "type": "Training",
     "facilitatorId": 2,
     "area": "kuta",
     "location": "Mana Yoga Retreat, Kuta Lombok",
-    "link": "https://manalombok.com/retreats-training/",
+    "link": "https://manalombok.com/yoga-teacher-training/",
     "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
     "checkedAt": "2026-12-17",
     "recurring": false,
@@ -306,6 +493,47 @@
     ]
   },
   {
+    "id": "surf-retreat-with-daily-yoga-2027-03-07",
+    "title": "Surf Retreat with Daily Yoga",
+    "date": "2027-03-07",
+    "endDate": "2027-03-13",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 32,
+    "area": "ekas",
+    "location": "Ekas Surf Resort, Ekas Bay",
+    "link": "https://www.ekassurfresort.com/retreats/",
+    "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "50-hour-meditation-teacher-training-2027-03-15",
+    "title": "50-hour Meditation Teacher Training",
+    "date": "2027-03-15",
+    "endDate": "2027-03-21",
+    "time": "",
+    "endTime": null,
+    "type": "Training",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Ashtari, Kuta Lombok",
+    "link": "https://www.ashtarilombok.com/trainings-meditation",
+    "summary": "A week with Ash to develop a meditation practice and learn how to guide others.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Meditation"
+    ]
+  },
+  {
     "id": "xanadu-2027-03-20",
     "title": "Yoga Immersion Week",
     "date": "2027-03-20",
@@ -325,6 +553,27 @@
       "Yoga",
       "Breathwork",
       "Meditation",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "surf-retreat-with-daily-yoga-2027-03-21",
+    "title": "Surf Retreat with Daily Yoga",
+    "date": "2027-03-21",
+    "endDate": "2027-03-27",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 32,
+    "area": "ekas",
+    "location": "Ekas Surf Resort, Ekas Bay",
+    "link": "https://www.ekassurfresort.com/retreats/",
+    "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
       "Retreats"
     ]
   },
@@ -349,6 +598,27 @@
     ]
   },
   {
+    "id": "60-hour-yin-yoga-sound-immersion-2027-04-01",
+    "title": "60-hour Yin Yoga & Sound Immersion",
+    "date": "2027-04-01",
+    "endDate": "2027-04-11",
+    "time": "",
+    "endTime": null,
+    "type": "Training",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Ashtari, Kuta Lombok",
+    "link": "https://www.ashtarilombok.com/yin-yoga-sound-immersion-training",
+    "summary": "An eleven-day training with Free combining yin yoga, sound, chanting and group practice.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Sound healing"
+    ]
+  },
+  {
     "id": "xanadu-2027-04-03",
     "title": "Yoga Immersion Week",
     "date": "2027-04-03",
@@ -368,6 +638,48 @@
       "Yoga",
       "Breathwork",
       "Meditation",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "advanced-longboard-retreat-with-yoga-2027-04-11",
+    "title": "Advanced Longboard Retreat with Yoga",
+    "date": "2027-04-11",
+    "endDate": "2027-04-18",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 21,
+    "area": "kuta",
+    "location": "Xanadu Village, Kuta",
+    "link": "https://xanadusurf.com/advanced-longboard-training/",
+    "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "surf-yoga-retreat-2027-04-19",
+    "title": "Surf & Yoga Retreat",
+    "date": "2027-04-19",
+    "endDate": "2027-04-25",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Puri Rinjani and Ashtari, Kuta",
+    "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+    "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
       "Retreats"
     ]
   },
@@ -395,6 +707,29 @@
     ]
   },
   {
+    "id": "gili-air-island-retreat-munay-temple-2027-04-27",
+    "title": "Gili Air Island Retreat · Munay Temple",
+    "date": "2027-04-27",
+    "endDate": "2027-05-05",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": null,
+    "area": "gili-air",
+    "location": "Gili Air",
+    "link": "https://www.munaytemple.org/retreats/gili-air",
+    "summary": "A small group explores breathwork, qigong and meditation over eight nights. Ask Sophie for the villa details.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Meditation",
+      "Breathwork",
+      "Qigong",
+      "Retreats"
+    ]
+  },
+  {
     "id": "xanadu-2027-05-08",
     "title": "Yoga Immersion Week",
     "date": "2027-05-08",
@@ -418,6 +753,26 @@
     ]
   },
   {
+    "id": "50-hour-yoga-for-surfers-2027-05-10",
+    "title": "50-hour Yoga for Surfers",
+    "date": "2027-05-10",
+    "endDate": "2027-05-16",
+    "time": "",
+    "endTime": null,
+    "type": "Training",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Ashtari, Kuta Lombok",
+    "link": "https://www.ashtarilombok.com/kopie-von-yin-yoga-sound-immersion",
+    "summary": "A specialist training with Ash for teachers interested in adapting yoga to surfers.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga"
+    ]
+  },
+  {
     "id": "mana-course-2027-05-17",
     "title": "200-hour Yoga Teacher Training",
     "date": "2027-05-17",
@@ -435,6 +790,29 @@
     "eventKind": "multi-day",
     "practices": [
       "Yoga"
+    ]
+  },
+  {
+    "id": "a-deeper-practice-2027-05-21",
+    "title": "A Deeper Practice",
+    "date": "2027-05-21",
+    "endDate": "2027-05-25",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 1,
+    "area": "selong-belanak",
+    "location": "Segara Lombok, Selong Belanak",
+    "link": "https://www.ashtarilombok.com/yoga-retreat-lombok-a-deeper-practice",
+    "summary": "Five days of Ashtanga, vinyasa, breathwork and workshops with Jade at the beach.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Breathwork",
+      "Meditation",
+      "Retreats"
     ]
   },
   {
@@ -461,6 +839,27 @@
     ]
   },
   {
+    "id": "advanced-longboard-retreat-with-yoga-2027-05-23",
+    "title": "Advanced Longboard Retreat with Yoga",
+    "date": "2027-05-23",
+    "endDate": "2027-05-30",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 21,
+    "area": "kuta",
+    "location": "Xanadu Village, Kuta",
+    "link": "https://xanadusurf.com/advanced-longboard-training/",
+    "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
     "id": "mana-course-2027-06-10",
     "title": "50-hour Yin Yoga Teacher Training",
     "date": "2027-06-10",
@@ -478,6 +877,50 @@
     "eventKind": "multi-day",
     "practices": [
       "Yoga"
+    ]
+  },
+  {
+    "id": "surf-yoga-retreat-2027-06-14",
+    "title": "Surf & Yoga Retreat",
+    "date": "2027-06-14",
+    "endDate": "2027-06-20",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Puri Rinjani and Ashtari, Kuta",
+    "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+    "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "xhale-retreat-2027-06-16",
+    "title": "Xhale Retreat",
+    "date": "2027-06-16",
+    "endDate": "2027-06-23",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": null,
+    "area": "gili-air",
+    "location": "Gili Air Lagoon Resort",
+    "link": "https://xhaleretreat.com/",
+    "summary": "Seven nights with daily breathwork, yoga and sound sessions on Gili Air. Check room options with the hosts.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Sound healing",
+      "Breathwork",
+      "Retreats"
     ]
   },
   {
@@ -562,6 +1005,71 @@
     "location": "Xanadu Boutique Retreat, Kuta Lombok",
     "link": "https://xanadusurf.com/yoga-wellness-retreat/",
     "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Breathwork",
+      "Meditation",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "60-hour-yin-yoga-sound-immersion-2027-08-01",
+    "title": "60-hour Yin Yoga & Sound Immersion",
+    "date": "2027-08-01",
+    "endDate": "2027-08-11",
+    "time": "",
+    "endTime": null,
+    "type": "Training",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Ashtari, Kuta Lombok",
+    "link": "https://www.ashtarilombok.com/yin-yoga-sound-immersion-training",
+    "summary": "An eleven-day training with Free combining yin yoga, sound, chanting and group practice.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Sound healing"
+    ]
+  },
+  {
+    "id": "surf-yoga-retreat-2027-08-16",
+    "title": "Surf & Yoga Retreat",
+    "date": "2027-08-16",
+    "endDate": "2027-08-22",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 1,
+    "area": "kuta",
+    "location": "Puri Rinjani and Ashtari, Kuta",
+    "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+    "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+    "checkedAt": "2026-12-17",
+    "recurring": false,
+    "eventKind": "multi-day",
+    "practices": [
+      "Yoga",
+      "Retreats"
+    ]
+  },
+  {
+    "id": "a-deeper-practice-2027-10-01",
+    "title": "A Deeper Practice",
+    "date": "2027-10-01",
+    "endDate": "2027-10-05",
+    "time": "",
+    "endTime": null,
+    "type": "Retreat",
+    "facilitatorId": 1,
+    "area": "selong-belanak",
+    "location": "Segara Lombok, Selong Belanak",
+    "link": "https://www.ashtarilombok.com/yoga-retreat-lombok-a-deeper-practice",
+    "summary": "Five days of Ashtanga, vinyasa, breathwork and workshops with Jade at the beach.",
     "checkedAt": "2026-12-17",
     "recurring": false,
     "eventKind": "multi-day",

@@ -147,9 +147,16 @@ function initFacilitators(){
   const count = $('[data-facilitator-count]');
   const placeSelect = $('[data-place-filter]');
   const places = {
+    'mataram': {name:'Mataram',regions:['Mataram']},
+    'north': {name:'North Lombok',regions:['Medana Bay', 'Sire Beach']},
+    'gerupuk': {name:'Gerupuk',regions:['Gerupuk']},
+    'torok': {name:'Torok Beach',regions:['Torok Beach']},
+    'ekas': {name:'Ekas Bay',regions:['Ekas Bay']},
+    'tampah': {name:'Tampah',regions:['Tampah']},
+
     'kuta': {name:'Kuta & south coast',regions:['Kuta Lombok','Bumbang Beach, South Lombok']},
     'selong-belanak': {name:'Selong Belanak',regions:['Selong Belanak']},
-    'senggigi': {name:'Senggigi',regions:['Kerandangan / Senggigi','Senggigi']},
+    'senggigi': {name:'Senggigi',regions:['Kerandangan / Senggigi','Senggigi','Mangsit']},
     'gili-air': {name:'Gili Air',regions:['Gili Air']},
     'gili-trawangan': {name:'Gili Trawangan',regions:['Gili Trawangan']},
     'gili-meno': {name:'Gili Meno',regions:['Gili Meno']}
@@ -166,7 +173,7 @@ function initFacilitators(){
   function render(updateUrl=false){
     const q = search.value.trim().toLowerCase();
     const items = data.facilitators.filter(f => {
-      const text = [f.name, f.region, f.description, ...f.categories].join(' ').toLowerCase();
+      const text = [f.name, f.region, f.location, f.description, ...f.categories].join(' ').toLowerCase();
       return (!q || text.includes(q)) && (!active || f.categories.includes(active)) && (!place || places[place].regions.includes(f.region));
     });
     const empty = '<div class="empty-state"><strong>No '+escapeHtml(active || 'matching')+' providers listed'+(place?' in '+escapeHtml(places[place].name):'')+' yet.</strong><p>Try another practice or explore the options elsewhere on Lombok and the Gili Islands.</p><a class="pill-link" href="/facilitators/'+(active?'?practice='+encodeURIComponent(active):'')+'">Explore '+escapeHtml(active || 'all providers')+' across the islands →</a></div>';

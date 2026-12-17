@@ -35,7 +35,27 @@
     }
     return groups;
   }
-  const logic = {upcomingWeek, localNow, isUpcoming, isCurrent, withinRange, matchesPractice};
+  function dayInfo(now,offset){
+    const date=new Date(Date.parse(now.date+'T12:00:00Z')+offset*86400000).toISOString().slice(0,10);
+    return {date,weekday:(now.day+offset)%7};
+  }
+  function programme(data,now,match=()=>true){
+    const schedule=upcomingWeek(data.weekly.filter(match),now);
+    return Array.from({length:7},(_,offset)=>{
+      const {date,weekday}=dayInfo(now,offset);
+      const classes=schedule.find(g=>g.date===date)?.items||[];
+      const starts=data.events.filter(x=>x.date===date && match(x) && (offset || !x.time || x.time>now.time));
+      return {date,weekday,offset,items:[...classes,...starts].sort((a,b)=>(a.time||'24:00').localeCompare(b.time||'24:00'))};
+    });
+  }
+  function dayText(group){
+    const entries=group.items.map(x=>(x.time||'Starts today')+' · '+x.title+' — '+x.location);
+    const heading='*Holistic Tribe Lombok*\n'+days[group.weekday]+', '+formatDate(group.date)+' · WITA';
+    const footer='Check availability and book directly with the hosts.\nhttps://www.holistictribelombok.com/agenda/';
+    if(!entries.length)return heading+'\n\nNo further listings for this date. Check the studio timetables for more options.\n\n'+footer;
+    return heading+'\n\n'+entries.join('\n')+'\n\n'+footer;
+  }
+  const logic = {programme, dayText, upcomingWeek, localNow, isUpcoming, isCurrent, withinRange, matchesPractice};
   if (typeof window !== 'undefined') window.HTLAgendaLogic = logic;
   if (typeof module !== 'undefined' && module.exports) module.exports = logic;
   if (typeof document === 'undefined' || !document.querySelector('.agenda-page')) return;
@@ -67,13 +87,18 @@
     return `<div class="agenda-card-links"><a class="agenda-book" href="${esc(item.link)}" target="_blank" rel="noopener">${label} <span aria-hidden="true">↗</span></a><span class="agenda-checked">Source checked ${formatDate(item.checkedAt)}</span></div>`;
   }
   function weeklyCard(item) {
-    return `<article class="agenda-card"><div class="agenda-time"><span>${esc(item.time)}${item.endTime ? '–'+esc(item.endTime) : ''}</span><small>WITA</small></div><div class="agenda-card-copy"><span class="agenda-kind">${esc(item.type)}</span><h3>${esc(item.title)}</h3>${providerLink(item)}<p class="agenda-location">${esc(item.location)}</p>${source(item, 'View timetable')}</div></article>`;
+    const f=providers.get(item.facilitatorId);
+    const duration=item.endDate&&item.endDate!==item.date?'Until '+formatDate(item.endDate):'';
+    const where=item.location===f?.name ? f.region : f&&item.location.startsWith(f.name+', ')?item.location.slice(f.name.length+2):item.location;
+    const time=item.time?esc(item.time):'Starts';
+    const end=item.time&&item.endTime?'until '+esc(item.endTime):duration||'WITA';
+    return `<article class="slot agenda-card"><div class="agenda-time">${time}<small>${esc(end)}</small></div><div class="agenda-card-copy"><span class="agenda-kind">${esc(item.type)}</span><h3>${esc(item.title)}</h3><div class="where">${providerLink(item)}<span>${esc(where)}</span></div></div><a class="slot-link" href="${esc(item.link)}" target="_blank" rel="noopener" aria-label="Details for ${esc(item.title)} at ${esc(item.location)}">Details ↗</a></article>`;
   }
   function eventCard(item, now) {
     const f = providers.get(item.facilitatorId);
     const started = item.date < now.date || (item.date === now.date && item.time && item.time <= now.time);
     const date = formatDate(item.date)+(item.endDate && item.endDate !== item.date ? ' – '+formatDate(item.endDate) : '');
-    return `<article class="agenda-card dated-card">${f?.image?.startsWith('/assets/') ? `<img class="agenda-event-image" src="${esc(f.image)}" alt="${esc(f.name)}" width="240" height="180" loading="lazy" />` : ''}<div class="agenda-card-copy"><div class="agenda-event-meta"><span class="agenda-kind">${esc(item.type)}</span>${started ? '<span class="agenda-ongoing">In progress</span>' : ''}</div><p class="agenda-event-date">${date}</p><h3>${esc(item.title)}</h3>${providerLink(item)}<p class="agenda-location">${esc(item.location)}${item.time ? ' · '+esc(item.time)+(item.endTime ? '–'+esc(item.endTime) : '')+' WITA' : ''}</p><p>${esc(item.summary)}</p>${source(item, 'Details & booking')}</div></article>`;
+    return `<article class="agenda-card dated-card">${f?.image?.startsWith('/assets/') ? `<img class="agenda-event-image" src="${esc(f.image)}" alt="${esc(f.name)}" width="240" height="180" loading="lazy" />` : `<div class="date-tile"><b>${item.date.slice(8)}</b>${formatDate(item.date).split(' ')[1]}</div>`}<div class="agenda-card-copy"><div class="agenda-event-meta"><span class="agenda-kind">${esc(item.type)}</span>${started ? '<span class="agenda-ongoing">In progress</span>' : ''}</div><p class="agenda-event-date">${date}</p><h3>${esc(item.title)}</h3>${providerLink(item)}<p class="agenda-location">${esc(item.location)}${item.time ? ' · '+esc(item.time)+(item.endTime ? '–'+esc(item.endTime) : '')+' WITA' : ''}</p><p>${esc(item.summary)}</p>${source(item, 'Details & booking')}</div></article>`;
   }
   function studioMatches(item) {
     const f = providers.get(item.facilitatorId);
@@ -85,7 +110,7 @@
   function updateTypes() {
     const now=localNow();
     const types = [...new Set(tab==='weekly' ?
-      [...upcomingWeek(data.weekly,now).flatMap(g=>g.items.map(x=>x.type)),...data.schedules.flatMap(x=>x.practices)] :
+      [...programme(data,now).flatMap(g=>g.items.map(x=>x.type)),...data.schedules.flatMap(x=>x.practices)] :
       data.events.filter(x=>isUpcoming(x,now)).map(x=>x.type))].sort();
     const selected=type.value || params.get('activity');
     params.delete('activity');
@@ -99,7 +124,11 @@
     if(providers.size && Array.from(providers.values()).some(f=>f.publicationStatus==='published'&&f.categories.includes(category))) filters.set('practice',category);
     return `<div class="agenda-empty"><h3>No matching sessions for this selection.</h3><p>Check with a local provider for private sessions or other dates.</p><a class="agenda-book" href="/facilitators/?${esc(filters.toString())}">Explore providers ↗</a> <button type="button" class="agenda-reset" data-empty-reset>Reset filters</button></div>`;
   }
+  const mobileFilter=$('#open-filters');
+  mobileFilter.addEventListener('click',()=>mobileFilter.setAttribute('aria-expanded',String(mobileFilter.getAttribute('aria-expanded')!=='true')));
   function render() {
+    const selection=[search.value,area.value&&area.selectedOptions[0]?.textContent,practice.value,type.value].filter(Boolean);
+    mobileFilter.textContent=selection.length?'Filters · '+selection.join(' · '):'Search & filters';
     const now = localNow();
     const url = new URL(location.href);
     const state={practice:practice.value,q:search.value,area:area.value,activity:type.value,day:tab==='weekly'&&day!=='all'?day:'',from:tab==='events'?from.value:'',to:tab==='events'?to.value:''};
@@ -109,17 +138,24 @@
     }
     if(location.href!==url.href)history.replaceState(null,'',url);
     const buttons=$('[data-agenda-days]');
-    if(!buttons.childElementCount)buttons.innerHTML = [['all','Next 7 days'],['today','Today'],['tomorrow','Tomorrow'],...order.map(d => [String(d), days[d].slice(0,3)])].map(([value,label]) => `<button type="button" data-day="${value}">${label}</button>`).join('');
+    const week=programme(data,now,matches);
+    $('#island-now').textContent=days[now.day]+', '+formatDate(now.date)+' · '+now.time+' WITA (UTC+8)';
+    const dateOptions=[['all','Full week','7 days'],...week.map(g=>[g.offset===0?'today':g.offset===1?'tomorrow':String(g.weekday),g.offset===0?'Today':g.offset===1?'Tomorrow':days[g.weekday].slice(0,3),formatDate(g.date).slice(0,-5)])];
+    if(!dateOptions.some(x=>x[0]===day))day=day===String(now.day)?'today':'tomorrow';
+    if(buttons.dataset.date!==now.date){
+      buttons.innerHTML=dateOptions.map(([value,label,detail])=>`<button type="button" data-day="${value}">${label}<small>${detail}</small></button>`).join('');
+      buttons.dataset.date=now.date;
+    }
     for(const button of buttons.children)button.setAttribute('aria-pressed',String(day===button.dataset.day));
-    const groups=upcomingWeek(data.weekly.filter(matches),now,day);
+    const groups=week.filter(g=>g.items.length && (day==='all'||day===dateOptions[1+g.offset][0]));
     const slots=groups.reduce((sum,g)=>sum+g.items.length,0);
     const studios=data.schedules.filter(studioMatches);
-    $('[data-weekly-list]').innerHTML=groups.map(g=>`<section class="agenda-day-group"><h3 class="agenda-day-heading">${days[g.weekday]} · ${formatDate(g.date)}</h3>${g.items.map(weeklyCard).join('')}</section>`).join('') || (studios.length?'':alternative());
+    $('[data-weekly-list]').innerHTML=groups.map(g=>`<section class="agenda-day-group"><h3 class="agenda-day-heading">${g.offset===0?'Today':g.offset===1?'Tomorrow':days[g.weekday]} · ${formatDate(g.date)} <small>${g.items.length} ${g.items.length===1?'activity':'activities'}</small></h3>${g.items.map(weeklyCard).join('')}</section>`).join('') || (studios.length?'':alternative());
     const studioTitle=studios.length===1?'studio timetable':'studio timetables';
     $('.studio-section').hidden=!studios.length;
     $('.studio-section h2').textContent=slots?'More studio timetables':'Check the studio directly';
     $('.studio-section p').textContent=slots?'Open the studio’s calendar for additional times.':'No individual times are listed for this selection. Check the studio calendar for availability on your day.';
-    $('[data-weekly-count]').textContent=(slots?`${slots} upcoming ${slots===1?'class':'classes'}`:'')+(slots&&studios.length?' · ':'')+(studios.length?`${studios.length} ${studioTitle}`:'');
+    $('[data-weekly-count]').textContent=(slots?`${slots} upcoming ${slots===1?'activity':'activities'}`:'')+(slots&&studios.length?' · ':'')+(studios.length?`${studios.length} ${studioTitle}`:'');
     $('[data-studio-list]').innerHTML=studios.map(item=>{
       const f=providers.get(item.facilitatorId);
       return `<article class="studio-card"><span class="small-label">${esc(f.region)}</span><h3>${esc(f.name)}</h3><p>${esc(item.summary)}</p><a href="${esc(item.link)}" target="_blank" rel="noopener">Open live timetable ↗</a></article>`;
@@ -127,7 +163,7 @@
     const invalid = from.value && to.value && from.value > to.value;
     const events = data.events.filter(x => isUpcoming(x,now) && matches(x) && withinRange(x,from.value,to.value)).sort((a,b) => a.date.localeCompare(b.date) || (a.time||'').localeCompare(b.time||''));
     $('[data-events-count]').textContent = invalid ? 'Choose an end date on or after the start date.' : `${events.length} upcoming ${events.length===1?'event':'events'} · times in WITA`;
-    $('[data-dated-list]').innerHTML = invalid ? '<div class="agenda-empty">The end date must be on or after the start date.</div>' : events.map(x => eventCard(x,now)).join('') || alternative();
+    $('[data-dated-list]').innerHTML = invalid ? '<div class="agenda-empty">The end date must be on or after the start date.</div>' : events.map((x,i) => (i && events[i-1].date.slice(0,7)===x.date.slice(0,7)?'':'<h3 class="month-label">'+new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(x.date))+'</h3>') + eventCard(x,now)).join('') || alternative();
     document.querySelectorAll('[data-empty-reset]').forEach(button => button.addEventListener('click',reset));
   }
   function setTab(value, focus=false) {
@@ -142,6 +178,31 @@
   $('[data-agenda-days]').addEventListener('click',e=>{const button=e.target.closest('[data-day]');if(button){day=button.dataset.day;render();}});
   [search,area,type,practice,from,to].forEach(input=>input.addEventListener(input===search?'input':'change',render));
   $('[data-agenda-reset]').addEventListener('click',reset);
+  const dialog=$('#share-agenda'),selectDay=$('#share-day'),message=$('#share-message'),status=$('#copy-status');
+  function prepareMessage(){
+    const group=programme(data,localNow()).find(g=>g.date===selectDay.value);
+    status.textContent='';
+    if(!group){dialog.close();return;}
+    message.value=dayText(group);
+    const link=$('#send-day');
+    link.href='https://wa.me/?text='+encodeURIComponent(message.value);
+    link.hidden=link.href.length>1950;
+    if(link.hidden)status.textContent='Copy this longer overview and paste it into WhatsApp.';
+  }
+  $('.day-share').addEventListener('click',()=>{
+    const week=programme(data,localNow());
+    selectDay.innerHTML=week.map(g=>`<option value="${g.date}">${days[g.weekday]}, ${formatDate(g.date)}</option>`).join('');
+    const chosen=week.find(g=>day===String(g.weekday));
+    selectDay.selectedIndex=day==='tomorrow'?1:day==='today'?0:chosen?.offset??(week[0].items.length?0:1);
+    prepareMessage();dialog.showModal();
+  });
+  selectDay.addEventListener('change',prepareMessage);
+  $('#copy-day').addEventListener('click',async()=>{
+    prepareMessage();
+    if(!dialog.open)return;
+    try{await navigator.clipboard.writeText(message.value);status.textContent='Copied. Paste into your chat or channel.';}
+    catch{message.focus();message.select();status.textContent='Select Copy on your device.';}
+  });
   setTab(tab);
   // Keep a tab left open overnight current in Lombok time, without a rebuild.
   setInterval(()=>{if(!document.hidden && !document.activeElement?.closest('.agenda-card,.studio-card,.agenda-empty'))render()},60000);

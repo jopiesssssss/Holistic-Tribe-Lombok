@@ -5,6 +5,7 @@ window.HTL_DATA = {
   "facebook": "https://www.facebook.com/profile.php?id=61565303948298",
   "categories": [
     "Yoga",
+    "Pilates",
     "Breathwork",
     "Sound healing",
     "Massage",
@@ -356,7 +357,8 @@ window.HTL_DATA = {
         "Meditation",
         "Breathwork",
         "Retreats",
-        "Massage"
+        "Massage",
+        "Pilates"
       ],
       "website": "https://manalombok.com/yoga-lombok/",
       "logoDomain": "manalombok.com",
@@ -1685,7 +1687,8 @@ window.HTL_DATA = {
       "lat": -8.8912876,
       "lng": 116.2766751,
       "categories": [
-        "Yoga"
+        "Yoga",
+        "Pilates"
       ],
       "website": "https://www.zorayogalombok.com/",
       "logoText": "ZY",
@@ -1743,7 +1746,8 @@ window.HTL_DATA = {
       "lat": -8.8722212,
       "lng": 116.167929,
       "categories": [
-        "Yoga"
+        "Yoga",
+        "Pilates"
       ],
       "website": "https://olaolalombok.com/yoga/",
       "logoText": "OO",
@@ -2211,6 +2215,663 @@ window.HTL_DATA = {
         "confirmedByProvider": false
       },
       "imageSource": "https://framerusercontent.com/images/b0yMEEOPG65mLGrZ9umvc3EkWtc.jpg"
+    },
+    {
+      "id": 27,
+      "name": "MARU Reformer Pilates",
+      "slug": "maru-reformer-pilates-kuta",
+      "url": "/facilitators/maru-reformer-pilates-kuta/",
+      "logoText": "M",
+      "region": "Kuta Lombok",
+      "area": "kuta",
+      "location": "Upstairs from Loka Gym, Jl. Raya Kuta, Kuta, Lombok",
+      "lat": -8.8838306,
+      "lng": 116.2747231,
+      "description": "Reformer Pilates above Loka Gym in Kuta, with classes grouped by pace and experience.",
+      "profileLead": "Reformer Pilates above Loka Gym in Kuta, with classes grouped by pace and experience.",
+      "about": "If you prefer a slower session, look for Flow on the timetable. Surf Fit and Progressive offer a different pace. Each class description gives a level, so you can choose before reserving a reformer.",
+      "overview": "If you prefer a slower session, look for Flow on the timetable. Surf Fit and Progressive offer a different pace. Each class description gives a level, so you can choose before reserving a reformer.",
+      "availabilityNote": "New to the reformer? Ask which class to start with and how early to arrive.",
+      "categories": [
+        "Pilates"
+      ],
+      "offerings": [
+        "Reformer Pilates",
+        "Flow",
+        "Surf Fit",
+        "Progressive"
+      ],
+      "links": {
+        "website": "https://www.marulombok.com/schedule",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "hello@marulombok.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=MARU+Reformer+Pilates+Upstairs+from+Loka+Gym%2C+Jl.+Raya+Kuta%2C+Kuta%2C+Lombok+Indonesia"
+      },
+      "website": "https://www.marulombok.com/schedule",
+      "actionLabel": "View the class schedule",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.marulombok.com/schedule",
+          "https://www.marulombok.com/classes",
+          "https://www.marulombok.com/contact"
+        ]
+      },
+      "mapLabel": "Jl. Raya Kuta · look for Loka Gym"
+    },
+    {
+      "id": 28,
+      "name": "Namaha Yoga & Pilates by Indra",
+      "slug": "namaha-yoga-pilates-mataram",
+      "url": "/facilitators/namaha-yoga-pilates-mataram/",
+      "logoText": "N",
+      "region": "Mataram",
+      "area": "mataram",
+      "location": "Jl. Ayodya Gading No. 3, Pagesangan Timur, Mataram, Lombok",
+      "lat": null,
+      "lng": null,
+      "description": "A Mataram studio for yoga and Pilates, from partner balances to individual work on the reformer.",
+      "profileLead": "A Mataram studio for yoga and Pilates, from partner balances to individual work on the reformer.",
+      "about": "Namaha offers mat classes alongside Pilates on a reformer or chair. Acro yoga brings a partner into the practice. The studio lists separate passes for yoga, mat Pilates and equipment sessions.",
+      "overview": "Namaha offers mat classes alongside Pilates on a reformer or chair. Acro yoga brings a partner into the practice. The studio lists separate passes for yoga, mat Pilates and equipment sessions.",
+      "availabilityNote": "Ask Indra’s team about the teaching language, a single visit and whether you need to bring a partner for acro yoga.",
+      "categories": [
+        "Yoga",
+        "Pilates"
+      ],
+      "offerings": [
+        "Yoga",
+        "Acro yoga",
+        "Mat Pilates",
+        "Reformer and chair"
+      ],
+      "links": {
+        "website": "https://namahayogapilates.com/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "https://wa.me/6282342533377",
+        "email": "info@namahastudio.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Namaha+Yoga+%26+Pilates+by+Indra+Jl.+Ayodya+Gading+No.+3%2C+Pagesangan+Timur%2C+Mataram%2C+Lombok+Indonesia"
+      },
+      "website": "https://namahayogapilates.com/",
+      "actionLabel": "Explore classes and passes",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://namahayogapilates.com/"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "name": "Amber Lombok Beach Resort",
+      "slug": "amber-lombok-torok-beach",
+      "url": "/facilitators/amber-lombok-torok-beach/",
+      "logoText": "A",
+      "region": "Torok Beach",
+      "area": "torok",
+      "location": "Pantai Torok, Montong Ajan, Central Lombok",
+      "lat": -8.865308,
+      "lng": 116.124409,
+      "description": "Satria Yoga leads 75-minute classes in an open-air shala at Torok Beach.",
+      "profileLead": "Satria Yoga leads 75-minute classes in an open-air shala at Torok Beach.",
+      "about": "Amber lists late afternoon sessions on Monday, Wednesday and Thursday and morning classes on Saturday and Sunday. The resort offers single visits and class passes.",
+      "overview": "Amber lists late afternoon sessions on Monday, Wednesday and Thursday and morning classes on Saturday and Sunday. The resort offers single visits and class passes.",
+      "availabilityNote": "Confirm your mat before travelling to Torok Beach, especially if you are staying elsewhere. Ask about taxes and service charges.",
+      "categories": [
+        "Yoga"
+      ],
+      "offerings": [
+        "Open-air yoga",
+        "Afternoon classes",
+        "Weekend mornings"
+      ],
+      "links": {
+        "website": "https://amber-lombok.com/yoga-practice/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "reservation@amber-lombok.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Amber+Lombok+Beach+Resort+Pantai+Torok%2C+Montong+Ajan%2C+Central+Lombok+Indonesia"
+      },
+      "website": "https://amber-lombok.com/yoga-practice/",
+      "actionLabel": "Check the yoga timetable",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://amber-lombok.com/yoga-practice/",
+          "https://amber-lombok.com/experiences/"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "name": "Oniro Sacred Wellness",
+      "slug": "oniro-sacred-wellness-gili-air",
+      "url": "/facilitators/oniro-sacred-wellness-gili-air/",
+      "logoText": "O",
+      "region": "Gili Air",
+      "area": "gili-air",
+      "location": "Inside Divino Gili Air, Gili Air, North Lombok",
+      "lat": -8.3626785,
+      "lng": 116.0826418,
+      "description": "A wellness space inside Divino Gili Air for massage, sound and quiet tea ceremonies.",
+      "profileLead": "A wellness space inside Divino Gili Air for massage, sound and quiet tea ceremonies.",
+      "about": "Choose a treatment through Oniro’s booking page. For a sound session or a silent tea ceremony, contact the team to find out who is facilitating and when the next gathering takes place.",
+      "overview": "Choose a treatment through Oniro’s booking page. For a sound session or a silent tea ceremony, contact the team to find out who is facilitating and when the next gathering takes place.",
+      "availabilityNote": "The spa and the ceremonies have different booking arrangements. Ask whether your chosen session is private or shared.",
+      "categories": [
+        "Sound healing",
+        "Massage"
+      ],
+      "offerings": [
+        "Sound sessions",
+        "Massage",
+        "Silent tea ceremonies"
+      ],
+      "links": {
+        "website": "https://linktr.ee/onirosacred",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "https://wa.me/628113802245",
+        "email": "",
+        "map": "https://www.google.com/maps/search/?api=1&query=Oniro+Sacred+Wellness+Inside+Divino+Gili+Air%2C+Gili+Air%2C+North+Lombok+Indonesia"
+      },
+      "website": "https://linktr.ee/onirosacred",
+      "actionLabel": "See treatments and booking",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://linktr.ee/onirosacred",
+          "https://mikaellaakashic.com/",
+          "https://www.divinoresorts.com/faq/divino-gili-air"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "name": "Soma House Lombok",
+      "slug": "soma-house-kuta-lombok",
+      "url": "/facilitators/soma-house-kuta-lombok/",
+      "logoText": "S",
+      "region": "Kuta Lombok",
+      "area": "kuta",
+      "location": "Jl. Mawun, Kuta, Central Lombok",
+      "lat": -8.8852453,
+      "lng": 116.2691715,
+      "description": "A stay in Kuta that brings together breathwork, mobility and guided movement.",
+      "profileLead": "A stay in Kuta that brings together breathwork, mobility and guided movement.",
+      "about": "Soma House offers a flexible retreat programme. Share your dates and the amount of time you want to spend in guided practice, then ask for a daily plan for your stay.",
+      "overview": "Soma House offers a flexible retreat programme. Share your dates and the amount of time you want to spend in guided practice, then ask for a daily plan for your stay.",
+      "availabilityNote": "Breathwork is part of the retreat. Check with Soma House if you want to join a single session.",
+      "categories": [
+        "Retreats",
+        "Breathwork"
+      ],
+      "offerings": [
+        "Breathwork",
+        "Mobility",
+        "Movement",
+        "Residential programmes"
+      ],
+      "links": {
+        "website": "https://www.somahouselombok.com/retreats",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "https://wa.me/6282234810699",
+        "email": "",
+        "map": "https://www.google.com/maps/search/?api=1&query=Soma+House+Lombok+Jl.+Mawun%2C+Kuta%2C+Central+Lombok+Indonesia"
+      },
+      "website": "https://www.somahouselombok.com/retreats",
+      "actionLabel": "Explore the retreat",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.somahouselombok.com/retreats",
+          "https://www.somahouselombok.com/"
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "name": "Ekas Surf Resort",
+      "slug": "ekas-surf-resort",
+      "url": "/facilitators/ekas-surf-resort/",
+      "logoText": "E",
+      "region": "Ekas Bay",
+      "area": "ekas",
+      "location": "Ekas Bay, East Lombok",
+      "lat": -8.903058,
+      "lng": 116.451141,
+      "description": "Six nights on the east coast with daily yoga and surf sessions around Ekas Bay.",
+      "profileLead": "Six nights on the east coast with daily yoga and surf sessions around Ekas Bay.",
+      "about": "The resort runs surf retreats on set dates. A typical week combines time on the water with daily practice on land. There is also an option for guests interested in yoga without surfing.",
+      "overview": "The resort runs surf retreats on set dates. A typical week combines time on the water with daily practice on land. There is also an option for guests interested in yoga without surfing.",
+      "availabilityNote": "Use the date selector on the retreat page to enquire. Check room options and activities for non-surfers before booking.",
+      "categories": [
+        "Retreats",
+        "Yoga"
+      ],
+      "offerings": [
+        "Daily yoga",
+        "Surf coaching",
+        "Six-night retreats"
+      ],
+      "links": {
+        "website": "https://www.ekassurfresort.com/retreats/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "retreats@ekassurfresort.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Ekas+Surf+Resort+Ekas+Bay%2C+East+Lombok+Indonesia"
+      },
+      "website": "https://www.ekassurfresort.com/retreats/",
+      "actionLabel": "View retreat dates and packages",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.ekassurfresort.com/retreats/",
+          "https://www.ekassurfresort.com/contact/"
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "name": "Hening Swarga at Hotel Tugu Lombok",
+      "slug": "hening-swarga-hotel-tugu-lombok",
+      "url": "/facilitators/hening-swarga-hotel-tugu-lombok/",
+      "logoText": "HS",
+      "region": "Sire Beach",
+      "area": "north",
+      "location": "Hotel Tugu Lombok, Jl. Pantai Sire, Sigar Penjalin, North Lombok",
+      "lat": -8.366176,
+      "lng": 116.112657,
+      "description": "Yoga, meditation and a hands-on introduction to making jamu at Hotel Tugu on Sire Beach.",
+      "profileLead": "Yoga, meditation and a hands-on introduction to making jamu at Hotel Tugu on Sire Beach.",
+      "about": "Hening Swarga is the hotel’s open-air spa. Alongside treatments, the hotel offers guided yoga and meditation. A separate workshop introduces jamu kunir asam, a traditional drink made with turmeric and tamarind.",
+      "overview": "Hening Swarga is the hotel’s open-air spa. Alongside treatments, the hotel offers guided yoga and meditation. A separate workshop introduces jamu kunir asam, a traditional drink made with turmeric and tamarind.",
+      "availabilityNote": "Ask the hotel about workshop dates, group sizes and whether day visitors can join.",
+      "categories": [
+        "Yoga",
+        "Meditation",
+        "Massage"
+      ],
+      "offerings": [
+        "Yoga",
+        "Meditation",
+        "Spa treatments",
+        "Jamu workshop"
+      ],
+      "links": {
+        "website": "https://tuguhotels.com/hotels/lombok/spa-wellness/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "lombok@tuguhotels.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Hotel+Tugu+Lombok+Hotel+Tugu+Lombok%2C+Jl.+Pantai+Sire%2C+Sigar+Penjalin%2C+North+Lombok+Indonesia"
+      },
+      "website": "https://tuguhotels.com/hotels/lombok/spa-wellness/",
+      "actionLabel": "Explore the spa and workshops",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://tuguhotels.com/hotels/lombok/spa-wellness/"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "name": "Thrive Holistic Healing",
+      "slug": "thrive-holistic-healing-gili-air",
+      "url": "/facilitators/thrive-holistic-healing-gili-air/",
+      "logoText": "TH",
+      "region": "Gili Air",
+      "area": "gili-air",
+      "location": "Gili Air, by arrangement. Ask for the meeting point.",
+      "lat": null,
+      "lng": null,
+      "description": "Guided breathwork and sound baths with Emilie. Enquire about her next dates on Gili Air.",
+      "profileLead": "Guided breathwork and sound baths with Emilie. Enquire about her next dates on Gili Air.",
+      "about": "Emilie combines guided breathing with time to rest and listen to sound. For a private group, share how many people would like to join and ask what format she recommends.",
+      "overview": "Emilie combines guided breathing with time to rest and listen to sound. For a private group, share how many people would like to join and ask what format she recommends.",
+      "availabilityNote": "Emilie’s availability on Gili Air varies. Confirm that she is on the island and agree on a meeting point before making plans.",
+      "categories": [
+        "Breathwork",
+        "Sound healing"
+      ],
+      "offerings": [
+        "Guided breathwork",
+        "Sound baths",
+        "Small groups"
+      ],
+      "links": {
+        "website": "https://www.generation-thrive.com/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "hello@generation-thrive.com",
+        "map": ""
+      },
+      "website": "https://www.generation-thrive.com/",
+      "actionLabel": "Visit Generation Thrive",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.generation-thrive.com/",
+          "https://s3.amazonaws.com/kajabi-storefronts-production/file-uploads/sites/2148592489/themes/2159721706/downloads/d588a0-071-adf4-63e3-38cffb6cd6a6_Thrive_Holistic_Healing_Wellness_Offerings.pdf#page=9"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "name": "Katamaran Resort Lombok",
+      "slug": "katamaran-resort-mangsit",
+      "url": "/facilitators/katamaran-resort-mangsit/",
+      "logoText": "K",
+      "region": "Mangsit",
+      "area": "senggigi",
+      "location": "Jl. Raya Mangsit, Senggigi, West Lombok",
+      "lat": -8.47229,
+      "lng": 116.03744,
+      "description": "Private beachfront yoga in Mangsit with a choice of vinyasa or yin and a quiet finish.",
+      "profileLead": "Private beachfront yoga in Mangsit with a choice of vinyasa or yin and a quiet finish.",
+      "about": "The resort’s private sessions take place by the beach. Choose flowing movement or longer holds, then finish with relaxation and meditation. The resort lists a mat and water as included.",
+      "overview": "The resort’s private sessions take place by the beach. Choose flowing movement or longer holds, then finish with relaxation and meditation. The resort lists a mat and water as included.",
+      "availabilityNote": "Ask about the start time, price for your group and access for visitors staying elsewhere.",
+      "categories": [
+        "Yoga",
+        "Meditation"
+      ],
+      "offerings": [
+        "Private yoga",
+        "Vinyasa",
+        "Yin",
+        "Meditation"
+      ],
+      "links": {
+        "website": "https://www.katamaranresort.com/lombok/experiences/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "reservation@katamaranresort.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Katamaran+Resort+Lombok+Jl.+Raya+Mangsit%2C+Senggigi%2C+West+Lombok+Indonesia"
+      },
+      "website": "https://www.katamaranresort.com/lombok/experiences/",
+      "actionLabel": "View private sessions",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.katamaranresort.com/lombok/experiences/"
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "name": "Tampah Hills",
+      "slug": "tampah-hills-lombok",
+      "url": "/facilitators/tampah-hills-lombok/",
+      "logoText": "TH",
+      "region": "Tampah",
+      "area": "tampah",
+      "location": "Tampah Hills, Mekar Sari, Central Lombok",
+      "lat": -8.8966389,
+      "lng": 116.2006389,
+      "description": "Yoga and meditation as part of a tailored villa stay above the south coast.",
+      "profileLead": "Yoga and meditation as part of a tailored villa stay above the south coast.",
+      "about": "Tampah Hills outlines a five-day wellness retreat and also helps groups plan their own programme. Share your dates, group size and preferred balance of practice and free time.",
+      "overview": "Tampah Hills outlines a five-day wellness retreat and also helps groups plan their own programme. Share your dates, group size and preferred balance of practice and free time.",
+      "availabilityNote": "Ask which sessions are included in your stay and where they take place. There is no fixed weekly timetable here.",
+      "categories": [
+        "Retreats",
+        "Yoga",
+        "Meditation"
+      ],
+      "offerings": [
+        "Custom retreats",
+        "Yoga",
+        "Meditation",
+        "Villa stays"
+      ],
+      "links": {
+        "website": "https://www.tampahhills.com/lombok-retreats/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "",
+        "map": "https://www.google.com/maps/search/?api=1&query=Tampah+Hills+Tampah+Hills%2C+Mekar+Sari%2C+Central+Lombok+Indonesia"
+      },
+      "website": "https://www.tampahhills.com/lombok-retreats/",
+      "actionLabel": "Plan a retreat",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.tampahhills.com/lombok-retreats/",
+          "https://www.tampahhills.com/wellness-experiences/",
+          "https://www.tampahhills.com/contact-us/"
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "name": "Roots Surf Camp & Yoga Retreat",
+      "slug": "roots-surf-yoga-gerupuk",
+      "url": "/facilitators/roots-surf-yoga-gerupuk/",
+      "logoText": "R",
+      "region": "Gerupuk",
+      "area": "gerupuk",
+      "location": "Gerupuk, Sengkol, Central Lombok",
+      "lat": null,
+      "lng": null,
+      "description": "Small-group surf coaching paired with yoga in the fishing village of Gerupuk.",
+      "profileLead": "Small-group surf coaching paired with yoga in the fishing village of Gerupuk.",
+      "about": "Roots offers a dedicated surf and yoga package. Yoga focuses on movement and flexibility alongside the time spent learning on the water. Compare the package with the surf-only option when planning your week.",
+      "overview": "Roots offers a dedicated surf and yoga package. Yoga focuses on movement and flexibility alongside the time spent learning on the water. Compare the package with the surf-only option when planning your week.",
+      "availabilityNote": "Check start dates, the number of yoga classes and whether you can join without booking accommodation.",
+      "categories": [
+        "Yoga",
+        "Retreats"
+      ],
+      "offerings": [
+        "Surf and yoga package",
+        "Small groups",
+        "Surf coaching"
+      ],
+      "links": {
+        "website": "https://www.rootslombok.com/surf-and-yoga-package-lombok/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "info@rootslombok.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Roots+Surf+%26+Yoga+Retreat+Gerupuk%2C+Sengkol%2C+Central+Lombok+Indonesia"
+      },
+      "website": "https://www.rootslombok.com/surf-and-yoga-package-lombok/",
+      "actionLabel": "See the surf and yoga package",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.rootslombok.com/surf-and-yoga-package-lombok/",
+          "https://www.rootslombok.com/"
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "name": "Surf Camp Lombok",
+      "slug": "surf-camp-lombok-gerupuk",
+      "url": "/facilitators/surf-camp-lombok-gerupuk/",
+      "logoText": "SC",
+      "region": "Gerupuk",
+      "area": "gerupuk",
+      "location": "Jl. Gerupuk, Sengkol, Central Lombok",
+      "lat": -8.9155622,
+      "lng": 116.3464081,
+      "description": "Yin yoga and time on the water at a beachfront surf camp in Gerupuk.",
+      "profileLead": "Yin yoga and time on the water at a beachfront surf camp in Gerupuk.",
+      "about": "The camp describes a quiet practice with longer holds between surf sessions. Yoga is part of the residential programme, with accommodation and meals arranged by the camp.",
+      "overview": "The camp describes a quiet practice with longer holds between surf sessions. Yoga is part of the residential programme, with accommodation and meals arranged by the camp.",
+      "availabilityNote": "Ask for the yoga schedule for your camp dates. Check with the team before visiting for a class only.",
+      "categories": [
+        "Yoga",
+        "Retreats"
+      ],
+      "offerings": [
+        "Yin yoga",
+        "Surf programmes",
+        "Residential camp"
+      ],
+      "links": {
+        "website": "https://www.surfcampindonesia.com/yoga",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "bookings@surfcampindo.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Surf+Camp+Lombok+Jl.+Gerupuk%2C+Sengkol%2C+Central+Lombok+Indonesia"
+      },
+      "website": "https://www.surfcampindonesia.com/yoga",
+      "actionLabel": "Explore yoga at camp",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.surfcampindonesia.com/yoga",
+          "https://www.surfcampindonesia.com/"
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "name": "The Lombok Lodge",
+      "slug": "the-lombok-lodge-medana",
+      "url": "/facilitators/the-lombok-lodge-medana/",
+      "logoText": "LL",
+      "region": "Medana Bay",
+      "area": "north",
+      "location": "Jl. Pantai Medana, Sigar Penjalin, North Lombok",
+      "lat": -8.36111,
+      "lng": 116.12333,
+      "description": "Private yoga and spa treatments by Medana Bay in North Lombok.",
+      "profileLead": "Private yoga and spa treatments by Medana Bay in North Lombok.",
+      "about": "The Lombok Lodge offers individual yoga sessions and treatments at Frangipani Spa. Contact the reservations team to combine a session with your stay or to arrange a longer programme.",
+      "overview": "The Lombok Lodge offers individual yoga sessions and treatments at Frangipani Spa. Contact the reservations team to combine a session with your stay or to arrange a longer programme.",
+      "availabilityNote": "Confirm the property, meeting point and whether a visit is possible without an overnight stay.",
+      "categories": [
+        "Yoga",
+        "Massage"
+      ],
+      "offerings": [
+        "Private yoga",
+        "Frangipani Spa",
+        "Individual sessions"
+      ],
+      "links": {
+        "website": "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
+        "booking": "",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "reservation@thelomboklodge.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=The+Lombok+Lodge+Jl.+Pantai+Medana%2C+Sigar+Penjalin%2C+North+Lombok+Indonesia"
+      },
+      "website": "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
+      "actionLabel": "Explore private wellness",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
+          "https://www.thelomboklodge.com/contact/"
+        ]
+      }
     }
   ],
   "events": [
@@ -2323,6 +2984,26 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "flowing-chakras-2026-12-18",
+      "title": "Flowing Chakras",
+      "date": "2026-12-18",
+      "endDate": null,
+      "time": "19:30",
+      "endTime": null,
+      "type": "Workshop",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Ashtari, Kuta Lombok",
+      "link": "https://www.ashtarilombok.com/events",
+      "summary": "An evening practice with Ash. Reserve in advance and confirm the start time in Lombok.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "single-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
       "id": "xanadu-2026-12-19",
       "title": "Yoga Immersion Week",
       "date": "2026-12-19",
@@ -2363,6 +3044,26 @@ window.HTL_DATA = {
       "eventKind": "single",
       "practices": [
         "Yoga"
+      ]
+    },
+    {
+      "id": "usui-reiki-level-1-2026-12-20",
+      "title": "Usui Reiki Level 1",
+      "date": "2026-12-20",
+      "endDate": null,
+      "time": "09:00",
+      "endTime": "17:00",
+      "type": "Training",
+      "facilitatorId": 4,
+      "area": "kuta",
+      "location": "Shanti Holistic Wellness, Kuta",
+      "link": "https://shantiyogalombok.com/teacher-training/",
+      "summary": "A full day of Reiki practice for up to four people. The fee includes materials and lunch.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "single-day",
+      "practices": [
+        "Reiki"
       ]
     },
     {
@@ -2409,6 +3110,27 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "advanced-longboard-retreat-with-yoga-2027-01-17",
+      "title": "Advanced Longboard Retreat with Yoga",
+      "date": "2027-01-17",
+      "endDate": "2027-01-24",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Village, Kuta",
+      "link": "https://xanadusurf.com/advanced-longboard-training/",
+      "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
       "id": "xanadu-2027-01-23",
       "title": "Yoga Immersion Week",
       "date": "2027-01-23",
@@ -2427,6 +3149,49 @@ window.HTL_DATA = {
       "practices": [
         "Yoga",
         "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "surf-retreat-with-daily-yoga-2027-01-24",
+      "title": "Surf Retreat with Daily Yoga",
+      "date": "2027-01-24",
+      "endDate": "2027-01-30",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 32,
+      "area": "ekas",
+      "location": "Ekas Surf Resort, Ekas Bay",
+      "link": "https://www.ekassurfresort.com/retreats/",
+      "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "sahaja-retreat-shri-sanctuary-2027-02-05",
+      "title": "Sahaja Retreat · Shri Sanctuary",
+      "date": "2027-02-05",
+      "endDate": "2027-02-11",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": null,
+      "area": "kuta",
+      "location": "Anima Eco Lodge, Mawun Bay",
+      "link": "https://www.shrisanctuary.com/retreats/sahaja-retreat/",
+      "summary": "A week of traditional Hatha yoga, meditation and self-observation with two daily practices.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
         "Meditation",
         "Retreats"
       ]
@@ -2455,6 +3220,27 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "surf-retreat-with-daily-yoga-2027-02-07",
+      "title": "Surf Retreat with Daily Yoga",
+      "date": "2027-02-07",
+      "endDate": "2027-02-13",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 32,
+      "area": "ekas",
+      "location": "Ekas Surf Resort, Ekas Bay",
+      "link": "https://www.ekassurfresort.com/retreats/",
+      "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
       "id": "xanadu-2027-02-20",
       "title": "Yoga Immersion Week",
       "date": "2027-02-20",
@@ -2478,17 +3264,79 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "surf-retreat-with-daily-yoga-2027-02-21",
+      "title": "Surf Retreat with Daily Yoga",
+      "date": "2027-02-21",
+      "endDate": "2027-02-27",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 32,
+      "area": "ekas",
+      "location": "Ekas Surf Resort, Ekas Bay",
+      "link": "https://www.ekassurfresort.com/retreats/",
+      "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "advanced-longboard-retreat-with-yoga-2027-02-21",
+      "title": "Advanced Longboard Retreat with Yoga",
+      "date": "2027-02-21",
+      "endDate": "2027-02-28",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Village, Kuta",
+      "link": "https://xanadusurf.com/advanced-longboard-training/",
+      "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "300-hour-advanced-yoga-teacher-training-2027-02-23",
+      "title": "300-hour Advanced Yoga Teacher Training",
+      "date": "2027-02-23",
+      "endDate": "2027-03-23",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 9,
+      "area": "gili-air",
+      "location": "H2O Yoga & Meditation, Gili Air",
+      "link": "https://breaburke.com/300-hr-advanced-training",
+      "summary": "A residential programme with Brea Burke for trained yoga teachers. Check prerequisites before applying.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
       "id": "mana-course-2027-03-01",
       "title": "200-hour Yoga Teacher Training",
       "date": "2027-03-01",
-      "endDate": "2027-03-24",
+      "endDate": "2027-03-23",
       "time": "",
       "endTime": null,
       "type": "Training",
       "facilitatorId": 2,
       "area": "kuta",
       "location": "Mana Yoga Retreat, Kuta Lombok",
-      "link": "https://manalombok.com/retreats-training/",
+      "link": "https://manalombok.com/yoga-teacher-training/",
       "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
       "checkedAt": "2026-12-17",
       "recurring": false,
@@ -2521,6 +3369,47 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "surf-retreat-with-daily-yoga-2027-03-07",
+      "title": "Surf Retreat with Daily Yoga",
+      "date": "2027-03-07",
+      "endDate": "2027-03-13",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 32,
+      "area": "ekas",
+      "location": "Ekas Surf Resort, Ekas Bay",
+      "link": "https://www.ekassurfresort.com/retreats/",
+      "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "50-hour-meditation-teacher-training-2027-03-15",
+      "title": "50-hour Meditation Teacher Training",
+      "date": "2027-03-15",
+      "endDate": "2027-03-21",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Ashtari, Kuta Lombok",
+      "link": "https://www.ashtarilombok.com/trainings-meditation",
+      "summary": "A week with Ash to develop a meditation practice and learn how to guide others.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Meditation"
+      ]
+    },
+    {
       "id": "xanadu-2027-03-20",
       "title": "Yoga Immersion Week",
       "date": "2027-03-20",
@@ -2540,6 +3429,27 @@ window.HTL_DATA = {
         "Yoga",
         "Breathwork",
         "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "surf-retreat-with-daily-yoga-2027-03-21",
+      "title": "Surf Retreat with Daily Yoga",
+      "date": "2027-03-21",
+      "endDate": "2027-03-27",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 32,
+      "area": "ekas",
+      "location": "Ekas Surf Resort, Ekas Bay",
+      "link": "https://www.ekassurfresort.com/retreats/",
+      "summary": "Six nights with daily yoga and surf coaching. Choose a week in the resort’s enquiry form.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
         "Retreats"
       ]
     },
@@ -2564,6 +3474,27 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "60-hour-yin-yoga-sound-immersion-2027-04-01",
+      "title": "60-hour Yin Yoga & Sound Immersion",
+      "date": "2027-04-01",
+      "endDate": "2027-04-11",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Ashtari, Kuta Lombok",
+      "link": "https://www.ashtarilombok.com/yin-yoga-sound-immersion-training",
+      "summary": "An eleven-day training with Free combining yin yoga, sound, chanting and group practice.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Sound healing"
+      ]
+    },
+    {
       "id": "xanadu-2027-04-03",
       "title": "Yoga Immersion Week",
       "date": "2027-04-03",
@@ -2583,6 +3514,48 @@ window.HTL_DATA = {
         "Yoga",
         "Breathwork",
         "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "advanced-longboard-retreat-with-yoga-2027-04-11",
+      "title": "Advanced Longboard Retreat with Yoga",
+      "date": "2027-04-11",
+      "endDate": "2027-04-18",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Village, Kuta",
+      "link": "https://xanadusurf.com/advanced-longboard-training/",
+      "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "surf-yoga-retreat-2027-04-19",
+      "title": "Surf & Yoga Retreat",
+      "date": "2027-04-19",
+      "endDate": "2027-04-25",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Puri Rinjani and Ashtari, Kuta",
+      "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+      "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
         "Retreats"
       ]
     },
@@ -2610,6 +3583,29 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "gili-air-island-retreat-munay-temple-2027-04-27",
+      "title": "Gili Air Island Retreat · Munay Temple",
+      "date": "2027-04-27",
+      "endDate": "2027-05-05",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": null,
+      "area": "gili-air",
+      "location": "Gili Air",
+      "link": "https://www.munaytemple.org/retreats/gili-air",
+      "summary": "A small group explores breathwork, qigong and meditation over eight nights. Ask Sophie for the villa details.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Meditation",
+        "Breathwork",
+        "Qigong",
+        "Retreats"
+      ]
+    },
+    {
       "id": "xanadu-2027-05-08",
       "title": "Yoga Immersion Week",
       "date": "2027-05-08",
@@ -2633,6 +3629,26 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "50-hour-yoga-for-surfers-2027-05-10",
+      "title": "50-hour Yoga for Surfers",
+      "date": "2027-05-10",
+      "endDate": "2027-05-16",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Ashtari, Kuta Lombok",
+      "link": "https://www.ashtarilombok.com/kopie-von-yin-yoga-sound-immersion",
+      "summary": "A specialist training with Ash for teachers interested in adapting yoga to surfers.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
       "id": "mana-course-2027-05-17",
       "title": "200-hour Yoga Teacher Training",
       "date": "2027-05-17",
@@ -2650,6 +3666,29 @@ window.HTL_DATA = {
       "eventKind": "multi-day",
       "practices": [
         "Yoga"
+      ]
+    },
+    {
+      "id": "a-deeper-practice-2027-05-21",
+      "title": "A Deeper Practice",
+      "date": "2027-05-21",
+      "endDate": "2027-05-25",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 1,
+      "area": "selong-belanak",
+      "location": "Segara Lombok, Selong Belanak",
+      "link": "https://www.ashtarilombok.com/yoga-retreat-lombok-a-deeper-practice",
+      "summary": "Five days of Ashtanga, vinyasa, breathwork and workshops with Jade at the beach.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
       ]
     },
     {
@@ -2676,6 +3715,27 @@ window.HTL_DATA = {
       ]
     },
     {
+      "id": "advanced-longboard-retreat-with-yoga-2027-05-23",
+      "title": "Advanced Longboard Retreat with Yoga",
+      "date": "2027-05-23",
+      "endDate": "2027-05-30",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Village, Kuta",
+      "link": "https://xanadusurf.com/advanced-longboard-training/",
+      "summary": "A coaching week for experienced longboarders with filmed surf sessions and restorative yoga. Check the surfing requirements.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
       "id": "mana-course-2027-06-10",
       "title": "50-hour Yin Yoga Teacher Training",
       "date": "2027-06-10",
@@ -2693,6 +3753,50 @@ window.HTL_DATA = {
       "eventKind": "multi-day",
       "practices": [
         "Yoga"
+      ]
+    },
+    {
+      "id": "surf-yoga-retreat-2027-06-14",
+      "title": "Surf & Yoga Retreat",
+      "date": "2027-06-14",
+      "endDate": "2027-06-20",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Puri Rinjani and Ashtari, Kuta",
+      "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+      "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xhale-retreat-2027-06-16",
+      "title": "Xhale Retreat",
+      "date": "2027-06-16",
+      "endDate": "2027-06-23",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": null,
+      "area": "gili-air",
+      "location": "Gili Air Lagoon Resort",
+      "link": "https://xhaleretreat.com/",
+      "summary": "Seven nights with daily breathwork, yoga and sound sessions on Gili Air. Check room options with the hosts.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Sound healing",
+        "Breathwork",
+        "Retreats"
       ]
     },
     {
@@ -2777,6 +3881,71 @@ window.HTL_DATA = {
       "location": "Xanadu Boutique Retreat, Kuta Lombok",
       "link": "https://xanadusurf.com/yoga-wellness-retreat/",
       "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "60-hour-yin-yoga-sound-immersion-2027-08-01",
+      "title": "60-hour Yin Yoga & Sound Immersion",
+      "date": "2027-08-01",
+      "endDate": "2027-08-11",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Ashtari, Kuta Lombok",
+      "link": "https://www.ashtarilombok.com/yin-yoga-sound-immersion-training",
+      "summary": "An eleven-day training with Free combining yin yoga, sound, chanting and group practice.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Sound healing"
+      ]
+    },
+    {
+      "id": "surf-yoga-retreat-2027-08-16",
+      "title": "Surf & Yoga Retreat",
+      "date": "2027-08-16",
+      "endDate": "2027-08-22",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 1,
+      "area": "kuta",
+      "location": "Puri Rinjani and Ashtari, Kuta",
+      "link": "https://www.ashtarilombok.com/surf-yoga-retreat",
+      "summary": "Six days on the water and daily practice at Ashtari. The stay is at Puri Rinjani.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "a-deeper-practice-2027-10-01",
+      "title": "A Deeper Practice",
+      "date": "2027-10-01",
+      "endDate": "2027-10-05",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 1,
+      "area": "selong-belanak",
+      "location": "Segara Lombok, Selong Belanak",
+      "link": "https://www.ashtarilombok.com/yoga-retreat-lombok-a-deeper-practice",
+      "summary": "Five days of Ashtanga, vinyasa, breathwork and workshops with Jade at the beach.",
       "checkedAt": "2026-12-17",
       "recurring": false,
       "eventKind": "multi-day",
