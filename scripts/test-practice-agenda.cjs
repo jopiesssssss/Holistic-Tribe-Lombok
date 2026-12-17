@@ -24,7 +24,7 @@ console.log('14 agenda checks passed: practice tags, WITA, expiry, ongoing retre
 const dec={date:'2026-12-17',day:4,time:'19:30'};
 const next=(when,selection='all')=>logic.upcomingWeek(data.weekly,when,selection).flatMap(g=>g.items);
 assert.equal(next(dec,'today').length,0);
-assert.equal(next(dec,'tomorrow').length,23);
+assert.equal(next(dec,'tomorrow').length,24);
 assert.equal(next(dec,'tomorrow').filter(x=>x.type==='Pilates'&&x.facilitatorId===18).length,1);
 assert(next(dec,'tomorrow').some(x=>x.facilitatorId===19));
 assert.equal(next({date:'2026-12-21',day:1,time:'00:00'}).filter(x=>[8,18].includes(x.facilitatorId)).length,0);
@@ -36,7 +36,7 @@ assert.equal(new Set([...data.weekly,...data.events].map(x=>x.id)).size,data.wee
 console.log('10 rolling calendar checks passed.');
 
 const week=logic.programme(data,dec);
-assert.deepEqual(week.map(day=>day.items.length),[0,24,27,23,22,18,14]);
+assert.deepEqual(week.map(day=>day.items.length),[0,25,27,23,23,19,15]);
 assert(week[1].items.some(x=>x.title==='Flowing Chakras'));
 assert(week[3].items.some(x=>x.title==='Usui Reiki Level 1'));
 assert.equal(week[3].items.some(x=>x.title==='Yoga Immersion Week'),false,'Show the start only');
@@ -47,3 +47,9 @@ assert.equal(logic.programme(data,{date:'2026-12-31',time:'23:55',day:4})[1].dat
 assert.equal(logic.programme(data,{date:'2026-12-18',day:5,time:'10:00'})[0].items.some(x=>x.time && x.time<='10:00'),false);
 for (const day of week) assert.equal(new Set(day.items.map(x=>[x.title,x.location,x.time].join('|'))).size,day.items.length);
 console.log('Weekly overview, one-off events, daily sharing and year boundary passed.');
+
+const anema = data.weekly.find(x=>x.id==='anema-morning-yoga');
+assert.deepEqual(week.map(day=>day.items.includes(anema)),[false,true,false,false,true,true,true]);
+assert(logic.shareWeek(data,{date:'2026-12-18',day:5,time:'06:00'})[0].items.includes(anema));
+assert(!logic.validSession(anema,'2027-01-18'));
+assert.equal(anema.area,'north');

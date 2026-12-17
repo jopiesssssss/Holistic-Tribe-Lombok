@@ -3024,6 +3024,60 @@ window.HTL_DATA = {
           "https://jessbreatheandflow.com/retreats/"
         ]
       }
+    },
+    {
+      "id": 43,
+      "name": "Anema Wellness & Resort Gili Lombok",
+      "slug": "anema-resort-gili-lombok",
+      "url": "/facilitators/anema-resort-gili-lombok/",
+      "logoText": "AN",
+      "region": "Sire Beach",
+      "area": "north",
+      "location": "Jl. Pantai Sira, Sigar Penjalin, Tanjung, North Lombok 83352",
+      "lat": -8.368766,
+      "lng": 116.114601,
+      "description": "Weekday morning yoga and traditional massage at Sire Beach on the north coast of Lombok.",
+      "profileLead": "Start the day with yoga by the sea, or book a massage overlooking Sire Beach.",
+      "about": "Anema sits on the north coast of Lombok, across the water from the Gili Islands. You can reach the resort by road from Bangsal. The yoga class combines gentle movement, breathing and relaxation, and is open to beginners.",
+      "overview": "Anema sits on the north coast of Lombok, across the water from the Gili Islands. You can reach the resort by road from Bangsal. The yoga class combines gentle movement, breathing and relaxation, and is open to beginners.",
+      "availabilityNote": "If you’re staying elsewhere, book before you travel and ask where to meet. For a beach massage, request an outdoor spot when you book.",
+      "categories": [
+        "Yoga",
+        "Massage"
+      ],
+      "offerings": [
+        "Morning yoga",
+        "Traditional massage",
+        "Beachfront spa"
+      ],
+      "links": {
+        "website": "https://anemaresortgililombok.com/",
+        "booking": "https://anemaresortgililombok.com/yoga-class/",
+        "instagram": "https://www.instagram.com/anemaresortlombok/",
+        "facebook": "",
+        "whatsapp": "https://wa.me/628113896669",
+        "email": "stay@anemaresortgililombok.com",
+        "map": "https://www.google.com/maps/search/?api=1&query=Anema+Wellness+%26+Resort+Gili+Lombok%2C+Sigar+Penjalin"
+      },
+      "website": "https://anemaresortgililombok.com/",
+      "actionLabel": "Visit Anema",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://anemaresortgililombok.com/yoga-class/",
+          "https://anemaresortgililombok.com/spa-wellness/",
+          "https://anemaresortgililombok.com/contact-us/",
+          "https://www.traveloka.com/en-en/activities/indonesia/product/yoga-class-by-anema-resort-7996131379808",
+          "https://www.traveloka.com/en-en/activities/indonesia/product/beachfront-spa-by-anema-resort-4768464656634",
+          "https://www.hotelsekitar.com/hotel/1134147"
+        ]
+      }
     }
   ],
   "events": [
