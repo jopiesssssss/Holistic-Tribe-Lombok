@@ -35,7 +35,7 @@ def main():
  home=head('Yoga, sound healing & wellness in Lombok | Holistic Tribe','Discover yoga, sound healing, massage, breathwork and retreats in Lombok and the Gili Islands. Find local providers and connect directly.')+'<body class="island-home" data-page="home">'+header(True)+f'''
 <main>
 <section class="container island-hero" aria-labelledby="home-title">
- <div class="island-hero-copy"><span class="small-label hero-label">Lombok & the Gili Islands</span><h1 id="home-title">Find your<br><em>holistic facilitator.</em></h1><p class="hero-intro">Yoga, sound healing, massage & more.<br>Discover local people and places, and find something you’d love to experience.</p>
+ <div class="island-hero-copy"><h1 id="home-title">Find your <em>holistic adventure</em> <span>in Lombok and the Gilis.</span></h1><p class="hero-intro">Yoga, sound healing, massage & more.<br>Discover local people and places, and find something you’d love to experience.</p>
  <form class="island-search" action="/facilitators/" method="get"><div class="search-field"><label for="home-practice">What would you like to try?</label><select id="home-practice" name="practice">{options}</select></div><div class="search-field"><label for="home-place">Where are you staying?</label><select id="home-place" name="place">{place_options}</select></div><button class="island-button" type="submit">Let’s explore <span aria-hidden="true">↗</span></button></form>
  <div class="hero-facts"><span><i></i>{len(fs)} local providers</span><span>Free to explore</span><span>Connect directly</span></div>
  </div>
