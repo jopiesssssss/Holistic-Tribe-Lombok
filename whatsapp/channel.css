@@ -1,0 +1,92 @@
+.channel-page {
+  display:grid;
+  grid-template-columns: minmax(0,1.14fr) minmax(0,1fr);
+  grid-template-areas:"pitch sample" "scan sample" "share share";
+  gap:32px clamp(36px,6vw,92px);
+  align-items:center;
+  max-width:1100px;
+  padding:clamp(34px,4vw,70px) 0 42px;
+  color:var(--island-ink);
+}
+.channel-page p,.channel-page h1,.channel-page h2 {margin:0}
+.pitch {grid-area:pitch;align-self:end}
+.channel-page .edition,.channel-page .message h2 {
+  font:600 11px/1.5 Inter,sans-serif;letter-spacing:.15em;
+  text-transform:uppercase;display:flex;align-items:center;gap:12px;color:#496450
+}
+.edition svg,.benefits svg {fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.edition svg {color:#ae722e}
+.channel-page h1 {
+  font:600 clamp(45px,5.25vw,77px)/.99 var(--island-serif);
+  letter-spacing:-.043em;color:#1c4031;margin:24px 0;
+}
+.channel-page h1 em {color:#4d7154;font-weight:500}
+.pitch .lead-in {font-size:clamp(16px,1.25vw,18px);line-height:1.65;max-width:45ch;margin-bottom:26px}
+.channel-page .join {
+  display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  padding:15px 26px;background:#087346;color:#fff;border-radius:35px;
+  font:600 16px/1.4 Inter,sans-serif;transition:background .2s;
+}
+.join .channel-icon {width:23px;height:23px}
+.join span {margin-left:7px;font-size:19px}
+.channel-page .join:hover {background:#095236}
+.pitch .hint {margin:10px 0 0;font-size:13px;color:#516859}
+.benefits {margin:34px 0 0;padding:0;display:grid;gap:17px}
+.benefits li {display:flex;align-items:flex-start;gap:15px;list-style:none;font-size:15px;line-height:1.58;max-width:47ch}
+.benefits svg {width:23px;height:23px;color:#52735b}
+.sample {
+  grid-area:sample;align-self:center;overflow:hidden;
+  border-radius:24px;background:#fffef9;box-shadow:0 12px 48px #40311116;
+  border:1px solid #e3dfd1;width:100%;max-width:462px;justify-self:center
+}
+.morning-cover {display:block;width:100%;height:auto}
+.message {padding:22px clamp(16px,2.1vw,30px) 24px;font-size:14px;line-height:1.48}
+.channel-page .message h2 {column-gap:10px;justify-content:space-between;flex-wrap:wrap}
+.message h2 span {font-weight:500;letter-spacing:0;text-transform:none;font-size:13px}
+.message p {margin:10px 0}
+.message .entry {display:grid;grid-template-columns:1fr auto;align-items:center;padding:11px 0;border-top:1px solid #e2e4d7;gap:6px}
+.entry strong {display:block;font-weight:600;font-size:15px;color:#173b2e}
+.entry small,.entry em {display:block;color:#546758;font-size:13px}
+.entry:hover strong {text-decoration:underline;text-underline-offset:3px}
+.entry .arrow {font-size:20px}
+.channel-page .under {display:inline-block;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:#22583e}
+.channel-page .under:hover {color:#75451a}
+.message .under {margin-top:8px}
+.scan {grid-area:scan;align-self:start;border-top:1px solid #cfd7c8;padding-top:26px;display:flex;align-items:center;gap:22px}
+.scan>a {flex:0 0 156px}
+.scan img {display:block;border-radius:12px;border:1px solid #e4e6d9}
+.scan h2 {font:600 32px/1.1 var(--island-serif);letter-spacing:-.02em;color:#264933}
+.scan p {font-size:14px;margin:6px 0 10px;max-width:31ch}
+.scan .under {font-size:13px}
+.share-channel {grid-area:share;display:flex;align-items:center;justify-content:center;gap:20px;padding:8px 0}
+.share-channel .join {display:none}
+@media(max-width:990px) {
+  .channel-page {gap:24px 32px}
+  .scan {gap:14px}
+  .scan>a {flex-basis:134px}
+  .scan img {width:134px;height:134px}
+  .pitch .hint {font-size:12px}
+  .benefits {margin-top:24px;gap:12px}
+  .benefits li {font-size:14px}
+}
+@media(max-width:760px) {
+  .channel-page {grid-template-columns:minmax(0,1fr);grid-template-areas:"pitch" "sample" "share" "scan";max-width:490px;padding:30px 0 36px;gap:25px}
+  .pitch,.share-channel {text-align:center}
+  .edition {justify-content:center}
+  .channel-page h1 {font-size:clamp(36px,10.6vw,56px);margin:18px 0}
+  .pitch .lead-in {margin:0 auto 20px;font-size:16px;line-height:1.55}
+  .channel-page .join {width:100%;max-width:360px;padding:13px;font-size:15px}
+  .benefits {text-align:left;max-width:400px;margin:25px auto 0}
+  .benefits li {gap:12px}
+  .share-channel {flex-direction:column;gap:15px;padding:0}
+  .share-channel .join {display:inline-flex}
+  .scan {padding-top:20px}
+  .scan h2 {font-size:27px}
+  .scan p {font-size:13px;line-height:1.5}
+  .channel-page .message h2 {font-size:10px}
+}
+@media(max-width:359px) {
+  .scan {flex-direction:column;text-align:center}
+  .scan img {width:156px;height:156px}
+  .join span {display:none}
+}
