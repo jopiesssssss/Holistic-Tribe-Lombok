@@ -2263,6 +2263,31 @@
       "practices": [
         "Meditation"
       ]
+    },
+    {
+      "id": "anema-morning-yoga",
+      "title": "Morning Yoga at Sire Beach",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "06:30",
+      "endTime": null,
+      "type": "Yoga",
+      "facilitatorId": 43,
+      "area": "north",
+      "location": "Anema Resort, Sire Beach",
+      "link": "https://anemaresortgililombok.com/yoga-class/",
+      "summary": "A beachside class with gentle movement and breath awareness. The rate is US$25 per person per hour. A mat, towel, water and fresh juice are included. Reserve in advance and arrive ten minutes early. Outdoor classes depend on the weather. If you’re visiting for the day, confirm access with Anema when booking.",
+      "checkedAt": "2026-12-17",
+      "validUntil": "2027-01-16",
+      "reviewSchedule": true,
+      "practices": [
+        "Yoga"
+      ]
     }
   ],
   "schedules": [
@@ -2381,6 +2406,16 @@
         "Meditation",
         "Breathwork",
         "Sound healing"
+      ]
+    },
+    {
+      "facilitatorId": 43,
+      "area": "north",
+      "link": "https://anemaresortgililombok.com/yoga-class/",
+      "summary": "Weekday yoga at Sire Beach. Contact Anema for a single session and confirm your spot in advance.",
+      "checkedAt": "2026-12-17",
+      "practices": [
+        "Yoga"
       ]
     }
   ],

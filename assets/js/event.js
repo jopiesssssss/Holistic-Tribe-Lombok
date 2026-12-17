@@ -5,6 +5,7 @@
   const ashtari={name:'Ashtari Yoga & Retreat',address:'Ashtari Estate, Road to Mawun, Prabu, Kuta',point:[-8.8828506,116.2644069]};
   const zora={name:'Zora Yoga',address:'Upstairs at Kenza, Jl. Raya Kuta No. 5, Kuta',point:[-8.8912876,116.2766751]};
   const venues={
+    'Anema Resort, Sire Beach':{name:'Anema Wellness & Resort Gili Lombok',address:'Jl. Pantai Sira, Sigar Penjalin, Tanjung, North Lombok 83352',point:[-8.368766,116.114601],map:'https://www.google.com/maps/search/?api=1&query=Anema+Wellness+%26+Resort+Gili+Lombok%2C+Sigar+Penjalin'},
     'Namaha Yoga & Pilates by Indra, Mataram':{name:'Namaha Yoga & Pilates by Indra',address:'Jl. Ayodya Gading No. 3, Pagesangan Timur, Mataram',point:[-8.5964107,116.1121312]},
     'Flowers & Fire Yoga Garden, Gili Air':{name:'Flowers & Fire Yoga Garden',address:'Jl. Mojo, Gili Air',point:[-8.3598691,116.0837415],map:'https://maps.app.goo.gl/WtP6xgwXLHemonoi7'},
     'Flowers & Fire Seaside Yoga, Gili Air':{name:'Flowers & Fire Seaside Yoga',address:'North coast, Gili Air',point:[-8.3523929,116.0864652],map:'https://maps.app.goo.gl/GTEaDvq6yhZUd9Nd9'},
@@ -81,7 +82,7 @@
   const time=x=>x.time?x.time+(x.endTime?' – '+x.endTime:'')+' WITA':'';
   const dayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   const dateLabel=multi?fmt(date,false)+' – '+fmt(end,false):fmt(date);
-  const repeat=frequency==='weekly'?'Every '+new Intl.ListFormat('en-GB').format(item.days.map(d=>dayNames[d]))+(item.validUntil?'. Schedule confirmed through '+fmt(item.validUntil,false)+'.':'.'):'';
+  const repeat=frequency==='weekly'?'Every '+new Intl.ListFormat('en-GB').format(item.days.map(d=>dayNames[d]))+(item.validUntil?(item.reviewSchedule?'. Schedule review due ':'. Schedule confirmed through ')+fmt(item.validUntil,false)+'.':'.'):'';
   const venue=venues[item.location];
   const places=venue?[].concat(venue):[{name:item.location,address:'Ask the host for the exact meeting point.',area:true}];
   const intro={
@@ -119,7 +120,7 @@
       ${external(item.link,booking,'island-button')}
     </div>
     <div class="event-columns">
-      <section class="event-info"><h2>${item.summary?'About this '+item.type.toLowerCase():'Before you go'}</h2>
+      <section class="event-info"><h2>${item.summary?(item.type==='Yoga'?'About this class':'About this '+item.type.toLowerCase()):'Before you go'}</h2>
       <p>${esc(about)}</p>
       ${repeat?'<p class="repeat-note">'+esc(repeat)+'</p>':''}
       ${f?`<div class="event-host"><span class="event-kicker">Facilitator</span><h3>${esc(f.name)}</h3>
