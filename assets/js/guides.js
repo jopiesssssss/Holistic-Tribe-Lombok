@@ -50,18 +50,18 @@
     const events=result.events.slice(0,3).map(x=>card(x)).join('');
     const schedules=result.schedules.slice(0,3).map(item=>{
       const f=providers.get(item.facilitatorId);
-      return `<article class="guide-agenda-card"><h4>${esc(f?.name||'Provider timetable')}</h4><p>${esc(item.summary)}</p><a href="${esc(item.link)}" target="_blank" rel="noopener">Open current timetable ↗</a></article>`;
+      return `<article class="guide-agenda-card"><h4>${esc(f?.name||'Facilitator timetable')}</h4><p>${esc(item.summary)}</p><a href="${esc(item.link)}" target="_blank" rel="noopener">Open current timetable ↗</a></article>`;
     }).join('');
     const columns=[];
     if(weekly||schedules)columns.push('<div class="guide-agenda-group"><h3>'+(weekly?'Next classes':'Studio timetables')+'</h3>'+(weekly||schedules)+'</div>');
     if(events)columns.push('<div class="guide-agenda-group"><h3>Events & retreats</h3>'+events+'</div>');
-    if(!columns.length)columns.push('<p>Check with a local provider for the next available session.</p>');
+    if(!columns.length)columns.push('<p>Check with a local facilitator for the next available session.</p>');
     target.innerHTML='<div class="guide-agenda-columns">'+columns.join('')+'</div>';
     const query=encodeURIComponent(practice).replaceAll('%20','+');
     const href=events&&!weekly&&!schedules?'/agenda/?practice='+query+'&view=events':weekly||schedules?'/agenda/?practice='+query:'/facilitators/?practice='+query;
     document.querySelectorAll('[data-listing-route]').forEach(a=>{
       a.href=href;
-      a.textContent=(events&&!weekly&&!schedules?'See programmes & dates':weekly||schedules?'View all class times':'Find a local provider')+' ↗';
+      a.textContent=(events&&!weekly&&!schedules?'See programmes & dates':weekly||schedules?'View all class times':'Find a local facilitator')+' ↗';
     });
   }
   render();setInterval(render,60000);

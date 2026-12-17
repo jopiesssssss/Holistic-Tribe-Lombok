@@ -39,7 +39,7 @@ const cardPreviews = {
 };
 function facilitatorCard(f){
   const localPhoto = (f.image || '').startsWith('/assets/');
-  const visual = localPhoto ? '<img src="'+escapeHtml(cardPreviews[f.image] || f.image)+'" alt="" loading="lazy" width="600" height="400" />' : '<span class="provider-monogram" aria-hidden="true">'+escapeHtml(f.logoText || 'HT')+'</span><span class="provider-visual-label">'+escapeHtml(f.categories[0] || 'Explore')+'</span>';
+  const visual = localPhoto ? '<img class="'+(f.id===9||f.id===24?'provider-logo':'')+'" src="'+escapeHtml(cardPreviews[f.image] || f.image)+'" alt="" loading="lazy" width="600" height="400" />' : '<span class="provider-monogram" aria-hidden="true">'+escapeHtml(f.logoText || 'HT')+'</span><span class="provider-visual-label">'+escapeHtml(f.categories[0] || 'Explore')+'</span>';
   return '<a class="island-provider-card" href="'+escapeHtml(f.url)+'"><div class="provider-visual tone-'+(f.id % 4)+'">'+visual+'</div><div class="provider-copy"><span class="small-label">'+escapeHtml(f.region)+'</span><h3>'+escapeHtml(f.name)+'</h3><p>'+escapeHtml(f.description)+'</p><div class="provider-card-bottom"><span>'+escapeHtml(f.categories.slice(0,2).join(' · '))+'</span><span class="round-arrow" aria-hidden="true">↗</span></div></div></a>';
 }
 
@@ -176,10 +176,10 @@ function initFacilitators(){
       const text = [f.name, f.region, f.location, f.description, ...f.categories].join(' ').toLowerCase();
       return (!q || text.includes(q)) && (!active || f.categories.includes(active)) && (!place || places[place].regions.includes(f.region));
     });
-    const empty = '<div class="empty-state"><strong>No '+escapeHtml(active || 'matching')+' providers listed'+(place?' in '+escapeHtml(places[place].name):'')+' yet.</strong><p>Try another practice or explore the options elsewhere on Lombok and the Gili Islands.</p><a class="pill-link" href="/facilitators/'+(active?'?practice='+encodeURIComponent(active):'')+'">Explore '+escapeHtml(active || 'all providers')+' across the islands →</a></div>';
+    const empty = '<div class="empty-state"><strong>No '+escapeHtml(active || 'matching')+' facilitators listed'+(place?' in '+escapeHtml(places[place].name):'')+' yet.</strong><p>Try another practice or explore the options elsewhere on Lombok and the Gili Islands.</p><a class="pill-link" href="/facilitators/'+(active?'?practice='+encodeURIComponent(active):'')+'">Explore '+escapeHtml(active || 'all facilitators')+' across the islands →</a></div>';
     if(place==='kuta')items.sort((a,b)=>Number(a.region!=='Kuta Lombok')-Number(b.region!=='Kuta Lombok'));
     grid.innerHTML = items.length ? items.map(f => facilitatorCard(f)).join('') : empty;
-    count.textContent = items.length+' provider'+(items.length===1?'':'s')+' shown'+(place?' · '+places[place].name:' · Lombok & the Gili Islands');
+    count.textContent = items.length+' facilitator'+(items.length===1?'':'s')+' shown'+(place?' · '+places[place].name:' · Lombok & the Gili Islands');
     const pinned=items.filter(f=>f.lat&&f.lng);
     const toggle=$('[data-map-toggle]');
     if(toggle){
@@ -188,7 +188,7 @@ function initFacilitators(){
       if(toggle.hidden)section.hidden=true;
       toggle.setAttribute('aria-expanded',String(!section.hidden));
       toggle.textContent=section.hidden?'Show map ('+pinned.length+')':'Hide map';
-      $('[data-map-note]').textContent=items.length>pinned.length ? (items.length-pinned.length)+' without a confirmed map point. Check the profile for meeting details.' : '';
+      $('[data-map-note]').textContent=items.length>pinned.length ? 'Showing confirmed locations only.' : '';
       if(!section.hidden)renderMap(pinned);
     }else renderMap(pinned);
     if(updateUrl){

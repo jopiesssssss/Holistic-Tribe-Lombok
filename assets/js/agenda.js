@@ -122,7 +122,7 @@
     if(area.value)filters.set('place',area.value);
     const category=practice.value||type.value;
     if(providers.size && Array.from(providers.values()).some(f=>f.publicationStatus==='published'&&f.categories.includes(category))) filters.set('practice',category);
-    return `<div class="agenda-empty"><h3>No matching sessions for this selection.</h3><p>Check with a local provider for private sessions or other dates.</p><a class="agenda-book" href="/facilitators/?${esc(filters.toString())}">Explore providers ↗</a> <button type="button" class="agenda-reset" data-empty-reset>Reset filters</button></div>`;
+    return `<div class="agenda-empty"><h3>No matching sessions for this selection.</h3><p>Check with a local facilitator for private sessions or other dates.</p><a class="agenda-book" href="/facilitators/?${esc(filters.toString())}">Explore facilitators ↗</a> <button type="button" class="agenda-reset" data-empty-reset>Reset filters</button></div>`;
   }
   const mobileFilter=$('#open-filters');
   mobileFilter.addEventListener('click',()=>mobileFilter.setAttribute('aria-expanded',String(mobileFilter.getAttribute('aria-expanded')!=='true')));

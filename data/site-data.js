@@ -126,7 +126,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "contentSubmitted": true,
       "editorialOrder": 0
     },
@@ -230,7 +230,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "contentSubmitted": true,
       "editorialOrder": 1
     },
@@ -341,7 +341,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://static.wixstatic.com/media/41788a_43bbb5a7c77e43558a77bbeb74961758~mv2.png"
     },
     {
@@ -453,7 +453,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://manalombok.com/wp-content/uploads/2024/09/Mana-Lombok-Yoga-and-Retreats-17.webp"
     },
     {
@@ -474,7 +474,7 @@ window.HTL_DATA = {
       "logoText": "C",
       "slug": "cocoon-healing-hut-kuta-lombok",
       "url": "/facilitators/cocoon-healing-hut-kuta-lombok/",
-      "profileLead": "A retreat venue and small accommodation near Kuta Lombok. The provider currently reports a pause in on-site physical treatments.",
+      "profileLead": "A retreat venue and small accommodation near Kuta Lombok. The facilitator currently reports a pause in on-site physical treatments.",
       "overview": "Cocoon offers a venue for hosted retreats and accommodation. Its website reports paused on-site physical treatments during restructuring; Reiki and sound sessions are still described separately, so confirm availability before booking.",
       "about": "Cocoon Healing Hut describes itself as a small sanctuary on a hill in Lombok, designed for people who want to slow down, reconnect and support well-being in body, mind and soul. The site says it is about ten minutes by scooter east of Kuta, with views over rice fields, villages and the sea.",
       "practicesIntro": "Retreat hosting and accommodation; Reiki and sound sessions are subject to direct availability checks.",
@@ -546,7 +546,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "The provider reports that on-site physical treatments are paused during restructuring. Please email to confirm whether Reiki, sound sessions or retreat stays are currently available.",
+      "availabilityNote": "The facilitator reports that on-site physical treatments are paused during restructuring. Please email to confirm whether Reiki, sound sessions or retreat stays are currently available.",
       "imageSource": "https://cocoon-healing.com/media/pages/home/start/cocoon-healing-hut/7936fb86a0-1641236941/chillipictures-lombok-drop-in-surf-camp-108-400x.jpg"
     },
     {
@@ -610,7 +610,7 @@ window.HTL_DATA = {
         },
         {
           "title": "Direct contact",
-          "text": "Use the provider’s WhatsApp to confirm the session and meeting point."
+          "text": "Use the facilitator’s WhatsApp to confirm the session and meeting point."
         }
       ],
       "reasons": [
@@ -860,7 +860,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://myspalombok.com/img/carousel/webp/MY%20SPA-25.webp"
     },
     {
@@ -995,7 +995,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "contentSubmitted": true,
       "editorialOrder": 2,
       "imageSource": "Provider-supplied photographs",
@@ -1113,14 +1113,14 @@ window.HTL_DATA = {
           "https://www.h2oyogaandmeditation.com/contact-us/",
           "https://h2oyogaandmeditation.wordpress.com/contact/"
         ],
-        "note": "Official site confirms Gili Air location, yoga, meditation, Reiki, massage and current WhatsApp. Existing email supported by historical provider page; current contact page masks the email in retrieved text.",
+        "note": "Official site confirms Gili Air location, yoga, meditation, Reiki, massage and current WhatsApp. Existing email supported by historical facilitator page; current contact page masks the email in retrieved text.",
         "contactFieldsChecked": [
           "website",
           "whatsapp"
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://www.h2oyogaandmeditation.com/wp-content/uploads/2018/04/front-logo-copy-1.png"
     },
     {
@@ -1213,7 +1213,7 @@ window.HTL_DATA = {
         "sources": [
           "https://slowgiliair.com/experiences/slow-spa-yoga/"
         ],
-        "note": "Official page confirms Gili Air spa/yoga and public email/WhatsApp. Placeholder website fixed. Removed a My Spa Lombok image incorrectly used for this provider.",
+        "note": "Official page confirms Gili Air spa/yoga and public email/WhatsApp. Placeholder website fixed. Removed a My Spa Lombok image incorrectly used for this facilitator.",
         "contactFieldsChecked": [
           "website",
           "whatsapp",
@@ -1221,7 +1221,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://slowgiliair.com/wp-content/uploads/2024/05/slow-spa.jpg"
     },
     {
@@ -1324,7 +1324,7 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator.",
       "imageSource": "https://images.squarespace-cdn.com/content/v1/65cae9c98c445d6af1178fc7/f25885b4-6a61-4145-b4c8-5a4e737868a9/426988832.jpg",
       "mapLabel": "Entrance via Freedive Gili"
     },
@@ -1424,7 +1424,7 @@ window.HTL_DATA = {
         "contactFieldsChecked": [],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider."
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator."
     },
     {
       "id": 15,
@@ -1519,11 +1519,11 @@ window.HTL_DATA = {
         "sources": [
           "https://tetebatu.com/"
         ],
-        "note": "Existing record is explicitly a destination concept rather than a named operator. Linked site is a tour service; no evidence for the claimed yoga/meditation retreat provider. Removed from active discovery; Tetebatu travel guide retained.",
+        "note": "Existing record is explicitly a destination concept rather than a named operator. Linked site is a tour service; no evidence for the claimed yoga/meditation retreat facilitator. Removed from active discovery; Tetebatu travel guide retained.",
         "contactFieldsChecked": [],
         "confirmedByProvider": false
       },
-      "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider."
+      "availabilityNote": "Please confirm the current schedule, location and availability directly with the facilitator."
     },
     {
       "id": 16,
@@ -1611,7 +1611,7 @@ window.HTL_DATA = {
         "contactFieldsChecked": [],
         "confirmedByProvider": false
       },
-      "availabilityNote": "The provider’s website was unavailable during this review. A venue partner corroborates Reiki and breathwork, but current sessions and location still need confirmation.",
+      "availabilityNote": "The facilitator’s website was unavailable during this review. A venue partner corroborates Reiki and breathwork, but current sessions and location still need confirmation.",
       "imageSource": "https://static.wixstatic.com/media/7205a5_3de46b15906b45d5bec8c7cc9481437d~mv2.jpg/v1/fill/w_490,h_397,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7205a5_3de46b15906b45d5bec8c7cc9481437d~mv2.jpg"
     },
     {
@@ -1634,7 +1634,7 @@ window.HTL_DATA = {
       "profileLead": "Yoga classes and breathwork in an adults-only garden setting in central Kuta, with a direct class-booking page.",
       "overview": "Rascals has a yoga shala within its Kuta property. The published programme includes yoga alongside community breathwork and meditation. Visitors can use the class-booking page to see available sessions and reserve a mat.",
       "about": "Rascals has a yoga shala within its Kuta property. The published programme includes yoga alongside community breathwork and meditation. Visitors can use the class-booking page to see available sessions and reserve a mat.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Rascals Kuta Lombok, Kuta, Central Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -1656,7 +1656,7 @@ window.HTL_DATA = {
         "map": "https://maps.app.goo.gl/idEfqW1QkLkqF8qL9"
       },
       "publicationStatus": "published",
-      "availabilityNote": "Use the provider’s current booking calendar. The venue is adults-only; booking a yoga class does not imply access to hotel pools or other facilities.",
+      "availabilityNote": "Use the facilitator’s current booking calendar. The venue is adults-only; booking a yoga class does not imply access to hotel pools or other facilities.",
       "profileTemplate": "source-v1",
       "review": {
         "checkedAt": "2026-11-17",
@@ -1697,7 +1697,7 @@ window.HTL_DATA = {
       "profileLead": "An open-air yoga studio in central Kuta, with classes, workshops and a direct online schedule.",
       "overview": "Zora Yoga is located upstairs in the garden at Kenza in central Kuta. Its website offers yoga classes and events with a booking agenda, making it a useful starting point for a single class or a longer practice during your stay.",
       "about": "Zora Yoga is located upstairs in the garden at Kenza in central Kuta. Its website offers yoga classes and events with a booking agenda, making it a useful starting point for a single class or a longer practice during your stay.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Jl. Raya Kuta No.5, Kuta, Pujut, Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -1718,7 +1718,7 @@ window.HTL_DATA = {
         "map": "https://maps.app.goo.gl/vwFuGwwi6336kbro8"
       },
       "publicationStatus": "published",
-      "availabilityNote": "Check the live agenda for class style, level, available spaces and current prices. The provider lists Monday–Saturday opening; confirm holiday changes directly.",
+      "availabilityNote": "Check the live agenda for class style, level, available spaces and current prices. The facilitator lists Monday–Saturday opening; confirm holiday changes directly.",
       "profileTemplate": "source-v1",
       "review": {
         "checkedAt": "2026-11-17",
@@ -1756,7 +1756,7 @@ window.HTL_DATA = {
       "profileLead": "Yoga and mat Pilates near Selong Belanak, with morning classes and drop-in options for visiting travellers.",
       "overview": "Ola Ola combines a small surf house with yoga and mat Pilates in Selong Belanak. Its published programme includes Morning Flow, Spicy Vinyasa and Yin Yang Yoga. Classes are described as open to different experience levels, with individual classes and passes available.",
       "about": "Ola Ola combines a small surf house with yoga and mat Pilates in Selong Belanak. Its published programme includes Morning Flow, Spicy Vinyasa and Yin Yang Yoga. Classes are described as open to different experience levels, with individual classes and passes available.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Jalan Selong Belanak Kute, Selong Belanak, Praya Barat, Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -1779,7 +1779,7 @@ window.HTL_DATA = {
         "map": "https://www.google.com/maps/search/?api=1&query=Ola+Ola+Lombok+Selong+Belanak+Lombok+Indonesia"
       },
       "publicationStatus": "published",
-      "availabilityNote": "Check the provider’s yoga page for the current timetable and prices. Use email or the booking page for questions; the site lists more than one telephone number.",
+      "availabilityNote": "Check the facilitator’s yoga page for the current timetable and prices. Use email or the booking page for questions; the site lists more than one telephone number.",
       "profileTemplate": "source-v1",
       "review": {
         "checkedAt": "2026-11-17",
@@ -1816,7 +1816,7 @@ window.HTL_DATA = {
       "profileLead": "Spa treatments, yoga and meditation in Kerandangan near Senggigi, with options for visitors who are not staying at the resort.",
       "overview": "Puri Mas offers spa treatments and yoga in its Joglo House or gardens. Its own website explicitly welcomes outside spa visitors by appointment and describes yoga access for non-resident guests. The spa and wellness location is separate from the beachfront resort.",
       "about": "Puri Mas offers spa treatments and yoga in its Joglo House or gardens. Its own website explicitly welcomes outside spa visitors by appointment and describes yoga access for non-resident guests. The spa and wellness location is separate from the beachfront resort.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Puri Mas Spa & Wellness Center, Kerandangan, Senggigi area, West Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -1875,7 +1875,7 @@ window.HTL_DATA = {
       "profileLead": "Surf and yoga stays in Kuta, with two locations and dedicated yoga immersion programmes.",
       "overview": "Xanadu runs two Lombok locations under one brand: Xanadu Village and Xanadu Boutique Retreat. Its offerings focus on surf-and-yoga stays and yoga immersion weeks. Choose the programme and property with the team before booking.",
       "about": "Xanadu runs two Lombok locations under one brand: Xanadu Village and Xanadu Boutique Retreat. Its offerings focus on surf-and-yoga stays and yoga immersion weeks. Choose the programme and property with the team before booking.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Xanadu Village and Xanadu Boutique Retreat, Kuta area, South Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -1906,7 +1906,7 @@ window.HTL_DATA = {
           "https://xanadusurf.com/",
           "https://xanadusurf.com/contact/"
         ],
-        "note": "Two locations under one operator: Village and Boutique Retreat. Present as one provider with two venues, primarily stay/retreat packages. Do not promise drop-in access. Email address is also corroborated by Indonesia’s tourism authority.",
+        "note": "Two locations under one operator: Village and Boutique Retreat. Present as one facilitator with two venues, primarily stay/retreat packages. Do not promise drop-in access. Email address is also corroborated by Indonesia’s tourism authority.",
         "contactFieldsChecked": [
           "website",
           "email"
@@ -1934,7 +1934,7 @@ window.HTL_DATA = {
       "profileLead": "Massage and bodywork at GLAZE House of Wellness in Kuta, with direct contact and online treatment booking.",
       "overview": "GLAZE is a wellness and beauty space in Kuta. This listing focuses on its massage and bodywork treatments; the wider business also offers facials and other beauty services. Use the treatment menu to choose a session and confirm details with the team.",
       "about": "GLAZE is a wellness and beauty space in Kuta. This listing focuses on its massage and bodywork treatments; the wider business also offers facials and other beauty services. Use the treatment menu to choose a session and confirm details with the team.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "GLAZE House of Wellness, Kuta Lombok, Indonesia — confirm the exact meeting point when booking.",
       "gallery": [],
       "offerings": [
@@ -1994,7 +1994,7 @@ window.HTL_DATA = {
       "profileLead": "Yoga classes within a Kuta fitness and community venue, with the current weekly programme published online.",
       "overview": "XENO FIT is primarily a fitness venue, with yoga included in its published class programme. It is an option for visitors who want to combine a yoga session with an active Lombok stay. The broader schedule also includes mat Pilates and fitness classes.",
       "about": "XENO FIT is primarily a fitness venue, with yoga included in its published class programme. It is an option for visitors who want to combine a yoga session with an active Lombok stay. The broader schedule also includes mat Pilates and fitness classes.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "XENO FIT Lombok, Kuta, South Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -2052,7 +2052,7 @@ window.HTL_DATA = {
       "profileLead": "A yoga and retreat space in the south of Gili Meno, with classes, private sessions and retreat-hosting information.",
       "overview": "maoMeno is a yoga resort on Gili Meno. Its own website links a yoga programme, retreat-hosting options and a schedule describing Hatha and Flow practice, with private classes by enquiry. Contact the team to check which sessions are running during your visit.",
       "about": "maoMeno is a yoga resort on Gili Meno. Its own website links a yoga programme, retreat-hosting options and a schedule describing Hatha and Flow practice, with private classes by enquiry. Contact the team to check which sessions are running during your visit.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "maoMeno Yoga Resort, South Gili Meno, Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -2113,7 +2113,7 @@ window.HTL_DATA = {
       "profileLead": "Massage and bodywork within Selong Selo Resort, in the hills above the Selong Belanak area.",
       "overview": "SENJA is the wellness offering at Selong Selo Resort & Villas. The operator’s website describes massage and bodywork as standalone experiences or part of a stay. This listing covers those supported treatments, with appointments and visitor access arranged directly.",
       "about": "SENJA is the wellness offering at Selong Selo Resort & Villas. The operator’s website describes massage and bodywork as standalone experiences or part of a stay. This listing covers those supported treatments, with appointments and visitor access arranged directly.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "SENJA at Selong Selo Resort & Villas, Selong Belanak area, South Lombok, Indonesia",
       "gallery": [],
       "offerings": [
@@ -2174,7 +2174,7 @@ window.HTL_DATA = {
       "profileLead": "Massage services and a space for hosting yoga retreats on Gili Meno, with current bookings arranged through the resort.",
       "overview": "Seri Resort describes massage treatments, a bamboo space for personal yoga practice and facilities for hosting retreats or teacher training. This is one resort listing, including the Amber space, rather than a separate studio with a verified public class timetable.",
       "about": "Seri Resort describes massage treatments, a bamboo space for personal yoga practice and facilities for hosting retreats or teacher training. This is one resort listing, including the Amber space, rather than a separate studio with a verified public class timetable.",
-      "practicesIntro": "Explore the relevant offerings below and use the provider’s current information to plan your visit.",
+      "practicesIntro": "Explore the relevant offerings below and use the facilitator’s current information to plan your visit.",
       "location": "Seri Resort, Gili Meno, Gili Indah, Pemenang, North Lombok, Indonesia",
       "gallery": [],
       "offerings": [
