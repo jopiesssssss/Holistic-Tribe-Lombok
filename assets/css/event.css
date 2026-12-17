@@ -63,3 +63,5 @@
  .event-info small{font-size:11px}
  .event-place iframe{height:225px}
 }
+.event-trail #whatsapp-event{margin-left:auto}
+@media(max-width:420px){.event-trail{gap:8px}.event-trail a,.event-trail button{font-size:12px}.event-trail button{padding:9px 10px}}

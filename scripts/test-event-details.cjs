@@ -3,10 +3,12 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {resolve,venues,otherDates}=require('../assets/js/event.js');
 const {cadence,detailUrl,programme,datedEvents,validSession}=require('../assets/js/agenda.js');
+const {shareCode,sharedSession,dayText,shareWeek,shareParts,whatsappUrl}=require('../assets/js/agenda.js');
 const data=require('../data/agenda.json');
 const people=require('../data/facilitators.json');
 const now={date:'2026-12-17',time:'19:30',day:4};
 function check(item,day){
+  assert.deepEqual(sharedSession(data,shareCode(item,day)),{item,date:day});
   const u=new URL(detailUrl(item,day),'https://www.holistictribelombok.com/');
   assert.equal(u.pathname,'/agenda/event/');
   assert.equal(resolve(data,u.searchParams.get('id'),u.searchParams.get('date')),item);
@@ -49,3 +51,19 @@ const dated=datedEvents(data,now);
 assert.equal(dated.length,new Set(dated.map(d=>detailUrl(d))).size);
 assert(dated.every(d=>resolve(data,d.id,d.date)));
 console.log(count,'class occurrences,',data.events.length,'events and all linked venues and profiles passed.');
+assert.equal(sharedSession(data,'261218-unknown'),null);
+assert.equal(sharedSession(data,shareCode(first,'2026-12-25')),null);
+assert.equal(sharedSession({...data,weekly:[first,first]},shareCode(first,selected.date)),null);
+const edition=shareWeek(data,{date:selected.date,day:5,time:'06:00'});
+assert.deepEqual(edition[0].items,selected.items);
+assert(!shareWeek(data,{date:selected.date,day:5,time:'08:15'})[0].items.includes(first));
+for(const group of edition){
+  const text=dayText(group);
+  const links=s=>s.match(/https:\/\/www\.holistictribelombok\.com\/e\/[^\s]+/g)||[];
+  assert.deepEqual(links(text),group.items.map(x=>'https://www.holistictribelombok.com/e/'+shareCode(x,group.date)));
+  const parts=shareParts(group);
+  if(parts.length)assert.deepEqual(parts.flatMap(links),links(text));
+  for(const part of parts)assert(whatsappUrl(part).length<=1950);
+}
+assert(dayText(selected).includes('_Weekly class_')&&dayText(selected).includes('_Class by date_')&&dayText(selected).includes('✨ _Workshop_'));
+console.log('WhatsApp links, local edition time and complete message parts passed.');

@@ -41,7 +41,7 @@ assert(week[1].items.some(x=>x.title==='Flowing Chakras'));
 assert(week[3].items.some(x=>x.title==='Usui Reiki Level 1'));
 assert.equal(week[3].items.some(x=>x.title==='Yoga Immersion Week'),false,'Show the start only');
 assert.equal(week[1].items.filter(x=>x.facilitatorId===28).length,8);
-assert(logic.dayText(week[1]).includes('18 Dec 2026'));
+assert(logic.dayText(week[1]).includes('Friday, December 18, 2026'));
 assert(!logic.dayText(week[1]).includes('Yoga & Brunch'));
 assert.equal(logic.programme(data,{date:'2026-12-31',time:'23:55',day:4})[1].date,'2027-01-01');
 assert.equal(logic.programme(data,{date:'2026-12-18',day:5,time:'10:00'})[0].items.some(x=>x.time && x.time<='10:00'),false);

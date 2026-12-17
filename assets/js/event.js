@@ -58,7 +58,9 @@
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const params=new URLSearchParams(location.search);
   const target=document.getElementById('event-content');
-  const date=params.get('date'),item=resolve(data,params.get('id'),date);
+  const shared=/^\/e\/([^/]+)\/?$/.exec(location.pathname);
+  const {date,item} = shared ? (logic.sharedSession(data,shared[1])||{}) :
+    {date:params.get('date'),item:resolve(data,params.get('id'),params.get('date'))};
   const back=document.getElementById('return-agenda');
   if(document.referrer){
     const ref=new URL(document.referrer);
@@ -71,8 +73,7 @@
   const f=window.HTL_DATA.facilitators.find(x=>x.id===item.facilitatorId&&x.publicationStatus==='published');
   const now=logic.localNow(), end=item.endDate||date, multi=end>date;
   const frequency=logic.cadence(item,date);
-  const label=logic.isEvent(item)?(frequency==='weekly'?'Weekly '+item.type.toLowerCase():item.type):
-    frequency==='weekly'?'Weekly class':'Class by date';
+  const label=logic.activityLabel(item,date);
   const ended=end<now.date || end===now.date&&item.endTime&&now.time>=item.endTime;
   const underway=!ended&&(date<now.date||date===now.date&&item.time&&item.time<=now.time);
   const days=Math.round((Date.parse(end)-Date.parse(date))/86400000)+1;
@@ -145,6 +146,9 @@
   showVenue(0);
   document.querySelectorAll('[data-venue]').forEach((el,i)=>el.onclick=()=>showVenue(i));
   const copy=document.getElementById('share-event');
+  const whatsapp=document.getElementById('whatsapp-event');
+  whatsapp.href=logic.whatsappUrl(fmt(date)+' · WITA\n'+logic.activityText(item,date));
+  whatsapp.hidden=false;
   copy.hidden=false;
   copy.onclick=async()=>{
     const link=location.origin+logic.detailUrl(item,date);

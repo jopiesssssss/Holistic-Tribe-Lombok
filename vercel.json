@@ -1,4 +1,7 @@
 {
+  "rewrites": [
+    {"source": "/e/:code", "destination": "/agenda/event/index.html"}
+  ],
   "redirects": [
     {
       "source": "/about.html",

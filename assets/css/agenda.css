@@ -112,3 +112,11 @@
  .slot .slot-link{font-size:11px;padding:10px 3px;text-align:center;align-self:start;margin-top:4px}
  .slot[data-cadence=event]{padding-left:11px}
 }
+
+#share-agenda [hidden]{display:none}
+#share-preview{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;overscroll-behavior:contain;height:clamp(170px,42dvh,420px);background:#edf4e9;border-radius:12px;color:#213e32;font:400 14px/1.48 Inter,Arial,sans-serif;margin:16px 0;padding:16px}
+#share-preview a{color:#006458;text-decoration:underline;text-underline-offset:2px;font-size:13px}
+#share-preview em{color:#41604e}
+#share-agenda #copy-status{font-size:13px;line-height:1.45;margin:10px 0 0}
+#share-agenda select{font-size:16px}
+@media(max-width:540px){#share-agenda{padding:18px}#share-preview{padding:12px}#share-preview a{font-size:12px;letter-spacing:-.2px}}

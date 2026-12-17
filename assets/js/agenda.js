@@ -48,12 +48,75 @@
       return {date,weekday,offset,items:[...classes,...starts].sort((a,b)=>(a.time||'24:00').localeCompare(b.time||'24:00'))};
     });
   }
+  // Short, stable links keep the channel readable. The date is local to Lombok.
+  const site='https://www.holistictribelombok.com';
+  function shareCode(item,date){
+    let hash=2166136261;
+    for(const c of item.id)hash=Math.imul(hash^c.charCodeAt(0),16777619)>>>0;
+    return date.slice(2).replace(/-/g,'')+'-'+hash.toString(36);
+  }
+  function sharedSession(data,code){
+    const parts=/^(\d{2})(\d{2})(\d{2})-[a-z0-9]{1,7}$/.exec(code);
+    if(!parts)return null;
+    const date='20'+parts[1]+'-'+parts[2]+'-'+parts[3];
+    const matches=[...data.weekly,...data.events].filter(x=>shareCode(x,date)===code && validSession(x,date));
+    return matches.length===1?{item:matches[0],date}:null;
+  }
+  function activityLabel(item,date){
+    const weekly=cadence(item,date)==='weekly';
+    if(isEvent(item))return weekly?'Weekly '+item.type.toLowerCase():item.type;
+    return weekly?'Weekly class':'Class by date';
+  }
+  function activityText(item,date){
+    const label=activityLabel(item,date);
+    const duration=item.endDate>date?' · '+(1+(Date.parse(item.endDate)-Date.parse(date))/86400000)+' days':'';
+    const place=item.location.replace('Namaha Yoga & Pilates by Indra,','Namaha,')
+      .replace('Flowers & Fire Seaside Yoga,','Flowers & Fire Seaside,')
+      .replace('H2O Yoga & Meditation,','H2O,').replace(', Kuta Lombok',', Kuta').replace(', ',' · ');
+    const title=(item.time?item.time+' · ':'')+item.title;
+    return '*'+title+'*\n'+place+'\n'+(isEvent(item)?'✨ ':'')+'_'+label+duration+'_\n'+site+'/e/'+shareCode(item,date);
+  }
+  function daySections(group){
+    const date=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(group.date+'T12:00:00Z'));
+    const header='🌴 *HOLISTIC TRIBE LOMBOK*\n_'+date+'_';
+    const sections=[];
+    for(const x of group.items){
+      const name=!x.time?'✨ *STARTING TODAY*':x.time<'12:00'?'☀️ *MORNING*':x.time<'18:00'?'🌿 *AFTERNOON*':'🌙 *EVENING*';
+      if(sections.at(-1)?.name!==name)sections.push({name,rows:[]});
+      sections.at(-1).rows.push(activityText(x,group.date));
+    }
+    const intro="Good morning, beautiful people!\n\nHere's what's happening today across Lombok and the Gili Islands.";
+    const footer='━━━━━━━━━━━━━━\n\nAll times are local (WITA). Please check availability and book directly with the hosts.\n\n*Explore the full agenda & book your experience*\n'+site+'/agenda/\n\nEnjoy your day on the island. 🤍\n\n_Holistic Tribe Lombok_';
+    return {header,sections,intro,footer};
+  }
   function dayText(group){
-    const entries=group.items.map(x=>(x.time||'Starts today')+' · '+x.title+' — '+x.location);
-    const heading='*Holistic Tribe Lombok*\n'+days[group.weekday]+', '+formatDate(group.date)+' · WITA';
-    const footer='Check availability and book directly with the hosts.\nhttps://www.holistictribelombok.com/agenda/';
-    if(!entries.length)return heading+'\n\nNo further listings for this date. Check the studio timetables for more options.\n\n'+footer;
-    return heading+'\n\n'+entries.join('\n')+'\n\n'+footer;
+    const {header,sections,intro,footer}=daySections(group);
+    if(!sections.length)return header+'\n\nNo further listings for this date. Check the studio timetables for more options.\n'+site+'/agenda/';
+    return [header,intro,...sections.map(s=>[s.name,...s.rows].join('\n\n')),footer].join('\n\n');
+  }
+  const whatsappUrl=text=>'https://wa.me/?text='+encodeURIComponent(text);
+  // Only for the click-to-chat URL. The full update remains available for copying.
+  function shareParts(group){
+    if(whatsappUrl(dayText(group)).length<=1950)return [];
+    const {header,sections}=daySections(group);
+    const parts=[];
+    for(const {name,rows} of sections){
+      const start=header+'\n'+name+' · WITA';
+      let part=start;
+      for(const row of rows){
+        if(part!==start&&whatsappUrl(part+'\n\n'+row).length>1950){
+          parts.push(part);
+          part=start;
+        }
+        part+='\n\n'+row;
+      }
+      parts.push(part);
+    }
+    return parts;
+  }
+  // The scheduled edition includes classes starting at 06:00, even while it is being prepared.
+  function shareWeek(data,now){
+    return programme(data,now.time>='06:00'&&now.time<'06:10'?{...now,time:'05:59'}:now);
   }
   // The schedule includes single-date classes. A weekday alone is not proof of recurrence.
   function validSession(item,date){
@@ -89,7 +152,7 @@
   function detailUrl(item,date=item.date){
     return '/agenda/event/?'+new URLSearchParams({id:item.id,date}).toString();
   }
-  const logic = {datedEvents,isEvent,validSession,cadence,detailUrl,programme, dayText, upcomingWeek, localNow, isUpcoming, isCurrent, withinRange, matchesPractice};
+  const logic = {shareWeek,shareParts,shareCode,sharedSession,activityLabel,activityText,whatsappUrl,datedEvents,isEvent,validSession,cadence,detailUrl,programme, dayText, upcomingWeek, localNow, isUpcoming, isCurrent, withinRange, matchesPractice};
   if (typeof window !== 'undefined') window.HTLAgendaLogic = logic;
   if (typeof module !== 'undefined' && module.exports) module.exports = logic;
   if (typeof document === 'undefined' || !document.querySelector('.agenda-page')) return;
@@ -225,29 +288,53 @@
   [search,area,type,practice,from,to].forEach(input=>input.addEventListener(input===search?'input':'change',render));
   $('[data-agenda-reset]').addEventListener('click',reset);
   const dialog=$('#share-agenda'),selectDay=$('#share-day'),message=$('#share-message'),status=$('#copy-status');
-  function prepareMessage(){
-    const group=programme(data,localNow()).find(g=>g.date===selectDay.value);
+  const partSelect=$('#share-part'), preview=$('#share-preview');
+  function prepareMessage(resetPart=false){
+    const group=shareWeek(data,localNow()).find(g=>g.date===selectDay.value);
     status.textContent='';
     if(!group){dialog.close();return;}
-    message.value=dayText(group);
+    const parts=shareParts(group);
+    const part=resetPart?0:Number(partSelect.value);
+    $('#share-options').hidden=!parts.length;
+    partSelect.innerHTML='<option value="0">Full day · copy text</option>'+parts.map((p,i)=>
+      `<option value="${i+1}">Part ${i+1} of ${parts.length} · ${esc(p.split('\n')[2].split('*')[1])}</option>`).join('');
+    partSelect.selectedIndex=part<=parts.length?part:0;
+    message.value=parts[partSelect.selectedIndex-1]||dayText(group);
     const link=$('#send-day');
-    link.href='https://wa.me/?text='+encodeURIComponent(message.value);
+    link.href=whatsappUrl(message.value);
     link.hidden=link.href.length>1950;
-    if(link.hidden)status.textContent='Copy this longer overview and paste it into WhatsApp.';
+    if(link.hidden)status.textContent='Copy the full day or select a part to share via WhatsApp.';
+    preview.innerHTML=message.value.split('\n').map(line=>{
+      if(line.startsWith(site+'/'))return `<a href="${esc(line)}" target="_blank" rel="noopener">${esc(line)}</a>`;
+      return esc(line).replace(/\*([^*]+)\*/g,'<strong>$1</strong>').replace(/_([^_]+)_/g,'<em>$1</em>');
+    }).join('\n');
+    if(resetPart)preview.scrollTop=0;
+    message.hidden=true;preview.hidden=false;
   }
-  $('.day-share').addEventListener('click',()=>{
-    const week=programme(data,localNow());
+  function openShare(requested){
+    const week=shareWeek(data,localNow());
     selectDay.innerHTML=week.map(g=>`<option value="${g.date}">${days[g.weekday]}, ${formatDate(g.date)}</option>`).join('');
-    const chosen=week.find(g=>day===String(g.weekday));
-    selectDay.selectedIndex=day==='tomorrow'?1:day==='today'?0:chosen?.offset??(week[0].items.length?0:1);
-    prepareMessage();dialog.showModal();
-  });
-  selectDay.addEventListener('change',prepareMessage);
+    const chosen=week.find(g=>g.date===requested);
+    if(requested&&!chosen)return;
+    const active=week.find(g=>day===String(g.weekday));
+    selectDay.selectedIndex=chosen?.offset??(day==='tomorrow'?1:day==='today'?0:active?.offset??(week[0].items.length?0:1));
+    prepareMessage(true);dialog.showModal();
+  }
+  $('.day-share').addEventListener('click',()=>openShare());
+  selectDay.addEventListener('change',()=>prepareMessage(true));
+  partSelect.addEventListener('change',()=>{prepareMessage();preview.scrollTop=0;});
   $('#copy-day').addEventListener('click',async()=>{
     prepareMessage();
     if(!dialog.open)return;
     try{await navigator.clipboard.writeText(message.value);status.textContent='Copied. Paste into your chat or channel.';}
-    catch{message.focus();message.select();status.textContent='Select Copy on your device.';}
+    catch{message.hidden=false;preview.hidden=true;message.focus();message.select();status.textContent='Select Copy on your device.';}
+  });
+  const requested=new URLSearchParams(location.search).get('share');
+  if(requested)openShare(requested);
+  dialog.addEventListener('close',()=>{
+    const url=new URL(location.href);
+    url.searchParams.delete('share');
+    history.replaceState(null,'',url);
   });
   setTab(tab);
   // Keep a tab left open overnight current in Lombok time, without a rebuild.
