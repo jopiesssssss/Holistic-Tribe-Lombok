@@ -2288,6 +2288,27 @@
       "practices": [
         "Yoga"
       ]
+    },
+    {
+      "id": "mandalika-spa-public-yoga",
+      "title": "Public Yoga by the Sea",
+      "days": [
+        2
+      ],
+      "time": "17:00",
+      "endTime": "18:00",
+      "type": "Yoga",
+      "facilitatorId": 44,
+      "area": "senggigi",
+      "location": "Holiday Resort Lombok, Mangsit",
+      "link": "https://holidayresortlombok.com/spa/yoga",
+      "summary": "Join Mandalika Spa on the lawn by the sea. The Tuesday class welcomes visitors and resort guests of all levels. A mat is included in the IDR 50,000 fee. Register online by 16:00, wait for the spa to confirm and pay on the day.",
+      "checkedAt": "2026-12-17",
+      "validUntil": "2027-01-16",
+      "reviewSchedule": true,
+      "practices": [
+        "Yoga"
+      ]
     }
   ],
   "schedules": [
@@ -2413,6 +2434,16 @@
       "area": "north",
       "link": "https://anemaresortgililombok.com/yoga-class/",
       "summary": "Weekday yoga at Sire Beach. Contact Anema for a single session and confirm your spot in advance.",
+      "checkedAt": "2026-12-17",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
+      "facilitatorId": 44,
+      "area": "senggigi",
+      "link": "https://holidayresortlombok.com/spa/yoga",
+      "summary": "Choose the Tuesday public class for a day visit. Friday mornings are reserved for guests staying at Holiday Resort Lombok.",
       "checkedAt": "2026-12-17",
       "practices": [
         "Yoga"

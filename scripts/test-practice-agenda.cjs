@@ -36,7 +36,7 @@ assert.equal(new Set([...data.weekly,...data.events].map(x=>x.id)).size,data.wee
 console.log('10 rolling calendar checks passed.');
 
 const week=logic.programme(data,dec);
-assert.deepEqual(week.map(day=>day.items.length),[0,25,27,23,23,19,15]);
+assert.deepEqual(week.map(day=>day.items.length),[0,25,27,23,23,20,15]);
 assert(week[1].items.some(x=>x.title==='Flowing Chakras'));
 assert(week[3].items.some(x=>x.title==='Usui Reiki Level 1'));
 assert.equal(week[3].items.some(x=>x.title==='Yoga Immersion Week'),false,'Show the start only');
@@ -53,3 +53,21 @@ assert.deepEqual(week.map(day=>day.items.includes(anema)),[false,true,false,fals
 assert(logic.shareWeek(data,{date:'2026-12-18',day:5,time:'06:00'})[0].items.includes(anema));
 assert(!logic.validSession(anema,'2027-01-18'));
 assert.equal(anema.area,'north');
+
+const holiday = data.weekly.filter(x=>x.facilitatorId===44);
+assert.equal(holiday.length,1);
+assert.deepEqual(holiday[0].days,[2]);
+assert.deepEqual(week.map(day=>day.items.includes(holiday[0])),[false,false,false,false,false,true,false]);
+assert.equal(holiday[0].time,'17:00');
+assert.equal(holiday[0].endTime,'18:00');
+assert(!logic.validSession(holiday[0],'2026-12-25'));
+assert.equal(peopleWithPins().size,21);
+function peopleWithPins(){
+  const group=require('../data/facilitators.json').filter(f=>f.id>=44&&f.id<=64);
+  for(const entry of group){
+    assert(entry.publicationStatus==='published' && entry.review.sources.length>=2);
+    assert(entry.lat < -8 && entry.lng>115 && entry.links.map && entry.links.email);
+    assert(fs.existsSync(new URL('..'+entry.url+'index.html','file://'+__filename)));
+  }
+  return new Set(group.map(x=>x.lat+','+x.lng));
+}
