@@ -40,18 +40,29 @@
   const date=value=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
   function card(item,weekly=false){
     const provider=providers.get(item.facilitatorId);
-    const when=weekly?item.days.map(d=>dayNames[d]).join(', ')+' · '+item.time+(item.endTime?'–'+item.endTime:'')+' WITA':date(item.date)+(item.endDate&&item.endDate!==item.date?' – '+date(item.endDate):'')+(item.time?' · '+item.time+' WITA':'');
+    const when=weekly?date(item.sessionDate)+' · '+item.time+(item.endTime?'–'+item.endTime:'')+' WITA':date(item.date)+(item.endDate&&item.endDate!==item.date?' – '+date(item.endDate):'')+(item.time?' · '+item.time+' WITA':'');
     return `<article class="guide-agenda-card"><p class="guide-agenda-date">${esc(when)}</p><h4>${esc(item.title)}</h4><p>${esc(item.location)}</p>${provider?`<a href="${esc(provider.url)}">${esc(provider.name)}</a>`:''}<p><a href="${esc(item.link)}" target="_blank" rel="noopener">${weekly?'Check the timetable':'Event details & booking'} ↗</a></p><small>Source checked ${esc(date(item.checkedAt))}${weekly&&item.validUntil?' · schedule review due '+esc(date(item.validUntil)):''}</small></article>`;
   }
   function render(){
     const result=selectListings(data,practice,logic.localNow(),logic);
-    const weekly=result.weekly.slice(0,3).map(x=>card(x,true)).join('');
+    const weekly=logic.upcomingWeek(data.weekly.filter(x=>logic.matchesPractice(x,practice)),logic.localNow())
+      .flatMap(g=>g.items.map(x=>({...x,sessionDate:g.date}))).slice(0,3).map(x=>card(x,true)).join('');
     const events=result.events.slice(0,3).map(x=>card(x)).join('');
     const schedules=result.schedules.slice(0,3).map(item=>{
       const f=providers.get(item.facilitatorId);
       return `<article class="guide-agenda-card"><h4>${esc(f?.name||'Provider timetable')}</h4><p>${esc(item.summary)}</p><a href="${esc(item.link)}" target="_blank" rel="noopener">Open current timetable ↗</a></article>`;
     }).join('');
-    target.innerHTML=`<div class="guide-agenda-columns"><div class="guide-agenda-group"><h3>Weekly sessions</h3>${weekly||'<p class="guide-agenda-empty">No current weekly '+esc(practice.toLowerCase())+' times are listed here.</p>'}${!weekly&&schedules?schedules:''}${!weekly&&!schedules?'<p class="guide-agenda-empty">Check the provider profiles for appointments and current schedules.</p>':''}</div><div class="guide-agenda-group"><h3>Events & retreats</h3>${events||'<p class="guide-agenda-empty">No upcoming dated '+esc(practice.toLowerCase())+' events are listed yet. A provider may still offer private sessions.</p>'}</div></div>`;
+    const columns=[];
+    if(weekly||schedules)columns.push('<div class="guide-agenda-group"><h3>'+(weekly?'Next classes':'Studio timetables')+'</h3>'+(weekly||schedules)+'</div>');
+    if(events)columns.push('<div class="guide-agenda-group"><h3>Events & retreats</h3>'+events+'</div>');
+    if(!columns.length)columns.push('<p>Check with a local provider for the next available session.</p>');
+    target.innerHTML='<div class="guide-agenda-columns">'+columns.join('')+'</div>';
+    const query=encodeURIComponent(practice).replaceAll('%20','+');
+    const href=events&&!weekly&&!schedules?'/agenda/?practice='+query+'&view=events':weekly||schedules?'/agenda/?practice='+query:'/facilitators/?practice='+query;
+    document.querySelectorAll('[data-listing-route]').forEach(a=>{
+      a.href=href;
+      a.textContent=(events&&!weekly&&!schedules?'See programmes & dates':weekly||schedules?'View all class times':'Find a local provider')+' ↗';
+    });
   }
   render();setInterval(render,60000);
 })();

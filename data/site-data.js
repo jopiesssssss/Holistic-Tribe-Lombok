@@ -21,8 +21,8 @@ window.HTL_DATA = {
       "region": "Bumbang Beach, South Lombok",
       "description": "A 16-villa nature-led luxury resort on Bumbang Beach with wellness spa, farm-to-table dining, local experiences, yoga and slow travel.",
       "image": "/assets/images/kuara/kuara-hero.webp",
-      "lat": -8.9225,
-      "lng": 116.319,
+      "lat": -8.90376,
+      "lng": 116.3773,
       "categories": [
         "Yoga",
         "Massage",
@@ -135,8 +135,8 @@ window.HTL_DATA = {
       "region": "Gili Trawangan",
       "description": "Ocean-view Morning Flow and FlyHigh Yoga classes on Gili Trawangan. Beginner-friendly, drop-in adult classes by the beach.",
       "image": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-beach-hut-flowers.webp",
-      "lat": -8.348,
-      "lng": 116.0375,
+      "lat": -8.341199,
+      "lng": 116.032255,
       "categories": [
         "Yoga"
       ],
@@ -239,8 +239,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Welcome to Ashtari Yoga in Kuta Lombok! Daily yoga classes, retreats, teacher trainings and private holistic services in a beautiful hillside sanctuary with sea views.",
       "image": "/assets/images/providers/ashtari-yoga-kuta-lombok.webp",
-      "lat": -8.9079,
-      "lng": 116.2766,
+      "lat": -8.8826515,
+      "lng": 116.2646255,
       "categories": [
         "Yoga",
         "Breathwork",
@@ -349,8 +349,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Mana Retreat Lombok is located in Kuta, Lombok. We have yoga classes every day, a cinema, spa, restaurant and an incredible array of places to stay.",
       "image": "/assets/images/providers/mana-yoga-retreat-kuta-lombok.webp",
-      "lat": -8.8927,
-      "lng": 116.2839,
+      "lat": -8.887993,
+      "lng": 116.272445,
       "categories": [
         "Yoga",
         "Meditation",
@@ -460,8 +460,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Retreat venue and accommodation near Kuta. On-site physical treatments are currently paused; enquire about Reiki and sound sessions before visiting.",
       "image": "/assets/images/providers/cocoon-healing-hut-kuta-lombok.webp",
-      "lat": -8.8955,
-      "lng": 116.281,
+      "lat": null,
+      "lng": null,
       "categories": [
         "Reiki",
         "Sound healing",
@@ -657,8 +657,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "IKARA Yoga is the first and only Traditional Ashtanga Yoga studio & retreat in Lombok, a paradise-like island in Indonesia.",
       "image": "/assets/images/providers/ikara-yoga-kuta-lombok.webp",
-      "lat": -8.891,
-      "lng": 116.2805,
+      "lat": -8.8684375,
+      "lng": 116.2801094,
       "categories": [
         "Yoga",
         "Meditation",
@@ -760,8 +760,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "My Spa Lombok provides a wide selection of spa & beauty services including massage therapy, body treatments, bathing treatments, hair and beauty services.",
       "image": "/assets/images/providers/my-spa-lombok-kuta-mandalika.webp",
-      "lat": -8.8898,
-      "lng": 116.2812,
+      "lat": -8.8916747,
+      "lng": 116.2735175,
       "categories": [
         "Massage"
       ],
@@ -867,8 +867,8 @@ window.HTL_DATA = {
       "region": "Gili Air",
       "description": "Two unique yoga studios, daily classes, workshops and a welcoming wellness community on Gili Air.",
       "image": "/assets/images/flowers-and-fire/flowers-fire-01.webp",
-      "lat": -8.3604,
-      "lng": 116.082,
+      "lat": -8.3598691,
+      "lng": 116.0837415,
       "categories": [
         "Yoga",
         "Meditation",
@@ -1006,7 +1006,8 @@ window.HTL_DATA = {
           "name": "Seaside Yoga Studio",
           "map": "https://maps.app.goo.gl/GTEaDvq6yhZUd9Nd9"
         }
-      ]
+      ],
+      "mapLabel": "Yoga Garden · check your class venue"
     },
     {
       "id": 9,
@@ -1014,8 +1015,8 @@ window.HTL_DATA = {
       "region": "Gili Air",
       "description": "H2O Yoga and Meditation Center on Gili Air offers daily yoga classes, meditation, interactive workshops, a health-conscious café, massage and holistic healing treatments.",
       "image": "/assets/images/providers/h2o-yoga-and-meditation-gili-air.webp",
-      "lat": -8.3587,
-      "lng": 116.0824,
+      "lat": -8.3577355,
+      "lng": 116.084445,
       "categories": [
         "Yoga",
         "Meditation",
@@ -1126,8 +1127,8 @@ window.HTL_DATA = {
       "region": "Gili Air",
       "description": "At Slow Spa we offer different types of yoga classes and an array of treatments ranging from soothing massages to rejuvenating facials in a serene setting.",
       "image": "/assets/images/providers/slow-spa-and-yoga-gili-air.webp",
-      "lat": -8.3575,
-      "lng": 116.0815,
+      "lat": -8.3578934,
+      "lng": 116.0787317,
       "categories": [
         "Massage",
         "Yoga"
@@ -1227,8 +1228,8 @@ window.HTL_DATA = {
       "region": "Gili Trawangan",
       "description": "Gili Trawangan’s original yoga & breathwork oasis. Daily classes in our garden studio just steps from the beach.",
       "image": "/assets/images/providers/gili-yoga-gili-trawangan.webp",
-      "lat": -8.3465,
-      "lng": 116.0385,
+      "lat": -8.3520628,
+      "lng": 116.0438661,
       "categories": [
         "Yoga",
         "Meditation"
@@ -1322,7 +1323,8 @@ window.HTL_DATA = {
         "confirmedByProvider": false
       },
       "availabilityNote": "Please confirm the current schedule, location and availability directly with the provider.",
-      "imageSource": "https://images.squarespace-cdn.com/content/v1/65cae9c98c445d6af1178fc7/f25885b4-6a61-4145-b4c8-5a4e737868a9/426988832.jpg"
+      "imageSource": "https://images.squarespace-cdn.com/content/v1/65cae9c98c445d6af1178fc7/f25885b4-6a61-4145-b4c8-5a4e737868a9/426988832.jpg",
+      "mapLabel": "Entrance via Freedive Gili"
     },
     {
       "id": 14,
@@ -1601,7 +1603,6 @@ window.HTL_DATA = {
         "checkedAt": "2026-11-17",
         "status": "partial",
         "sources": [
-          "https://www.ingeborgleonoor.com/",
           "https://jivanaresortlombok.com/yoga/"
         ],
         "note": "Own website returns 404. Venue partner describes Ingeborg as Lombok-based Reiki/breathwork facilitator. Specific location, online sessions, circles and trainings not currently verified. Broken website and generic map pin removed; Instagram retained as the existing enquiry channel, not reverified.",
@@ -1617,8 +1618,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Yoga classes and breathwork in an adults-only garden setting in central Kuta, with a direct class-booking page.",
       "image": "/assets/images/providers/rascals-yoga-kuta-lombok.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.8865747,
+      "lng": 116.2779388,
       "categories": [
         "Yoga",
         "Breathwork",
@@ -1681,8 +1682,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "An open-air yoga studio in central Kuta, with classes, workshops and a direct online schedule.",
       "image": "/assets/images/providers/zora-yoga-kuta-lombok.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.8912876,
+      "lng": 116.2766751,
       "categories": [
         "Yoga"
       ],
@@ -1739,8 +1740,8 @@ window.HTL_DATA = {
       "region": "Selong Belanak",
       "description": "Yoga and mat Pilates near Selong Belanak, with morning classes and drop-in options for visiting travellers.",
       "image": "/assets/images/providers/ola-ola-yoga-selong-belanak.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.8722212,
+      "lng": 116.167929,
       "categories": [
         "Yoga"
       ],
@@ -1797,8 +1798,8 @@ window.HTL_DATA = {
       "region": "Kerandangan / Senggigi",
       "description": "Spa treatments, yoga and meditation in Kerandangan near Senggigi, with options for visitors who are not staying at the resort.",
       "image": "/assets/images/providers/puri-mas-spa-wellness-senggigi.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.484193,
+      "lng": 116.04693,
       "categories": [
         "Yoga",
         "Meditation",
@@ -1857,8 +1858,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Surf and yoga stays in Kuta, with two locations and dedicated yoga immersion programmes.",
       "image": "/assets/images/providers/xanadu-surf-yoga-kuta-lombok.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.8695,
+      "lng": 116.2703,
       "categories": [
         "Yoga",
         "Retreats"
@@ -1908,7 +1909,8 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "imageSource": "https://xanadusurf.com/wp-content/uploads/2025/10/hero.webp"
+      "imageSource": "https://xanadusurf.com/wp-content/uploads/2025/10/hero.webp",
+      "mapLabel": "Boutique Retreat · confirm your property"
     },
     {
       "id": 22,
@@ -1916,8 +1918,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Massage and bodywork at GLAZE House of Wellness in Kuta, with direct contact and online treatment booking.",
       "image": "/assets/images/providers/glaze-house-of-wellness-kuta-lombok.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.882621,
+      "lng": 116.275444,
       "categories": [
         "Massage"
       ],
@@ -1976,8 +1978,8 @@ window.HTL_DATA = {
       "region": "Kuta Lombok",
       "description": "Yoga classes within a Kuta fitness and community venue, with the current weekly programme published online.",
       "image": "/assets/images/providers/xeno-fit-yoga-kuta-lombok.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.889409,
+      "lng": 116.271953,
       "categories": [
         "Yoga"
       ],
@@ -2033,8 +2035,8 @@ window.HTL_DATA = {
       "region": "Gili Meno",
       "description": "A yoga and retreat space in the south of Gili Meno, with classes, private sessions and retreat-hosting information.",
       "image": "/assets/images/providers/maomeno-yoga-resort-gili-meno.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.356474,
+      "lng": 116.056938,
       "categories": [
         "Yoga",
         "Retreats"
@@ -2095,8 +2097,8 @@ window.HTL_DATA = {
       "region": "Selong Belanak",
       "description": "Massage and bodywork within Selong Selo Resort, in the hills above the Selong Belanak area.",
       "image": "/assets/images/providers/senja-wellness-selong-selo.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.843366,
+      "lng": 116.162758,
       "categories": [
         "Massage"
       ],
@@ -2146,7 +2148,8 @@ window.HTL_DATA = {
         ],
         "confirmedByProvider": false
       },
-      "imageSource": "https://senja.selongselo.com/wp-content/uploads/2024/10/Therapeutic-Massage_1440px-1024x473.webp"
+      "imageSource": "https://senja.selongselo.com/wp-content/uploads/2024/10/Therapeutic-Massage_1440px-1024x473.webp",
+      "mapLabel": "Selong Selo resort · confirm spa access"
     },
     {
       "id": 26,
@@ -2154,8 +2157,8 @@ window.HTL_DATA = {
       "region": "Gili Meno",
       "description": "Massage services and a space for hosting yoga retreats on Gili Meno, with current bookings arranged through the resort.",
       "image": "/assets/images/providers/seri-resort-spa-retreat-space-gili-meno.webp",
-      "lat": null,
-      "lng": null,
+      "lat": -8.345643,
+      "lng": 116.060684,
       "categories": [
         "Massage",
         "Retreats"
@@ -2332,7 +2335,7 @@ window.HTL_DATA = {
       "location": "Xanadu Boutique Retreat, Kuta Lombok",
       "link": "https://xanadusurf.com/yoga-wellness-retreat/",
       "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-17",
       "recurring": false,
       "eventKind": "multi-day",
       "practices": [
@@ -2340,6 +2343,26 @@ window.HTL_DATA = {
         "Breathwork",
         "Meditation",
         "Retreats"
+      ]
+    },
+    {
+      "id": "zora-brunch-20261219",
+      "title": "Yoga & Brunch",
+      "date": "2026-12-19",
+      "endDate": null,
+      "time": "09:30",
+      "endTime": "12:30",
+      "type": "Workshop",
+      "facilitatorId": 18,
+      "area": "kuta",
+      "location": "Kenza’s Garden, Kuta Lombok",
+      "link": "https://www.zorayogalombok.com/agenda",
+      "summary": "A morning class and brunch at Kenza’s Garden. Zora lists IDR 250,000. Confirm your place with the studio.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "single",
+      "practices": [
+        "Yoga"
       ]
     },
     {
@@ -2355,7 +2378,7 @@ window.HTL_DATA = {
       "location": "Ashtari Yoga, Kuta Lombok",
       "link": "https://www.ashtarilombok.com/aspire-to-inspire",
       "summary": "A six-day Hatha-based immersion with Almitra, with a 90-minute morning session each day.",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-17",
       "recurring": false,
       "eventKind": "multi-day",
       "practices": [
@@ -2375,7 +2398,7 @@ window.HTL_DATA = {
       "location": "Xanadu Boutique Retreat, Kuta Lombok",
       "link": "https://xanadusurf.com/yoga-wellness-retreat/",
       "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-17",
       "recurring": false,
       "eventKind": "multi-day",
       "practices": [
@@ -2398,7 +2421,363 @@ window.HTL_DATA = {
       "location": "Xanadu Boutique Retreat, Kuta Lombok",
       "link": "https://xanadusurf.com/yoga-wellness-retreat/",
       "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-02-06",
+      "title": "Yoga Immersion Week",
+      "date": "2027-02-06",
+      "endDate": "2027-02-13",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-02-20",
+      "title": "Yoga Immersion Week",
+      "date": "2027-02-20",
+      "endDate": "2027-02-27",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "mana-course-2027-03-01",
+      "title": "200-hour Yoga Teacher Training",
+      "date": "2027-03-01",
+      "endDate": "2027-03-24",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 2,
+      "area": "kuta",
+      "location": "Mana Yoga Retreat, Kuta Lombok",
+      "link": "https://manalombok.com/retreats-training/",
+      "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
+      "id": "xanadu-2027-03-06",
+      "title": "Yoga Immersion Week",
+      "date": "2027-03-06",
+      "endDate": "2027-03-13",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-03-20",
+      "title": "Yoga Immersion Week",
+      "date": "2027-03-20",
+      "endDate": "2027-03-27",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "mana-course-2027-03-26",
+      "title": "50-hour Yin Yoga Teacher Training",
+      "date": "2027-03-26",
+      "endDate": "2027-04-01",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 2,
+      "area": "kuta",
+      "location": "Mana Yoga Retreat, Kuta Lombok",
+      "link": "https://manalombok.com/retreats-training/",
+      "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
+      "id": "xanadu-2027-04-03",
+      "title": "Yoga Immersion Week",
+      "date": "2027-04-03",
+      "endDate": "2027-04-10",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-04-24",
+      "title": "Yoga Immersion Week",
+      "date": "2027-04-24",
+      "endDate": "2027-05-01",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-05-08",
+      "title": "Yoga Immersion Week",
+      "date": "2027-05-08",
+      "endDate": "2027-05-15",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "mana-course-2027-05-17",
+      "title": "200-hour Yoga Teacher Training",
+      "date": "2027-05-17",
+      "endDate": "2027-06-08",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 2,
+      "area": "kuta",
+      "location": "Mana Yoga Retreat, Kuta Lombok",
+      "link": "https://manalombok.com/retreats-training/",
+      "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
+      "id": "xanadu-2027-05-22",
+      "title": "Yoga Immersion Week",
+      "date": "2027-05-22",
+      "endDate": "2027-05-29",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "mana-course-2027-06-10",
+      "title": "50-hour Yin Yoga Teacher Training",
+      "date": "2027-06-10",
+      "endDate": "2027-06-16",
+      "time": "",
+      "endTime": null,
+      "type": "Training",
+      "facilitatorId": 2,
+      "area": "kuta",
+      "location": "Mana Yoga Retreat, Kuta Lombok",
+      "link": "https://manalombok.com/retreats-training/",
+      "summary": "Residential training at Mana. Check prerequisites, course fees and arrival dates with the teaching team.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga"
+      ]
+    },
+    {
+      "id": "xanadu-2027-06-19",
+      "title": "Yoga Immersion Week",
+      "date": "2027-06-19",
+      "endDate": "2027-06-26",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-07-03",
+      "title": "Yoga Immersion Week",
+      "date": "2027-07-03",
+      "endDate": "2027-07-10",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-07-17",
+      "title": "Yoga Immersion Week",
+      "date": "2027-07-17",
+      "endDate": "2027-07-24",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
+      "recurring": false,
+      "eventKind": "multi-day",
+      "practices": [
+        "Yoga",
+        "Breathwork",
+        "Meditation",
+        "Retreats"
+      ]
+    },
+    {
+      "id": "xanadu-2027-07-31",
+      "title": "Yoga Immersion Week",
+      "date": "2027-07-31",
+      "endDate": "2027-08-07",
+      "time": "",
+      "endTime": null,
+      "type": "Retreat",
+      "facilitatorId": 21,
+      "area": "kuta",
+      "location": "Xanadu Boutique Retreat, Kuta Lombok",
+      "link": "https://xanadusurf.com/yoga-wellness-retreat/",
+      "summary": "A seven-night programme with Hatha yoga, meditation, breathwork and meals. Confirm remaining places with Xanadu.",
+      "checkedAt": "2026-12-17",
       "recurring": false,
       "eventKind": "multi-day",
       "practices": [

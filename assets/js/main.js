@@ -17,9 +17,29 @@ function isUpcoming(evt){ return eventEnd(evt) >= toYMD(new Date()); }
 function upcomingEvents(limit=4){ const upcoming = data.events.filter(isUpcoming).sort((a,b)=>a.date.localeCompare(b.date)); return upcoming.slice(0,limit); }
 function eventDateText(evt){ const start = parseLocalDate(evt.date); return evt.endDate ? formatDate(start)+' – '+formatDate(parseLocalDate(evt.endDate)) : formatDate(start); }
 
+const cardPreviews = {
+  "/assets/images/providers/slow-spa-and-yoga-gili-air.webp": "/assets/images/previews/slow-spa-and-yoga-gili-air.webp",
+  "/assets/images/providers/glaze-house-of-wellness-kuta-lombok.webp": "/assets/images/previews/glaze-house-of-wellness-kuta-lombok.webp",
+  "/assets/images/providers/mana-yoga-retreat-kuta-lombok.webp": "/assets/images/previews/mana-yoga-retreat-kuta-lombok.webp",
+  "/assets/images/providers/senja-wellness-selong-selo.webp": "/assets/images/previews/senja-wellness-selong-selo.webp",
+  "/assets/images/providers/shanti-yoga-lombok-kuta-lombok.webp": "/assets/images/previews/shanti-yoga-lombok-kuta-lombok.webp",
+  "/assets/images/providers/xeno-fit-yoga-kuta-lombok.webp": "/assets/images/previews/xeno-fit-yoga-kuta-lombok.webp",
+  "/assets/images/providers/ola-ola-yoga-selong-belanak.webp": "/assets/images/previews/ola-ola-yoga-selong-belanak.webp",
+  "/assets/images/flowers-and-fire/flowers-fire-01.webp": "/assets/images/previews/flowers-fire-01.webp",
+  "/assets/images/providers/gili-yoga-gili-trawangan.webp": "/assets/images/previews/gili-yoga-gili-trawangan.webp",
+  "/assets/images/providers/ashtari-yoga-kuta-lombok.webp": "/assets/images/previews/ashtari-yoga-kuta-lombok.webp",
+  "/assets/images/providers/seri-resort-spa-retreat-space-gili-meno.webp": "/assets/images/previews/seri-resort-spa-retreat-space-gili-meno.webp",
+  "/assets/images/sunset-beach-yoga/sunset-beach-yoga-beach-hut-flowers.webp": "/assets/images/previews/sunset-beach-yoga-beach-hut-flowers.webp",
+  "/assets/images/providers/ikara-yoga-kuta-lombok.webp": "/assets/images/previews/ikara-yoga-kuta-lombok.webp",
+  "/assets/images/providers/xanadu-surf-yoga-kuta-lombok.webp": "/assets/images/previews/xanadu-surf-yoga-kuta-lombok.webp",
+  "/assets/images/providers/rascals-yoga-kuta-lombok.webp": "/assets/images/previews/rascals-yoga-kuta-lombok.webp",
+  "/assets/images/providers/puri-mas-spa-wellness-senggigi.webp": "/assets/images/previews/puri-mas-spa-wellness-senggigi.webp",
+  "/assets/images/kuara/kuara-hero.webp": "/assets/images/previews/kuara-hero.webp",
+  "/assets/images/providers/zora-yoga-kuta-lombok.webp": "/assets/images/previews/zora-yoga-kuta-lombok.webp"
+};
 function facilitatorCard(f){
   const localPhoto = (f.image || '').startsWith('/assets/');
-  const visual = localPhoto ? '<img src="'+escapeHtml(f.image)+'" alt="'+escapeHtml(f.name)+'" loading="lazy" width="600" height="400" />' : '<span class="provider-monogram" aria-hidden="true">'+escapeHtml(f.logoText || 'HT')+'</span><span class="provider-visual-label">'+escapeHtml(f.categories[0] || 'Explore')+'</span>';
+  const visual = localPhoto ? '<img src="'+escapeHtml(cardPreviews[f.image] || f.image)+'" alt="" loading="lazy" width="600" height="400" />' : '<span class="provider-monogram" aria-hidden="true">'+escapeHtml(f.logoText || 'HT')+'</span><span class="provider-visual-label">'+escapeHtml(f.categories[0] || 'Explore')+'</span>';
   return '<a class="island-provider-card" href="'+escapeHtml(f.url)+'"><div class="provider-visual tone-'+(f.id % 4)+'">'+visual+'</div><div class="provider-copy"><span class="small-label">'+escapeHtml(f.region)+'</span><h3>'+escapeHtml(f.name)+'</h3><p>'+escapeHtml(f.description)+'</p><div class="provider-card-bottom"><span>'+escapeHtml(f.categories.slice(0,2).join(' · '))+'</span><span class="round-arrow" aria-hidden="true">↗</span></div></div></a>';
 }
 
@@ -35,17 +55,32 @@ function initNav(){
     links.classList.toggle('open');
     document.body.classList.toggle('menu-open', links.classList.contains('open'));
     btn.setAttribute('aria-expanded', String(links.classList.contains('open')));
+    btn.setAttribute('aria-label',links.classList.contains('open')?'Close menu':'Open menu');
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&links.classList.contains('open')){btn.click();btn.focus();}
   });
   links.addEventListener('click', e => {
     if(e.target.tagName === 'A'){
       links.classList.remove('open');
       document.body.classList.remove('menu-open');
       btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label','Open menu');
     }
   });
 }
 
 function initHome(){
+  const preview=$('[data-next-events]');
+  if(preview){
+    const showNext=()=>{
+      const now=window.HTLAgendaLogic.localNow();
+      const available=data.events.filter(x=>window.HTLAgendaLogic.isUpcoming(x,now));
+      const next=available.filter((x,i)=>available.findIndex(y=>y.facilitatorId===x.facilitatorId)===i).slice(0,3);
+      preview.innerHTML=next.map(x=>'<a href="/agenda/?view=events&amp;from='+x.date+'&amp;to='+(x.endDate||x.date)+'&amp;q='+encodeURIComponent(data.facilitators.find(f=>f.id===x.facilitatorId)?.name||'')+'"><span>'+escapeHtml(eventDateText(x))+'</span><strong>'+escapeHtml(x.title)+' ↗</strong></a>').join('') || '<a href="/agenda/">Browse studio timetables ↗</a>';
+    };
+    if(window.HTLAgendaLogic)showNext();
+  }
   const catGrid = $('[data-category-grid]');
   if(catGrid){
     catGrid.innerHTML = availableCategories.map(cat => {
@@ -135,9 +170,20 @@ function initFacilitators(){
       return (!q || text.includes(q)) && (!active || f.categories.includes(active)) && (!place || places[place].regions.includes(f.region));
     });
     const empty = '<div class="empty-state"><strong>No '+escapeHtml(active || 'matching')+' providers listed'+(place?' in '+escapeHtml(places[place].name):'')+' yet.</strong><p>Try another practice or explore the options elsewhere on Lombok and the Gili Islands.</p><a class="pill-link" href="/facilitators/'+(active?'?practice='+encodeURIComponent(active):'')+'">Explore '+escapeHtml(active || 'all providers')+' across the islands →</a></div>';
+    if(place==='kuta')items.sort((a,b)=>Number(a.region!=='Kuta Lombok')-Number(b.region!=='Kuta Lombok'));
     grid.innerHTML = items.length ? items.map(f => facilitatorCard(f)).join('') : empty;
     count.textContent = items.length+' provider'+(items.length===1?'':'s')+' shown'+(place?' · '+places[place].name:' · Lombok & the Gili Islands');
-    renderMap(items);
+    const pinned=items.filter(f=>f.lat&&f.lng);
+    const toggle=$('[data-map-toggle]');
+    if(toggle){
+      const section=$('#directory-map');
+      toggle.hidden=!pinned.length||!window.L;
+      if(toggle.hidden)section.hidden=true;
+      toggle.setAttribute('aria-expanded',String(!section.hidden));
+      toggle.textContent=section.hidden?'Show map ('+pinned.length+')':'Hide map';
+      $('[data-map-note]').textContent=items.length>pinned.length ? (items.length-pinned.length)+' without a confirmed map point. Check the profile for meeting details.' : '';
+      if(!section.hidden)renderMap(pinned);
+    }else renderMap(pinned);
     if(updateUrl){
       const next = new URLSearchParams();
       if(active) next.set('practice',active);
@@ -150,10 +196,15 @@ function initFacilitators(){
     const button = e.target.closest('[data-filter]');
     if(!button) return;
     active = button.dataset.filter === 'All' ? '' : button.dataset.filter;
-    syncFilters(); render(true);
+    syncFilters(); render(true); filters.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
   });
   search.addEventListener('input',()=>render(true));
   placeSelect?.addEventListener('change',()=>{place=placeSelect.value;render(true);});
+  $('[data-map-toggle]')?.addEventListener('click',()=>{
+    const section=$('#directory-map');
+    section.hidden=!section.hidden;
+    render();
+  });
   syncFilters();render();
 }
 
@@ -171,11 +222,12 @@ function renderMap(items){
   const bounds = [];
   items.forEach(f => {
     if(!f.lat || !f.lng) return;
-    const marker = L.marker([f.lat, f.lng]).addTo(layerGroup);
-    marker.bindPopup('<strong>'+escapeHtml(f.name)+'</strong><br>'+escapeHtml(f.region)+'<br><a href="'+escapeHtml(f.url)+'">View profile</a>');
+    const marker = L.marker([f.lat, f.lng],{title:f.name,alt:f.name,keyboard:true}).addTo(layerGroup);
+    marker.bindPopup('<strong>'+escapeHtml(f.name)+'</strong><br>'+escapeHtml(f.mapLabel||f.region)+'<br><a href="'+escapeHtml(f.url)+'">View profile</a>');
     bounds.push([f.lat, f.lng]);
   });
-  if(bounds.length) map.fitBounds(bounds, { padding:[35,35] });
+  map.invalidateSize({pan:false});
+  if(bounds.length) map.fitBounds(bounds, { padding:[30,30],maxZoom:15 });
 }
 
 function initAgenda(){
@@ -330,10 +382,21 @@ function initModals(){
   });
 }
 
+function checkProgrammeLinks(){
+  const links=$$('a.visit-secondary[href^="/agenda/?view=events"]');
+  if(!links.length) return;
+  const local=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Makassar',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  for(const a of links){
+    const name=new URL(a.href).searchParams.get('q');
+    const provider=data.facilitators.find(f=>f.name===name);
+    if(provider && !data.events.some(event=>event.facilitatorId===provider.id && eventEnd(event)>=local)) a.remove();
+  }
+}
 function init(page){
   initNav();
+  checkProgrammeLinks();
   initModals();
-  if(page === 'home') initHome();
+  if(page === 'home'||page === 'island-home') initHome();
   if(page === 'facilitators') initFacilitators();
   if(page === 'agenda') initAgenda();
 }

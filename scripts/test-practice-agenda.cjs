@@ -21,3 +21,16 @@ assert.equal(selectListings(data,'Reiki',now,logic).weekly.length,0,'Do not inve
 assert(logic.matchesPractice({type:'Yoga'},'Yoga'),'Legacy type remains a fallback');
 assert(!logic.matchesPractice({type:'Workshop',practices:['Breathwork']},'Yoga'));
 console.log('14 agenda checks passed: practice tags, WITA, expiry, ongoing retreats and honest empty states.');
+const dec={date:'2026-12-17',day:4,time:'19:30'};
+const next=(when,selection='all')=>logic.upcomingWeek(data.weekly,when,selection).flatMap(g=>g.items);
+assert.equal(next(dec,'today').length,0);
+assert.equal(next(dec,'tomorrow').length,10);
+assert.equal(next(dec,'tomorrow').filter(x=>x.type==='Pilates'&&x.facilitatorId===18).length,1);
+assert(next(dec,'tomorrow').some(x=>x.facilitatorId===19));
+assert.equal(next({date:'2026-12-21',day:1,time:'00:00'}).filter(x=>[8,18].includes(x.facilitatorId)).length,0);
+assert.equal(next({date:'2027-01-17',day:0,time:'00:00'}).length,0);
+assert.equal(next({date:'2026-12-18',day:5,time:'08:01'},'today').some(x=>x.time<='08:01'),false);
+assert.equal(data.events.filter(x=>logic.isUpcoming(x,dec)).length,21);
+assert.equal(data.events.filter(x=>logic.withinRange(x,'2027-01-13','2027-03-09')).length,5);
+assert.equal(new Set([...data.weekly,...data.events].map(x=>x.id)).size,data.weekly.length+data.events.length);
+console.log('10 rolling calendar checks passed.');
