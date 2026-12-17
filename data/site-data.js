@@ -2277,8 +2277,8 @@ window.HTL_DATA = {
       "region": "Mataram",
       "area": "mataram",
       "location": "Jl. Ayodya Gading No. 3, Pagesangan Timur, Mataram, Lombok",
-      "lat": null,
-      "lng": null,
+      "lat": -8.5964107,
+      "lng": 116.1121312,
       "description": "A Mataram studio for yoga and Pilates, from partner balances to individual work on the reformer.",
       "profileLead": "A Mataram studio for yoga and Pilates, from partner balances to individual work on the reformer.",
       "about": "Namaha offers mat classes alongside Pilates on a reformer or chair. Acro yoga brings a partner into the practice. The studio lists separate passes for yoga, mat Pilates and equipment sessions.",
@@ -2872,6 +2872,158 @@ window.HTL_DATA = {
           "https://www.thelomboklodge.com/contact/"
         ]
       }
+    },
+    {
+      "id": 40,
+      "name": "Shri Sanctuary",
+      "slug": "shri-sanctuary-lombok",
+      "url": "/facilitators/shri-sanctuary-lombok/",
+      "logoText": "SS",
+      "region": "Mawun Bay",
+      "area": "kuta",
+      "location": "Anima Eco Lodge, Mawun Bay, South Lombok",
+      "lat": null,
+      "lng": null,
+      "description": "Traditional Hatha yoga and meditation in the hills above Mawun Bay.",
+      "profileLead": "Traditional Hatha yoga and meditation in the hills above Mawun Bay.",
+      "overview": "Dea leads the Sahaja Retreat at Anima Eco Lodge. The group meets for guided practice twice a day, with quiet time between sessions to rest or explore the bay.",
+      "about": "Dea leads the Sahaja Retreat at Anima Eco Lodge. The group meets for guided practice twice a day, with quiet time between sessions to rest or explore the bay.",
+      "availabilityNote": "Choose a private or shared villa. Ask about arrival arrangements and what to bring for practice.",
+      "categories": [
+        "Yoga",
+        "Meditation",
+        "Retreats"
+      ],
+      "offerings": [
+        "Hatha yoga",
+        "Meditation",
+        "Retreats"
+      ],
+      "links": {
+        "website": "https://www.shrisanctuary.com/",
+        "booking": "https://www.shrisanctuary.com/retreats/sahaja-retreat/",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "",
+        "map": ""
+      },
+      "website": "https://www.shrisanctuary.com/",
+      "actionLabel": "Retreat details",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.shrisanctuary.com/retreats/sahaja-retreat/"
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "name": "Munay Temple",
+      "slug": "munay-temple-gili-air",
+      "url": "/facilitators/munay-temple-gili-air/",
+      "logoText": "MT",
+      "region": "Gili Air",
+      "area": "gili-air",
+      "location": "Gili Air · villa address by enquiry",
+      "lat": null,
+      "lng": null,
+      "description": "Small-group island retreats with Omora and Sophie on Gili Air.",
+      "profileLead": "Small-group island retreats with Omora and Sophie on Gili Air.",
+      "overview": "Omora Munay Sonqo and Sophie Saemrow lead the Gili Air Island Retreat. Their programme pairs breathwork, meditation and qigong with time to explore the island.",
+      "about": "Omora Munay Sonqo and Sophie Saemrow lead the Gili Air Island Retreat. Their programme pairs breathwork, meditation and qigong with time to explore the island.",
+      "availabilityNote": "Contact Sophie for the villa address, room options and written itinerary before booking.",
+      "categories": [
+        "Meditation",
+        "Breathwork",
+        "Qigong",
+        "Retreats"
+      ],
+      "offerings": [
+        "Breathwork",
+        "Meditation",
+        "Qigong"
+      ],
+      "links": {
+        "website": "https://www.munaytemple.org/",
+        "booking": "https://www.munaytemple.org/retreats/gili-air",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "",
+        "map": ""
+      },
+      "website": "https://www.munaytemple.org/",
+      "actionLabel": "Retreat details",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://www.munaytemple.org/retreats/gili-air"
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "name": "Xhale Retreat",
+      "slug": "xhale-retreat-gili-air",
+      "url": "/facilitators/xhale-retreat-gili-air/",
+      "logoText": "XR",
+      "region": "Gili Air",
+      "area": "gili-air",
+      "location": "Gili Air Lagoon Resort, Gili Air",
+      "lat": null,
+      "lng": null,
+      "description": "Seven nights of yoga, sound and breathwork at Gili Air Lagoon Resort.",
+      "profileLead": "Seven nights of yoga, sound and breathwork at Gili Air Lagoon Resort.",
+      "overview": "Jess Breathe & Flow brings Xhale to Gili Air for a week of guided practice. Sessions include yoga and sound healing, with time between gatherings to enjoy the island.",
+      "about": "Jess Breathe & Flow brings Xhale to Gili Air for a week of guided practice. Sessions include yoga and sound healing, with time between gatherings to enjoy the island.",
+      "availabilityNote": "Check registration with the hosts and ask what your room rate includes before arranging your boat transfer.",
+      "categories": [
+        "Yoga",
+        "Sound healing",
+        "Breathwork",
+        "Retreats"
+      ],
+      "offerings": [
+        "Yoga",
+        "Sound healing",
+        "Breathwork"
+      ],
+      "links": {
+        "website": "https://jessbreatheandflow.com/",
+        "booking": "https://jessbreatheandflow.com/retreats/",
+        "instagram": "",
+        "facebook": "",
+        "whatsapp": "",
+        "email": "",
+        "map": ""
+      },
+      "website": "https://jessbreatheandflow.com/",
+      "actionLabel": "Retreat details",
+      "publicationStatus": "published",
+      "image": "",
+      "gallery": [],
+      "profileTemplate": "source-v1",
+      "review": {
+        "checkedAt": "2026-12-17",
+        "status": "public_sources_checked",
+        "confirmedByProvider": false,
+        "sources": [
+          "https://jessbreatheandflow.com/retreats/"
+        ]
+      }
     }
   ],
   "events": [
@@ -3182,7 +3334,7 @@ window.HTL_DATA = {
       "time": "",
       "endTime": null,
       "type": "Retreat",
-      "facilitatorId": null,
+      "facilitatorId": 40,
       "area": "kuta",
       "location": "Anima Eco Lodge, Mawun Bay",
       "link": "https://www.shrisanctuary.com/retreats/sahaja-retreat/",
@@ -3590,7 +3742,7 @@ window.HTL_DATA = {
       "time": "",
       "endTime": null,
       "type": "Retreat",
-      "facilitatorId": null,
+      "facilitatorId": 41,
       "area": "gili-air",
       "location": "Gili Air",
       "link": "https://www.munaytemple.org/retreats/gili-air",
@@ -3784,10 +3936,10 @@ window.HTL_DATA = {
       "time": "",
       "endTime": null,
       "type": "Retreat",
-      "facilitatorId": null,
+      "facilitatorId": 42,
       "area": "gili-air",
       "location": "Gili Air Lagoon Resort",
-      "link": "https://xhaleretreat.com/",
+      "link": "https://jessbreatheandflow.com/retreats/",
       "summary": "Seven nights with daily breathwork, yoga and sound sessions on Gili Air. Check room options with the hosts.",
       "checkedAt": "2026-12-17",
       "recurring": false,

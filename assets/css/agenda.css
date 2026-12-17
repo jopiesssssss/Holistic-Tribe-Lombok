@@ -89,3 +89,26 @@
  .agenda-day-heading{margin-top:18px}
  .agenda-card p,.agenda-hero p{line-height:1.55}
 }
+
+/* Schedule type remains visible independently of the practice filter. */
+.cadence-filters,.session-label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cadence-filters{margin:18px 0 0}
+.cadence-filters button{border:1px solid #d5dacd;color:#355448;background:transparent;cursor:pointer;border-radius:26px;padding:10px 17px;font:500 13px/1.35 Inter,sans-serif}
+.cadence-filters button[aria-pressed=true]{background:#e2ebdb;border-color:#789371;color:#193e30}
+.cadence-filters button:hover{border-color:#244d3d}
+.cadence{font:500 11px/1.4 Inter,sans-serif;padding:3px 9px;border-radius:14px;color:#425b68;background:#eaf0f3}
+[data-cadence=weekly] .cadence{background:#e6eedf;color:#365132}
+[data-cadence=event] .cadence{background:#f6e8d1;color:#784517}
+.slot[data-cadence=event]{border-left:4px solid #ba8f56;padding-left:17px}
+.agenda-card h3 a{color:inherit;font:inherit;text-decoration:none}
+.agenda-card h3 a:hover,.agenda-card h3 a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.slot .slot-link{background:#f3f5ec;padding:11px 17px;border-radius:24px}
+.slot .slot-link:hover,.slot .slot-link:focus-visible{background:#244d3d;color:#fff;text-decoration:none}
+@media(max-width:700px){
+ .cadence-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:12px}
+ .cadence-filters button{font-size:12px;padding:9px 3px;min-height:40px}
+ .session-label{gap:4px 7px}
+ .cadence{font-size:10px}
+ .slot .slot-link{font-size:11px;padding:10px 3px;text-align:center;align-self:start;margin-top:4px}
+ .slot[data-cadence=event]{padding-left:11px}
+}

@@ -41,7 +41,7 @@
   function card(item,weekly=false){
     const provider=providers.get(item.facilitatorId);
     const when=weekly?date(item.sessionDate)+' · '+item.time+(item.endTime?'–'+item.endTime:'')+' WITA':date(item.date)+(item.endDate&&item.endDate!==item.date?' – '+date(item.endDate):'')+(item.time?' · '+item.time+' WITA':'');
-    return `<article class="guide-agenda-card"><p class="guide-agenda-date">${esc(when)}</p><h4>${esc(item.title)}</h4><p>${esc(item.location)}</p>${provider?`<a href="${esc(provider.url)}">${esc(provider.name)}</a>`:''}<p><a href="${esc(item.link)}" target="_blank" rel="noopener">${weekly?'Check the timetable':'Event details & booking'} ↗</a></p><small>Source checked ${esc(date(item.checkedAt))}${weekly&&item.validUntil?' · schedule review due '+esc(date(item.validUntil)):''}</small></article>`;
+    return `<article class="guide-agenda-card"><p class="guide-agenda-date">${esc(when)}</p><h4>${esc(item.title)}</h4><p>${esc(item.location)}</p>${provider?`<a href="${esc(provider.url)}">${esc(provider.name)}</a>`:''}<p><a href="${esc(logic.detailUrl(item,item.sessionDate||item.date))}">${weekly?'Class details':'Event details'} →</a></p><small>Source checked ${esc(date(item.checkedAt))}${weekly&&item.validUntil?' · schedule review due '+esc(date(item.validUntil)):''}</small></article>`;
   }
   function render(){
     const result=selectListings(data,practice,logic.localNow(),logic);

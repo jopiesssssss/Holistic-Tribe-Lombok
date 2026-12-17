@@ -77,7 +77,7 @@ function initHome(){
       const now=window.HTLAgendaLogic.localNow();
       const available=data.events.filter(x=>window.HTLAgendaLogic.isUpcoming(x,now));
       const next=available.filter((x,i)=>available.findIndex(y=>y.facilitatorId===x.facilitatorId)===i).slice(0,3);
-      preview.innerHTML=next.map(x=>'<a href="/agenda/?view=events&amp;from='+x.date+'&amp;to='+(x.endDate||x.date)+'&amp;q='+encodeURIComponent(data.facilitators.find(f=>f.id===x.facilitatorId)?.name||'')+'"><span>'+escapeHtml(eventDateText(x))+'</span><strong>'+escapeHtml(x.title)+' ↗</strong></a>').join('') || '<a href="/agenda/">Browse studio timetables ↗</a>';
+      preview.innerHTML=next.map(x=>'<a href="'+escapeHtml(window.HTLAgendaLogic.detailUrl(x))+'"><span>'+escapeHtml(eventDateText(x))+'</span><strong>'+escapeHtml(x.title)+' ↗</strong></a>').join('') || '<a href="/agenda/">Browse studio timetables ↗</a>';
     };
     if(window.HTLAgendaLogic)showNext();
   }
@@ -154,7 +154,7 @@ function initFacilitators(){
     'ekas': {name:'Ekas Bay',regions:['Ekas Bay']},
     'tampah': {name:'Tampah',regions:['Tampah']},
 
-    'kuta': {name:'Kuta & south coast',regions:['Kuta Lombok','Bumbang Beach, South Lombok']},
+    'kuta': {name:'Kuta & south coast',regions:['Kuta Lombok','Bumbang Beach, South Lombok','Mawun Bay']},
     'selong-belanak': {name:'Selong Belanak',regions:['Selong Belanak']},
     'senggigi': {name:'Senggigi',regions:['Kerandangan / Senggigi','Senggigi','Mangsit']},
     'gili-air': {name:'Gili Air',regions:['Gili Air']},
