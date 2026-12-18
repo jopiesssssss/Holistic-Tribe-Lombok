@@ -68,13 +68,13 @@
     return weekly?'Weekly class':'Class by date';
   }
   function activityText(item,date){
-    const label=activityLabel(item,date);
+
     const duration=item.endDate>date?' · '+(1+(Date.parse(item.endDate)-Date.parse(date))/86400000)+' days':'';
     const place=item.location.replace('Namaha Yoga & Pilates by Indra,','Namaha,')
       .replace('Flowers & Fire Seaside Yoga,','Flowers & Fire Seaside,')
       .replace('H2O Yoga & Meditation,','H2O,').replace(', Kuta Lombok',', Kuta').replace(', ',' · ');
-    const title=(item.time?item.time+' · ':'')+item.title;
-    return '*'+title+'*\n'+place+'\n'+(label==='Class by date'?'':(isEvent(item)?'✨ ':'')+'_'+label+duration+'_\n')+site+'/e/'+shareCode(item,date);
+    const title=(item.time?item.time+(item.endTime?'–'+item.endTime:'')+' · ':'')+item.title+duration;
+    return '*'+title+'*\n'+place+'\n'+site+'/e/'+shareCode(item,date);
   }
   function daySections(group){
     const date=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(group.date+'T12:00:00Z'));
@@ -162,7 +162,7 @@
   const providers = new Map((window.HTL_DATA?.facilitators || []).map(f => [f.id, f]));
   const params = new URLSearchParams(location.search);
   let tab = params.get('view') === 'events' ? 'events' : 'weekly';
-  let kind = ['weekly','class','event'].includes(params.get('kind'))?params.get('kind'):'';
+  let kind = ['weekly','class'].includes(params.get('kind'))?'class':params.get('kind')==='event'?'event':'';
   let day = /^(today|tomorrow|[0-6])$/.test(params.get('day')) ? params.get('day') : 'all';
   const search = $('#agenda-search'), area = $('#agenda-area'), type = $('#agenda-type'), practice = $('#agenda-practice');
   const from = $('#agenda-from'), to = $('#agenda-to');
@@ -182,24 +182,22 @@
     return f ? `<a class="agenda-provider" href="${esc(f.url)}">${esc(f.name)}</a>` : '';
   }
   function source(item) {
-    return `<div class="agenda-card-links"><a class="agenda-book" href="${esc(detailUrl(item))}" aria-label="Details for ${esc(item.title)}">Details <span aria-hidden="true">→</span></a><span class="agenda-checked">Source checked ${formatDate(item.checkedAt)}</span></div>`;
+    return `<div class="agenda-card-links"><a class="agenda-book" href="${esc(detailUrl(item))}" aria-label="Details for ${esc(item.title)}">Details <span aria-hidden="true">→</span></a></div>`;
   }
   function weeklyCard(item,date) {
     const frequency=cadence(item,date);
-    const label=isEvent(item)?(frequency==='weekly'?'Weekly event':item.endDate&&item.endDate!==item.date?'Multi-day event':'Special event'):
-      frequency==='weekly'?'Weekly class':'Class by date';
     const f=providers.get(item.facilitatorId);
     const duration=item.endDate&&item.endDate!==item.date?'Until '+formatDate(item.endDate):'';
     const where=item.location===f?.name ? f.region : f&&item.location.startsWith(f.name+', ')?item.location.slice(f.name.length+2):item.location;
     const time=item.time?esc(item.time):'Starts';
-    const end=item.time&&item.endTime?'until '+esc(item.endTime):duration||'WITA';
-    return `<article class="slot agenda-card" data-cadence="${isEvent(item)?'event':frequency}"><div class="agenda-time">${time}<small>${esc(end)}</small></div><div class="agenda-card-copy"><div class="session-label"><span class="agenda-kind">${esc(item.type)}</span><span class="cadence">${label}</span></div><h3><a href="${esc(detailUrl(item,date))}">${esc(item.title)}</a></h3><div class="where">${providerLink(item)}<span>${esc(where)}</span></div></div><a class="slot-link" href="${esc(detailUrl(item,date))}" aria-label="Details for ${esc(item.title)} at ${esc(item.location)}">Details →</a></article>`;
+    const end=[item.time&&item.endTime?'until '+item.endTime:'',duration].filter(Boolean).join(' · ')||'WITA';
+    return `<article class="slot agenda-card" data-cadence="${isEvent(item)?'event':frequency}"><div class="agenda-time">${time}<small>${esc(end)}</small></div><div class="agenda-card-copy"><h3><a href="${esc(detailUrl(item,date))}">${esc(item.title)}</a></h3><div class="where">${providerLink(item)}<span>${esc(where)}</span></div></div><a class="slot-link" href="${esc(detailUrl(item,date))}" aria-label="Details for ${esc(item.title)} at ${esc(item.location)}">Details →</a></article>`;
   }
   function eventCard(item, now) {
     const f = providers.get(item.facilitatorId);
     const started = item.date < now.date || (item.date === now.date && item.time && item.time <= now.time);
     const date = formatDate(item.date)+(item.endDate && item.endDate !== item.date ? ' – '+formatDate(item.endDate) : '');
-    return `<article class="agenda-card dated-card">${f?.image?.startsWith('/assets/') ? `<img class="agenda-event-image" src="${esc(f.image)}" alt="${esc(f.name)}" width="240" height="180" loading="lazy" />` : `<div class="date-tile"><b>${item.date.slice(8)}</b>${formatDate(item.date).split(' ')[1]}</div>`}<div class="agenda-card-copy"><div class="agenda-event-meta"><span class="agenda-kind">${esc(item.type)}</span>${started ? '<span class="agenda-ongoing">In progress</span>' : ''}</div><p class="agenda-event-date">${date}</p><h3><a href="${esc(detailUrl(item))}">${esc(item.title)}</a></h3>${providerLink(item)}<p class="agenda-location">${esc(item.location)}${item.time ? ' · '+esc(item.time)+(item.endTime ? '–'+esc(item.endTime) : '')+' WITA' : ''}</p>${item.summary?'<p>'+esc(item.summary)+'</p>':''}${source(item)}</div></article>`;
+    return `<article class="agenda-card dated-card">${f?.image?.startsWith('/assets/') ? `<img class="agenda-event-image" src="${esc(f.image)}" alt="${esc(f.name)}" width="240" height="180" loading="lazy" />` : `<div class="date-tile"><b>${item.date.slice(8)}</b>${formatDate(item.date).split(' ')[1]}</div>`}<div class="agenda-card-copy"><div class="agenda-event-meta"><span class="agenda-kind">${esc(item.type)}</span>${started ? '<span class="agenda-ongoing">In progress</span>' : ''}</div><p class="agenda-event-date">${date}</p><h3><a href="${esc(detailUrl(item))}">${esc(item.title)}</a></h3>${providerLink(item)}<p class="agenda-location">${esc(item.location)}${item.time ? ' · '+esc(item.time)+(item.endTime ? '–'+esc(item.endTime) : '')+' WITA' : ''}</p>${source(item)}</div></article>`;
   }
   function studioMatches(item) {
     const f = providers.get(item.facilitatorId);
@@ -252,7 +250,7 @@
     for(const button of document.querySelectorAll('[data-cadence-filter]')){
       button.setAttribute('aria-pressed',String(kind===button.dataset.cadenceFilter));
     }
-    const selectedWeek=week.map(g=>({...g,items:g.items.filter(item=>!kind||(isEvent(item)?'event':cadence(item,g.date))===kind)}));
+    const selectedWeek=week.map(g=>({...g,items:g.items.filter(item=>!kind||(isEvent(item)?'event':'class')===kind)}));
     const groups=selectedWeek.filter(g=>g.items.length && (day==='all'||day===dateOptions[1+g.offset][0]));
     const slots=groups.reduce((sum,g)=>sum+g.items.length,0);
     const studios=kind?[]:data.schedules.filter(studioMatches);
