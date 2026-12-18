@@ -2807,56 +2807,6 @@
     }
   },
   {
-    "id": 39,
-    "name": "The Lombok Lodge",
-    "slug": "the-lombok-lodge-medana",
-    "url": "/facilitators/the-lombok-lodge-medana/",
-    "logoText": "LL",
-    "region": "Medana Bay",
-    "area": "north",
-    "location": "Jl. Pantai Medana, Sigar Penjalin, North Lombok",
-    "lat": -8.36111,
-    "lng": 116.12333,
-    "description": "Private yoga and spa treatments by Medana Bay in North Lombok.",
-    "profileLead": "Private yoga and spa treatments by Medana Bay in North Lombok.",
-    "about": "The Lombok Lodge offers individual yoga sessions and treatments at Frangipani Spa. Contact the reservations team to combine a session with your stay or to arrange a longer programme.",
-    "overview": "The Lombok Lodge offers individual yoga sessions and treatments at Frangipani Spa. Contact the reservations team to combine a session with your stay or to arrange a longer programme.",
-    "availabilityNote": "Confirm the property, meeting point and whether a visit is possible without an overnight stay.",
-    "categories": [
-      "Yoga",
-      "Massage"
-    ],
-    "offerings": [
-      "Private yoga",
-      "Frangipani Spa",
-      "Individual sessions"
-    ],
-    "links": {
-      "website": "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
-      "booking": "",
-      "instagram": "",
-      "facebook": "",
-      "whatsapp": "",
-      "email": "reservation@thelomboklodge.com",
-      "map": "https://www.google.com/maps/search/?api=1&query=The+Lombok+Lodge+Jl.+Pantai+Medana%2C+Sigar+Penjalin%2C+North+Lombok+Indonesia"
-    },
-    "website": "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
-    "actionLabel": "Explore private wellness",
-    "publicationStatus": "published",
-    "image": "",
-    "gallery": [],
-    "profileTemplate": "source-v1",
-    "review": {
-      "checkedAt": "2026-12-17",
-      "status": "public_sources_checked",
-      "confirmedByProvider": false,
-      "sources": [
-        "https://www.thelomboklodge.com/luxury-spa-wellness-lombok/",
-        "https://www.thelomboklodge.com/contact/"
-      ]
-    }
-  },
-  {
     "id": 40,
     "name": "Shri Sanctuary",
     "slug": "shri-sanctuary-lombok",
