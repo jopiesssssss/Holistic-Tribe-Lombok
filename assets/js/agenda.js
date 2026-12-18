@@ -74,7 +74,7 @@
       .replace('Flowers & Fire Seaside Yoga,','Flowers & Fire Seaside,')
       .replace('H2O Yoga & Meditation,','H2O,').replace(', Kuta Lombok',', Kuta').replace(', ',' · ');
     const title=(item.time?item.time+' · ':'')+item.title;
-    return '*'+title+'*\n'+place+'\n'+(isEvent(item)?'✨ ':'')+'_'+label+duration+'_\n'+site+'/e/'+shareCode(item,date);
+    return '*'+title+'*\n'+place+'\n'+(label==='Class by date'?'':(isEvent(item)?'✨ ':'')+'_'+label+duration+'_\n')+site+'/e/'+shareCode(item,date);
   }
   function daySections(group){
     const date=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(group.date+'T12:00:00Z'));
