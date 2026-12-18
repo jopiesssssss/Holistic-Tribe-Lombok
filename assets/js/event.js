@@ -75,7 +75,7 @@
   const f=window.HTL_DATA.facilitators.find(x=>x.id===item.facilitatorId&&x.publicationStatus==='published');
   const now=logic.localNow(), end=item.endDate||date, multi=end>date;
   const frequency=logic.cadence(item,date);
-  const label=logic.activityLabel(item,date);
+  const label=item.type;
   const ended=end<now.date || end===now.date&&item.endTime&&now.time>=item.endTime;
   const underway=!ended&&(date<now.date||date===now.date&&item.time&&item.time<=now.time);
   const days=Math.round((Date.parse(end)-Date.parse(date))/86400000)+1;
@@ -103,7 +103,67 @@
     29:'Reserve a mat before travelling to Torok Beach, especially if you’re staying elsewhere.'
   };
   const specific=(item.facilitatorId===28&&item.title==='Community Reformer')||item.facilitatorId===19||(item.facilitatorId===8&&item.location.includes('Seaside'));
-  const about=item.summary||(specific&&intro[item.title])||notes[item.facilitatorId]||'Confirm the session details with the host before travelling.';
+  const ola=item.facilitatorId===19 && ['Morning Flow','Spicy Vinyasa','Yin Yang Yoga','Mat Pilates'].includes(item.title);
+  const zoraClass=item.facilitatorId===18&&!item.date&&item.type==='Yoga'&&item.location.startsWith('Zora Yoga');
+  const anema=item.id==='anema-morning-yoga';
+  const beach=item.title==='Public Yoga by the Sea';
+  const summary=item.summary||'';
+  const price=item.price || (ola?'IDR 130,000 per class · IDR 100,000 for overnight guests, Indonesians and KITAS holders':zoraClass?'IDR 150,000 drop-in':anema?'US$25 per person per hour':summary.match(/IDR [\d,]+/)?.[0]);
+  const level=item.level || (beach||(zoraClass&&['Hatha Yoga','Morning Yoga','Slow Flow'].includes(item.title))||item.title==='All Level Reformer'?'All levels':item.title==='Beginner Yoga'?'Beginner':'');
+  const descriptions={
+    'Yin Yang Yoga':'Move through an active sequence before settling into slower, longer holds. The two parts give you time to explore both movement and stillness.',
+    'Mat Pilates':'Work on core strength and stability with controlled movements on the mat.',
+    'Hatha Yoga':'Hatha classes typically combine individual postures with attention to the breath. The pace varies by teacher.',
+    'Reformer Flow':'In this Pilates class, a moving carriage and adjustable springs provide resistance as you move between exercises.',
+    'Beginner Yoga':'Explore foundational yoga poses and how to coordinate movement with your breathing.',
+    'Vinyasa Yoga':'Vinyasa connects poses in a flowing sequence, using the breath to set the rhythm.'
+  };
+  const clean=summary.replace('A mat, towel, water and fresh juice are included. ','').replace('The rate is US$25 per person per hour. ','').replace('Zora lists IDR 250,000. ','').replace('A mat is included in the IDR 50,000 fee.','A mat is included.');
+  const styles=[
+    [/yin yang/i,'Yin Yang classes usually pair an active flow with quieter, sustained poses.'],
+    [/yin\b/i,'Yin yoga typically uses supported poses held for several minutes. Expect a slower pace than a flow class.'],
+    [/slow flow/i,'Slow flow links postures at an unhurried pace, with time to explore each transition.'],
+    [/vinyasa/i,'Vinyasa links movement to breath. Expect a sequence of poses that varies with the teacher.'],
+    [/ashtanga/i,'Ashtanga follows a structured sequence of postures. Ask the teacher which part of the series is suitable for you.'],
+    [/hatha/i,descriptions['Hatha Yoga']],
+    [/reformer/i,descriptions['Reformer Flow']],
+    [/mat pilates|pilates mat/i,descriptions['Mat Pilates']],
+    [/sound bath/i,'A sound bath is a listening practice. You usually rest while the facilitator plays resonant instruments.'],
+    [/aqua yoga/i,'Aqua yoga takes familiar yoga movements into the water, using buoyancy for support.'],
+    [/ecstatic dance/i,'Ecstatic dance invites you to move freely to music without following set choreography.'],
+    [/acro yoga/i,'Acro yoga explores balance and communication through partner poses. Ask the studio whether you need to bring a partner.']
+  ];
+  const about=item.description||clean||(specific&&intro[item.title])||descriptions[item.title]||styles.find(([re])=>re.test(item.title))?.[1]||'';
+  const note=(!summary&&notes[item.facilitatorId])||(!about?'Confirm availability and the meeting point with the facilitator before travelling.':'');
+  const mins=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+  const duration=item.time&&item.endTime?mins(item.endTime)-mins(item.time):0;
+  const facts=[['Duration',duration>0?duration+' min'+(multi?' per session':''):item.duration],['Price',price],['Experience',level],['What to bring',item.bring||(zoraClass?'Comfortable clothes':'')],['Included',zoraClass?'Mat, props and drinking water':anema?'Mat, towel, water and fresh juice':'']];
+  const practical=facts.filter(([,v])=>v).map(([k,v])=>'<div style="margin:12px 0"><dt class="event-kicker">'+k+'</dt><dd style="margin:3px 0">'+esc(v)+'</dd></div>').join('');
+  function calendar(){
+    const stamp=d=>d.replaceAll('-','');
+    const utc=d=>d.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+    const timed=(d,t)=>utc(new Date(d+'T'+t+':00+08:00'));
+    const safe=v=>String(v).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/([,;])/g,'\\$1');
+    const url=location.origin+logic.detailUrl(item,date);
+    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Holistic Tribe Lombok//Agenda//EN','BEGIN:VEVENT','UID:'+logic.shareCode(item,date)+'@holistictribelombok.com','DTSTAMP:'+utc(new Date())];
+    if(item.time&&!multi){
+      lines.push('DTSTART:'+timed(date,item.time));
+      if(duration>0)lines.push('DTEND:'+timed(date,item.endTime));
+    }else{
+      lines.push('DTSTART;VALUE=DATE:'+stamp(date),'DTEND;VALUE=DATE:'+stamp(new Date(Date.parse(end)+86400000).toISOString().slice(0,10)));
+    }
+    lines.push('SUMMARY:'+safe(item.title),'LOCATION:'+safe(item.location),'DESCRIPTION:'+safe((item.time?time(item)+' · ':'')+url),'URL:'+url,'END:VEVENT','END:VCALENDAR');
+    const fold=line=>{
+      let n=0,out='';
+      for(const c of line){
+        const bytes=new TextEncoder().encode(c).length;
+        if(n+bytes>75){out+='\r\n ';n=1}
+        out+=c;n+=bytes;
+      }
+      return out;
+    };
+    return 'data:text/calendar;charset=utf-8,'+encodeURIComponent(lines.map(fold).join('\r\n')+'\r\n');
+  }
   const upcoming=otherDates(data,item,date,now);
   const external=(url,text,cls='event-external')=>'<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(text)+' ↗</a>';
   const booking=ended?'Check current availability':item.date?'Programme & booking':'Timetable & booking';
@@ -111,7 +171,7 @@
   const when=multi?days+' days'+(item.time?' · '+time(item):''):time(item)||'Confirm the time with the host';
   target.innerHTML=`
     <header class="event-banner ${logic.isEvent(item)?'event-special':''}">
-      <div class="event-labels"><span>${esc(label)}</span>${!logic.isEvent(item)?esc(item.type):''}${ended?'<strong>Past date</strong>':underway?'<strong>Started</strong>':''}</div>
+      <div class="event-labels"><span>${esc(label)}</span>${ended?'<strong>Past date</strong>':underway?'<strong>Started</strong>':''}</div>
       <h1>${esc(item.title)}</h1>
       <p>${f?'With <a href="'+esc(f.url)+'">'+esc(f.name)+'</a> · ':''}${esc(item.location.split(', ').at(-1))}</p>
     </header>
@@ -121,8 +181,12 @@
       ${external(item.link,booking,'island-button')}
     </div>
     <div class="event-columns">
-      <section class="event-info"><h2>${item.summary?(item.type==='Yoga'?'About this class':'About this '+item.type.toLowerCase()):'Before you go'}</h2>
-      <p>${esc(about)}</p>
+      <section class="event-info"><h2>${about?'About this '+(logic.isEvent(item)?'event':'class'):'Before you go'}</h2>
+      ${about?'<p>'+esc(about)+'</p>':''}
+      ${practical?'<dl>'+practical+'</dl>':''}
+      ${note?'<p>'+esc(note)+'</p>':''}
+      ${!ended?'<p><a class="event-external" download="holistic-tribe-'+date+'.ics" href="'+calendar()+'">Add to calendar ↓</a></p>':''}
+      ${anema&&!ended?external('https://wa.me/628113896669?text='+encodeURIComponent('Hi Anema, can I reserve a place for '+item.title+' on '+fmt(date)+'?'),'Contact Anema on WhatsApp'):''}
       ${repeat?'<p class="repeat-note">'+esc(repeat)+'</p>':''}
       ${f?`<div class="event-host"><span class="event-kicker">Facilitator</span><h3>${esc(f.name)}</h3>
       <div><a href="${esc(f.url)}" class="host-profile">View Holistic Tribe profile →</a>${external(f.website||item.link,'Official website')}</div></div>`:''}
