@@ -3494,8 +3494,17 @@ window.HTL_DATA = {
       "website": "https://www.sudamalaresorts.com/experience/senggigi-wellness/",
       "actionLabel": "See Sudajiva treatments",
       "publicationStatus": "published",
-      "image": "",
-      "gallery": [],
+      "image": "/assets/images/sudamala-senggigi/garden-entrance.jpg",
+      "gallery": [
+        "/assets/images/sudamala-senggigi/garden-entrance.jpg",
+        "/assets/images/sudamala-senggigi/treatment-room.jpg",
+        "/assets/images/sudamala-senggigi/shell-massage.jpg",
+        "/assets/images/sudamala-senggigi/spa-chair.jpg",
+        "/assets/images/sudamala-senggigi/foot-bath.jpg",
+        "/assets/images/sudamala-senggigi/compresses.jpg",
+        "/assets/images/sudamala-senggigi/singing-bowl.jpg"
+      ],
+      "photoCredit": "Sudamala Resorts",
       "profileTemplate": "source-v1",
       "review": {
         "checkedAt": "2026-12-17",
