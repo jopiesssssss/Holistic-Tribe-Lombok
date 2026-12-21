@@ -1652,7 +1652,8 @@ window.HTL_DATA = {
         "instagram": "",
         "facebook": "",
         "whatsapp": "https://wa.me/6282145354865",
-        "email": "info@rascalskutalombok.com",
+        "email": "",
+        "contact": "https://www.rascalskutalombok.com/contactus",
         "map": "https://maps.app.goo.gl/idEfqW1QkLkqF8qL9"
       },
       "publicationStatus": "published",
@@ -2300,7 +2301,7 @@ window.HTL_DATA = {
         "instagram": "",
         "facebook": "",
         "whatsapp": "https://wa.me/6282342533377",
-        "email": "info@namahastudio.com",
+        "email": "",
         "map": "https://www.google.com/maps/search/?api=1&query=Namaha+Yoga+%26+Pilates+by+Indra+Jl.+Ayodya+Gading+No.+3%2C+Pagesangan+Timur%2C+Mataram%2C+Lombok+Indonesia"
       },
       "website": "https://namahayogapilates.com/",
