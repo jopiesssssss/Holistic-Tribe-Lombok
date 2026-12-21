@@ -3435,7 +3435,7 @@ window.HTL_DATA = {
         "instagram": "https://www.instagram.com/sevensecretslombok/",
         "facebook": "",
         "whatsapp": "https://wa.me/6281237532662",
-        "email": "spa@sevensecretsresorts.com",
+        "email": "reservations@sevensecretsresorts.com",
         "phone": "+6281237532662",
         "map": "https://www.google.com/maps/search/?api=1&query=Seven+Secrets+Resort+Lombok%2C+Jl.+Raya+Pemenang+KM+10%2C+Malaka%2C+Pemenang%2C+North+Lombok+83352%2C+Indonesia"
       },
@@ -3451,7 +3451,7 @@ window.HTL_DATA = {
         "confirmedByProvider": false,
         "sources": [
           "https://sevensecretsresorts.com/spa",
-          "https://www.sevensecretsresorts.com/m/contact",
+          "https://www.sevensecretsresorts.com/contact-us",
           "https://www.google.com/maps/search/?api=1&query=Seven+Secrets+Resort+Lombok%2C+Jl.+Raya+Pemenang+KM+10%2C+Malaka%2C+Pemenang%2C+North+Lombok+83352%2C+Indonesia"
         ]
       }
