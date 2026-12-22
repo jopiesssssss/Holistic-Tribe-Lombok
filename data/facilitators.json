@@ -3399,18 +3399,18 @@
     "location": "Jl. Raya Pemenang KM 10, Malaka, Pemenang, North Lombok 83352",
     "lat": -8.4280233,
     "lng": 116.0476837,
-    "description": "Seven Secrets combines aromatic foot rituals, massage and body wraps on the northwest coast.",
-    "profileLead": "Seven Secrets combines aromatic foot rituals, massage and body wraps on the northwest coast.",
-    "about": "The Aloe Avocado ritual starts with rosella tea and an aromatic foot treatment. The therapist then applies an avocado and aloe body mask, wraps the body and finishes the visit with ginger tea.",
-    "overview": "The Aloe Avocado ritual starts with rosella tea and an aromatic foot treatment. The therapist then applies an avocado and aloe body mask, wraps the body and finishes the visit with ginger tea. The spa is open from 10:00 to 22:00. Contact the spa directly to choose a treatment and duration. The resort also offers a separate menu for younger guests with its own age and supervision requirements.",
-    "availabilityNote": "Advance booking is recommended. Ask the spa whether your chosen treatment is available without an overnight stay.",
+    "description": "Secret Spa at Seven Secrets Resort welcomes day visitors for massages, facials and body treatments at Nipah Bay.",
+    "profileLead": "Secret Spa at Seven Secrets Resort welcomes day visitors for massages, facials and body treatments at Nipah Bay.",
+    "about": "Secret Spa welcomes you with butterfly pea flower tea. The 45-minute Avocado and Aloe Vera Body Mask includes a foot wash. The 60-minute Facial + Face Massage uses Cleopatra’s Rose Facial Mask by Sensatia and does not include a foot wash.",
+    "overview": "Secret Spa welcomes you with butterfly pea flower tea. The 45-minute Avocado and Aloe Vera Body Mask includes a foot wash. The 60-minute Facial + Face Massage uses Cleopatra’s Rose Facial Mask by Sensatia and does not include a foot wash. Secret Spa is open from 09:00 to 18:00. Choose a back and shoulder massage (45 minutes), traditional Sasak or full body aromatherapy massage (60 minutes), acupressure (75 minutes) or stone massage (90 minutes).",
+    "availabilityNote": "The spa is open to the public. You can book a treatment without staying at the resort. Contact the spa in advance to reserve a time.",
     "categories": [
       "Massage"
     ],
     "offerings": [
       "Spa rituals",
-      "Body wraps",
-      "Foot rituals",
+      "Body masks",
+      "Facials",
       "Massage"
     ],
     "links": {
@@ -3430,9 +3430,9 @@
     "gallery": [],
     "profileTemplate": "source-v1",
     "review": {
-      "checkedAt": "2026-12-17",
-      "status": "public_sources_checked",
-      "confirmedByProvider": false,
+      "checkedAt": "2026-12-22",
+      "status": "provider_confirmed",
+      "confirmedByProvider": true,
       "sources": [
         "https://sevensecretsresorts.com/spa",
         "https://www.sevensecretsresorts.com/contact-us",
