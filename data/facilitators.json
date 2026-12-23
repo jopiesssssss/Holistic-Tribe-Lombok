@@ -4128,5 +4128,61 @@
         "https://www.hotelsekitar.com/hotel/2571899"
       ]
     }
+  },
+  {
+    "id": 65,
+    "name": "Nestra Lombok",
+    "slug": "nestra-lombok-kuta",
+    "url": "/facilitators/nestra-lombok-kuta/",
+    "logoText": "NL",
+    "region": "Kuta Lombok",
+    "area": "kuta",
+    "location": "Jl. Pariwisata Pantai Kuta, Kuta, Pujut, Central Lombok 83573",
+    "lat": -8.8906998,
+    "lng": 116.2781199,
+    "description": "A free community space in Kuta where Indonesian women practise English, learn digital skills and make time for movement and breathing.",
+    "profileLead": "A free community space in Kuta where Indonesian women practise English, learn digital skills and make time for movement and breathing.",
+    "about": "At Nestra, a woman who has just written her first CV can sit down with a friend and help her write one too. That exchange is at the heart of this community space in Kuta. Women come to practise speaking English, try out digital tools and AI, or put together a job application.",
+    "overview": "At Nestra, a woman who has just written her first CV can sit down with a friend and help her write one too. That exchange is at the heart of this community space in Kuta. Women come to practise speaking English, try out digital tools and AI, or put together a job application. There is also time to move, breathe and make something by hand. If you’re joining for the first time, ask the team which activities are running this week and what to bring.",
+    "availabilityNote": "The free programme is for Indonesian women. Visitors and potential partners can contact the team to arrange a visit or offer a skill.",
+    "categories": [
+      "Community",
+      "Movement"
+    ],
+    "offerings": [
+      "Movement and breathing",
+      "English conversation",
+      "Digital skills and AI",
+      "CV support",
+      "Creative activities",
+      "Peer mentoring"
+    ],
+    "links": {
+      "website": "https://www.nestracenter.com/nestra-lombok",
+      "booking": "",
+      "instagram": "https://www.instagram.com/nestra.lombok/",
+      "facebook": "",
+      "whatsapp": "",
+      "email": "info@nestracenter.com",
+      "phone": "",
+      "map": "https://maps.google.com/?cid=14935989683780405980"
+    },
+    "website": "https://www.nestracenter.com/nestra-lombok",
+    "actionLabel": "Explore Nestra Lombok",
+    "publicationStatus": "published",
+    "contentSubmitted": true,
+    "image": "",
+    "gallery": [],
+    "profileTemplate": "source-v1",
+    "review": {
+      "checkedAt": "2026-12-23",
+      "status": "public_sources_checked",
+      "confirmedByProvider": false,
+      "sources": [
+        "https://www.nestracenter.com/nestra-lombok",
+        "https://maps.google.com/?cid=14935989683780405980",
+        "https://lombokweekly.com/nestra"
+      ]
+    }
   }
 ]
