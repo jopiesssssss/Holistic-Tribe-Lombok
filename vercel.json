@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -13,7 +13,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -24,7 +24,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -35,7 +35,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -46,7 +46,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -57,7 +57,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -68,7 +68,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -79,7 +79,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -90,7 +90,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -101,7 +101,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -112,7 +112,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -123,7 +123,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -134,7 +134,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -145,7 +145,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -156,7 +156,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -167,7 +167,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -178,7 +178,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -189,7 +189,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -200,7 +200,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -211,7 +211,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -222,7 +222,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -233,7 +233,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -244,7 +244,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -255,7 +255,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -266,7 +266,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -277,7 +277,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -288,7 +288,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -299,7 +299,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -310,7 +310,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -321,7 +321,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -332,7 +332,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -343,7 +343,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -354,7 +354,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -365,7 +365,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -376,7 +376,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -387,7 +387,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -398,7 +398,7 @@
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -409,7 +409,7 @@
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -420,7 +420,7 @@
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -431,7 +431,7 @@
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/",
       "statusCode": 301,
       "has": [
         {
@@ -442,2737 +442,2737 @@
     },
     {
       "source": "/",
-      "destination": "https://holistictribe.net/lombok/",
+      "destination": "https://holistictribe.org/lombok/",
       "statusCode": 301
     },
     {
       "source": "/about",
-      "destination": "https://holistictribe.net/lombok/guide/about/",
+      "destination": "https://holistictribe.org/lombok/guide/about/",
       "statusCode": 301
     },
     {
       "source": "/about.html",
-      "destination": "https://holistictribe.net/lombok/guide/about/",
+      "destination": "https://holistictribe.org/lombok/guide/about/",
       "statusCode": 301
     },
     {
       "source": "/about/",
-      "destination": "https://holistictribe.net/lombok/guide/about/",
+      "destination": "https://holistictribe.org/lombok/guide/about/",
       "statusCode": 301
     },
     {
       "source": "/about/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/about/",
+      "destination": "https://holistictribe.org/lombok/guide/about/",
       "statusCode": 301
     },
     {
       "source": "/agenda",
-      "destination": "https://holistictribe.net/lombok/#calendar",
+      "destination": "https://holistictribe.org/lombok/#calendar",
       "statusCode": 301
     },
     {
       "source": "/agenda.html",
-      "destination": "https://holistictribe.net/lombok/#calendar",
+      "destination": "https://holistictribe.org/lombok/#calendar",
       "statusCode": 301
     },
     {
       "source": "/agenda/",
-      "destination": "https://holistictribe.net/lombok/#calendar",
+      "destination": "https://holistictribe.org/lombok/#calendar",
       "statusCode": 301
     },
     {
       "source": "/agenda/event",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/",
       "statusCode": 301
     },
     {
       "source": "/agenda/event.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/",
       "statusCode": 301
     },
     {
       "source": "/agenda/event/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/",
       "statusCode": 301
     },
     {
       "source": "/agenda/event/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/",
       "statusCode": 301
     },
     {
       "source": "/agenda/index.html",
-      "destination": "https://holistictribe.net/lombok/#calendar",
+      "destination": "https://holistictribe.org/lombok/#calendar",
       "statusCode": 301
     },
     {
       "source": "/assets/images/brand/holistic-tribe-lotus.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/brand/holistic-tribe-lotus.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/brand/holistic-tribe-lotus.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/brand/holistic-tribe-wordmark.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/brand/holistic-tribe-wordmark.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/brand/holistic-tribe-wordmark.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/brand/island-rosette.svg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/brand/island-rosette.svg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/brand/island-rosette.svg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-01.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-01.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-01.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-02.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-02.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-02.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-03.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-03.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-03.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-04.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-04.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-04.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-05.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-05.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-05.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-06.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-06.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-06.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-07.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-07.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-07.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-08.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-08.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-08.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-09.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-09.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-09.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-10.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-10.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-10.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-11.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-11.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-11.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-12.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-12.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-12.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-13.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-13.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-13.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-14.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-14.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-14.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-15.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-15.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-15.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/flowers-and-fire/flowers-fire-16.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/flowers-and-fire/flowers-fire-16.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/flowers-and-fire/flowers-fire-16.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/general/holistic-tribe-lombok-hero-refined.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/general/holistic-tribe-lombok-hero-refined.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/general/holistic-tribe-lombok-hero-refined.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/general/holistic-tribe-lombok-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/general/holistic-tribe-lombok-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/general/holistic-tribe-lombok-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-aerial-bumbang-bay.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-aerial-bumbang-bay.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-aerial-bumbang-bay.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-beach-house-ocean-view.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-beach-house-ocean-view.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-beach-house-ocean-view.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-beach-walk.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-beach-walk.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-beach-walk.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-beachfront-dining.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-beachfront-dining.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-beachfront-dining.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-botanicals-oils.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-botanicals-oils.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-botanicals-oils.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-coastal-cliffs.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-coastal-cliffs.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-coastal-cliffs.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-cooking-atelier.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-cooking-atelier.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-cooking-atelier.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-fire-cooking.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-fire-cooking.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-fire-cooking.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-reception-library.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-reception-library.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-reception-library.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-restaurant-interior.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-restaurant-interior.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-restaurant-interior.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-river-pool-aerial.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-river-pool-aerial.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-river-pool-aerial.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-river-pool-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-river-pool-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-river-pool-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-sand-therapy-beach.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-sand-therapy-beach.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-sand-therapy-beach.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-sand-therapy-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-sand-therapy-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-sand-therapy-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-spa-pavilion.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-spa-pavilion.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-spa-pavilion.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-spa-quiet-room.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-spa-quiet-room.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-spa-quiet-room.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-spa-ritual.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-spa-ritual.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-spa-ritual.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-spa-treatment-garden.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-spa-treatment-garden.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-spa-treatment-garden.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-villa-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-villa-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-villa-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-villas-from-above.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-villas-from-above.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-villas-from-above.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-wellness-bodywork.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-wellness-bodywork.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-wellness-bodywork.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-wellness-face-ritual.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-wellness-face-ritual.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-wellness-face-ritual.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-wellness-massage.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-wellness-massage.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-wellness-massage.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/kuara-wellness-therapy.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/kuara-wellness-therapy.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/kuara-wellness-therapy.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-aerial-bumbang-bay.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-aerial-bumbang-bay.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-aerial-bumbang-bay.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-beach-house-ocean-view.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beach-house-ocean-view.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beach-house-ocean-view.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-beach-walk.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beach-walk.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beach-walk.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-beachfront-dining.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beachfront-dining.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-beachfront-dining.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-botanicals-oils.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-botanicals-oils.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-botanicals-oils.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-coastal-cliffs.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-coastal-cliffs.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-coastal-cliffs.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-cooking-atelier.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-cooking-atelier.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-cooking-atelier.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-fire-cooking.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-fire-cooking.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-fire-cooking.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-reception-library.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-reception-library.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-reception-library.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-restaurant-interior.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-restaurant-interior.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-restaurant-interior.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-river-pool-aerial.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-river-pool-aerial.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-river-pool-aerial.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-river-pool-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-river-pool-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-river-pool-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-beach.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-beach.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-beach.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-sand-therapy-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-spa-pavilion.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-pavilion.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-pavilion.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-spa-quiet-room.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-quiet-room.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-quiet-room.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-spa-ritual.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-ritual.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-ritual.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-spa-treatment-garden.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-treatment-garden.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-spa-treatment-garden.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-villa-detail.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-villa-detail.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-villa-detail.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-villas-from-above.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-villas-from-above.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-villas-from-above.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-wellness-bodywork.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-bodywork.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-bodywork.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-wellness-face-ritual.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-face-ritual.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-face-ritual.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-wellness-massage.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-massage.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-massage.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/gallery/thumbs/kuara-wellness-therapy.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-therapy.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/gallery/thumbs/kuara-wellness-therapy.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/kuara-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/kuara-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/kuara-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/kuara/kuara-logo.png",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/kuara/kuara-logo.png",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/kuara/kuara-logo.png",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/breathwork-energy.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/breathwork-energy.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/breathwork-energy.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/breathwork-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/breathwork-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/breathwork-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/breathwork-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/breathwork-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/breathwork-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/breathwork-session.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/breathwork-session.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/breathwork-session.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/massage-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/massage-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/massage-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/meditation-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/meditation-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/meditation-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/reiki-energy.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/reiki-energy.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/reiki-energy.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/reiki-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/reiki-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/reiki-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/reiki-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/reiki-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/reiki-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/reiki-treatment.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/reiki-treatment.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/reiki-treatment.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/retreats-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/retreats-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/retreats-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/sound-healing-bowls.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/sound-healing-bowls.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/sound-healing-bowls.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/sound-healing-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/sound-healing-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/sound-healing-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/sound-healing-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/sound-healing-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/sound-healing-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/sound-healing-space.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/sound-healing-space.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/sound-healing-space.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/practices/yoga-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/practices/yoga-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/practices/yoga-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/ashtari-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/ashtari-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/ashtari-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/breathwork-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/breathwork-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/breathwork-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/flowers-fire-01.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/flowers-fire-01.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/flowers-fire-01.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/gili-yoga-gili-trawangan.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/gili-yoga-gili-trawangan.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/gili-yoga-gili-trawangan.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/glaze-house-of-wellness-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/glaze-house-of-wellness-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/glaze-house-of-wellness-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/ikara-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/ikara-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/ikara-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/kuara-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/kuara-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/kuara-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/mana-yoga-retreat-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/mana-yoga-retreat-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/mana-yoga-retreat-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/massage-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/massage-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/massage-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/meditation-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/meditation-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/meditation-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/ola-ola-yoga-selong-belanak.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/ola-ola-yoga-selong-belanak.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/ola-ola-yoga-selong-belanak.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/puri-mas-spa-wellness-senggigi.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/puri-mas-spa-wellness-senggigi.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/puri-mas-spa-wellness-senggigi.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/rascals-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/rascals-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/rascals-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/reiki-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/reiki-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/reiki-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/retreats-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/retreats-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/retreats-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/senja-wellness-selong-selo.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/senja-wellness-selong-selo.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/senja-wellness-selong-selo.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/seri-resort-spa-retreat-space-gili-meno.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/seri-resort-spa-retreat-space-gili-meno.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/seri-resort-spa-retreat-space-gili-meno.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/shanti-yoga-lombok-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/shanti-yoga-lombok-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/shanti-yoga-lombok-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/slow-spa-and-yoga-gili-air.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/slow-spa-and-yoga-gili-air.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/slow-spa-and-yoga-gili-air.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/sound-healing-mandala-v2.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/sound-healing-mandala-v2.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/sound-healing-mandala-v2.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/sunset-beach-yoga-beach-hut-flowers.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/sunset-beach-yoga-beach-hut-flowers.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/sunset-beach-yoga-beach-hut-flowers.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/xanadu-surf-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/xanadu-surf-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/xanadu-surf-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/xeno-fit-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/xeno-fit-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/xeno-fit-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/yoga-mandala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/yoga-mandala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/yoga-mandala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/previews/zora-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/previews/zora-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/previews/zora-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/ashtari-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/ashtari-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/ashtari-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/cocoon-healing-hut-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/cocoon-healing-hut-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/cocoon-healing-hut-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/gili-yoga-gili-trawangan.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/gili-yoga-gili-trawangan.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/gili-yoga-gili-trawangan.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/glaze-house-of-wellness-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/glaze-house-of-wellness-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/glaze-house-of-wellness-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/h2o-yoga-and-meditation-gili-air.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/h2o-yoga-and-meditation-gili-air.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/h2o-yoga-and-meditation-gili-air.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/ikara-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/ikara-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/ikara-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/ingeborg-leonoor-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/ingeborg-leonoor-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/ingeborg-leonoor-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/mana-yoga-retreat-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/mana-yoga-retreat-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/mana-yoga-retreat-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/maomeno-yoga-resort-gili-meno.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/maomeno-yoga-resort-gili-meno.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/maomeno-yoga-resort-gili-meno.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/my-spa-lombok-kuta-mandalika.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/my-spa-lombok-kuta-mandalika.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/my-spa-lombok-kuta-mandalika.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/ola-ola-yoga-selong-belanak.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/ola-ola-yoga-selong-belanak.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/ola-ola-yoga-selong-belanak.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/puri-mas-spa-wellness-senggigi.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/puri-mas-spa-wellness-senggigi.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/puri-mas-spa-wellness-senggigi.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/rascals-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/rascals-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/rascals-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/senja-wellness-selong-selo.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/senja-wellness-selong-selo.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/senja-wellness-selong-selo.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/seri-resort-spa-retreat-space-gili-meno.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/seri-resort-spa-retreat-space-gili-meno.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/seri-resort-spa-retreat-space-gili-meno.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/shanti-yoga-lombok-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/shanti-yoga-lombok-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/shanti-yoga-lombok-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/slow-spa-and-yoga-gili-air.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/slow-spa-and-yoga-gili-air.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/slow-spa-and-yoga-gili-air.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/xanadu-surf-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/xanadu-surf-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/xanadu-surf-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/xeno-fit-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/xeno-fit-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/xeno-fit-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/providers/zora-yoga-kuta-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/providers/zora-yoga-kuta-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/providers/zora-yoga-kuta-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/social/breathwork-og.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/social/breathwork-og.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/social/breathwork-og.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/social/reiki-og.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/social/reiki-og.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/social/reiki-og.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/social/sound-healing-og.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/social/sound-healing-og.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/social/sound-healing-og.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/compresses.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/compresses.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/compresses.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/foot-bath.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/foot-bath.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/foot-bath.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/garden-entrance.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/garden-entrance.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/garden-entrance.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/shell-massage.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/shell-massage.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/shell-massage.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/singing-bowl.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/singing-bowl.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/singing-bowl.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/spa-chair.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/spa-chair.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/spa-chair.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sudamala-senggigi/treatment-room.jpg",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sudamala-senggigi/treatment-room.jpg",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sudamala-senggigi/treatment-room.jpg",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-beach-hut-flowers.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-beach-hut-flowers.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-beach-hut-flowers.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-ocean.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-ocean.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-ocean.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-shala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-shala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-flyhigh-shala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-gate.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-gate.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-gate.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-ocean-pavilion.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-ocean-pavilion.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-ocean-pavilion.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-pavilion-flowers.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-pavilion-flowers.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-pavilion-flowers.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/sunset-beach-yoga-sign.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-sign.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/sunset-beach-yoga-sign.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-beach-hut-flowers.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-beach-hut-flowers.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-beach-hut-flowers.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-ocean.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-ocean.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-ocean.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-shala.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-shala.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-flyhigh-shala.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-gate.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-gate.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-gate.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-ocean-pavilion.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-ocean-pavilion.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-ocean-pavilion.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-pavilion-flowers.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-pavilion-flowers.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-pavilion-flowers.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-sign.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-sign.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/sunset-beach-yoga/thumbs/sunset-beach-yoga-sign.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/after-bali-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/after-bali-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/after-bali-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/after-bali-secondary.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/after-bali-secondary.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/after-bali-secondary.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/bali-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/bali-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/bali-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/bali-secondary.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/bali-secondary.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/bali-secondary.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/tetebatu-hero.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/tetebatu-hero.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/tetebatu-hero.webp",
       "statusCode": 301
     },
     {
       "source": "/assets/images/travel-guides/tetebatu-secondary.webp",
-      "destination": "https://holistictribe.net/lombok/guide/assets/images/travel-guides/tetebatu-secondary.webp",
+      "destination": "https://holistictribe.org/lombok/guide/assets/images/travel-guides/tetebatu-secondary.webp",
       "statusCode": 301
     },
     {
       "source": "/contact",
-      "destination": "https://holistictribe.net/lombok/guide/contact/",
+      "destination": "https://holistictribe.org/lombok/guide/contact/",
       "statusCode": 301
     },
     {
       "source": "/contact.html",
-      "destination": "https://holistictribe.net/lombok/guide/contact/",
+      "destination": "https://holistictribe.org/lombok/guide/contact/",
       "statusCode": 301
     },
     {
       "source": "/contact/",
-      "destination": "https://holistictribe.net/lombok/guide/contact/",
+      "destination": "https://holistictribe.org/lombok/guide/contact/",
       "statusCode": 301
     },
     {
       "source": "/contact/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/contact/",
+      "destination": "https://holistictribe.org/lombok/guide/contact/",
       "statusCode": 301
     },
     {
       "source": "/e/:code",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/?code=:code",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/?code=:code",
       "statusCode": 301
     },
     {
       "source": "/e/:code/",
-      "destination": "https://holistictribe.net/lombok/guide/agenda/event/?code=:code",
+      "destination": "https://holistictribe.org/lombok/guide/agenda/event/?code=:code",
       "statusCode": 301
     },
     {
       "source": "/explore",
-      "destination": "https://holistictribe.net/lombok/guide/explore/",
+      "destination": "https://holistictribe.org/lombok/guide/explore/",
       "statusCode": 301
     },
     {
       "source": "/explore.html",
-      "destination": "https://holistictribe.net/lombok/guide/explore/",
+      "destination": "https://holistictribe.org/lombok/guide/explore/",
       "statusCode": 301
     },
     {
       "source": "/explore/",
-      "destination": "https://holistictribe.net/lombok/guide/explore/",
+      "destination": "https://holistictribe.org/lombok/guide/explore/",
       "statusCode": 301
     },
     {
       "source": "/explore/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/explore/",
+      "destination": "https://holistictribe.org/lombok/guide/explore/",
       "statusCode": 301
     },
     {
       "source": "/facilitators",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/amber-lombok-torok-beach",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/amber-lombok-torok-beach/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/amber-lombok-torok-beach/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/amber-lombok-torok-beach.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/amber-lombok-torok-beach/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/amber-lombok-torok-beach/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/amber-lombok-torok-beach/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/amber-lombok-torok-beach/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/amber-lombok-torok-beach/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/amber-lombok-torok-beach/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/amber-lombok-torok-beach/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/amber-lombok-torok-beach/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/anema-resort-gili-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/anema-resort-gili-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/anema-resort-gili-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/anema-resort-gili-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/anema-resort-gili-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/anema-resort-gili-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/anema-resort-gili-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/anema-resort-gili-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/anema-resort-gili-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/anema-resort-gili-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/anema-resort-gili-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/anema-resort-gili-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ashtari-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ashtari-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ashtari-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ashtari-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ashtari-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/chi-in-harmony-senggigi-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/chi-in-harmony-senggigi-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/chi-in-harmony-senggigi-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/chi-in-harmony-senggigi-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/chi-in-harmony-senggigi-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocoon-healing-hut-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocoon-healing-hut-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocoon-healing-hut-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocoon-healing-hut-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocoon-healing-hut-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocotinos-sekotong",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocotinos-sekotong/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocotinos-sekotong/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocotinos-sekotong.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocotinos-sekotong/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocotinos-sekotong/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocotinos-sekotong/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocotinos-sekotong/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocotinos-sekotong/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/cocotinos-sekotong/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/cocotinos-sekotong/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/cocotinos-sekotong/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ekas-surf-resort",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ekas-surf-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ekas-surf-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ekas-surf-resort.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ekas-surf-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ekas-surf-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ekas-surf-resort/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ekas-surf-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ekas-surf-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ekas-surf-resort/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ekas-surf-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ekas-surf-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/flowers-and-fire-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/flowers-and-fire-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/flowers-and-fire-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/flowers-and-fire-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/flowers-and-fire-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/flowers-and-fire-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/flowers-and-fire-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/flowers-and-fire-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/flowers-and-fire-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/flowers-and-fire-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/flowers-and-fire-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/flowers-and-fire-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-asahan-eco-lodge",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-asahan-eco-lodge/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-asahan-eco-lodge/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-asahan-eco-lodge.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-asahan-eco-lodge/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-asahan-eco-lodge/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-asahan-eco-lodge/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-asahan-eco-lodge/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-asahan-eco-lodge/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-asahan-eco-lodge/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-asahan-eco-lodge/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-asahan-eco-lodge/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-yoga-gili-trawangan",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-yoga-gili-trawangan.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-yoga-gili-trawangan/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/gili-yoga-gili-trawangan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/gili-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/glaze-house-of-wellness-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/glaze-house-of-wellness-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/glaze-house-of-wellness-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/glaze-house-of-wellness-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/glaze-house-of-wellness-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/h2o-yoga-and-meditation-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/h2o-yoga-and-meditation-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/h2o-yoga-and-meditation-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/h2o-yoga-and-meditation-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/h2o-yoga-and-meditation-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/hening-swarga-hotel-tugu-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/hening-swarga-hotel-tugu-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/hening-swarga-hotel-tugu-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/hening-swarga-hotel-tugu-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/hening-swarga-hotel-tugu-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/holiday-resort-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/holiday-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/holiday-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/holiday-resort-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/holiday-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/holiday-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/holiday-resort-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/holiday-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/holiday-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/holiday-resort-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/holiday-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/holiday-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ikara-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ikara-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ikara-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ikara-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ikara-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ingeborg-leonoor-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ingeborg-leonoor-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ingeborg-leonoor-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ingeborg-leonoor-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ingeborg-leonoor-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jeeva-klui-resort",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jeeva-klui-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jeeva-klui-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jeeva-klui-resort.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jeeva-klui-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jeeva-klui-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jeeva-klui-resort/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jeeva-klui-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jeeva-klui-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jeeva-klui-resort/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jeeva-klui-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jeeva-klui-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jivana-resort-kuta",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jivana-resort-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jivana-resort-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jivana-resort-kuta.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jivana-resort-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jivana-resort-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jivana-resort-kuta/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jivana-resort-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jivana-resort-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/jivana-resort-kuta/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/jivana-resort-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/jivana-resort-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kalandara-resort-mangsit",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kalandara-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kalandara-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kalandara-resort-mangsit.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kalandara-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kalandara-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kalandara-resort-mangsit/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kalandara-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kalandara-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kalandara-resort-mangsit/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kalandara-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kalandara-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/katamaran-resort-mangsit",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/katamaran-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/katamaran-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/katamaran-resort-mangsit.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/katamaran-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/katamaran-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/katamaran-resort-mangsit/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/katamaran-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/katamaran-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/katamaran-resort-mangsit/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/katamaran-resort-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/katamaran-resort-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-lombok-south-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-lombok-south-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-lombok-south-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-lombok-south-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-resort-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-resort-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-resort-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/kuara-resort-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/kuara-lombok-south-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/kuara-lombok-south-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/mana-yoga-retreat-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/mana-yoga-retreat-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/mana-yoga-retreat-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/mana-yoga-retreat-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/mana-yoga-retreat-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maomeno-yoga-resort-gili-meno",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maomeno-yoga-resort-gili-meno.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maomeno-yoga-resort-gili-meno/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maomeno-yoga-resort-gili-meno/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maomeno-yoga-resort-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maru-reformer-pilates-kuta",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maru-reformer-pilates-kuta.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maru-reformer-pilates-kuta/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/maru-reformer-pilates-kuta/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/maru-reformer-pilates-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/munay-temple-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/munay-temple-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/munay-temple-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/munay-temple-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/munay-temple-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/munay-temple-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/munay-temple-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/munay-temple-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/munay-temple-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/munay-temple-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/munay-temple-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/munay-temple-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/my-spa-lombok-kuta-mandalika",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/my-spa-lombok-kuta-mandalika.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/my-spa-lombok-kuta-mandalika/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/my-spa-lombok-kuta-mandalika/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/my-spa-lombok-kuta-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/namaha-yoga-pilates-mataram",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/namaha-yoga-pilates-mataram.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/namaha-yoga-pilates-mataram/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/namaha-yoga-pilates-mataram/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/namaha-yoga-pilates-mataram/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/nestra-lombok-kuta",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/nestra-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/nestra-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/nestra-lombok-kuta.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/nestra-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/nestra-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/nestra-lombok-kuta/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/nestra-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/nestra-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/nestra-lombok-kuta/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/nestra-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/nestra-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/novotel-lombok-mandalika",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/novotel-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/novotel-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/novotel-lombok-mandalika.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/novotel-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/novotel-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/novotel-lombok-mandalika/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/novotel-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/novotel-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/novotel-lombok-mandalika/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/novotel-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/novotel-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oberoi-beach-resort-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oberoi-beach-resort-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oberoi-beach-resort-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oberoi-beach-resort-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oberoi-beach-resort-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ola-ola-yoga-selong-belanak",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ola-ola-yoga-selong-belanak.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ola-ola-yoga-selong-belanak/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/ola-ola-yoga-selong-belanak/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/ola-ola-yoga-selong-belanak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oniro-sacred-wellness-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oniro-sacred-wellness-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oniro-sacred-wellness-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/oniro-sacred-wellness-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/oniro-sacred-wellness-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/origin-lombok-kuta",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/origin-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/origin-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/origin-lombok-kuta.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/origin-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/origin-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/origin-lombok-kuta/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/origin-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/origin-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/origin-lombok-kuta/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/origin-lombok-kuta/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/origin-lombok-kuta/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/pullman-lombok-mandalika",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/pullman-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/pullman-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/pullman-lombok-mandalika.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/pullman-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/pullman-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/pullman-lombok-mandalika/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/pullman-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/pullman-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/pullman-lombok-mandalika/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/pullman-lombok-mandalika/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/pullman-lombok-mandalika/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/puri-mas-spa-wellness-senggigi",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/puri-mas-spa-wellness-senggigi.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/puri-mas-spa-wellness-senggigi/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/puri-mas-spa-wellness-senggigi/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/puri-mas-spa-wellness-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/qunci-villas-mangsit",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/qunci-villas-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/qunci-villas-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/qunci-villas-mangsit.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/qunci-villas-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/qunci-villas-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/qunci-villas-mangsit/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/qunci-villas-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/qunci-villas-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/qunci-villas-mangsit/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/qunci-villas-mangsit/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/qunci-villas-mangsit/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/rascals-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/rascals-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/rascals-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/rascals-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/rascals-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/roots-surf-yoga-gerupuk",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/roots-surf-yoga-gerupuk.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/roots-surf-yoga-gerupuk/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/roots-surf-yoga-gerupuk/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/roots-surf-yoga-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/royal-avila-malimbu",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/royal-avila-malimbu/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/royal-avila-malimbu/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/royal-avila-malimbu.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/royal-avila-malimbu/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/royal-avila-malimbu/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/royal-avila-malimbu/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/royal-avila-malimbu/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/royal-avila-malimbu/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/royal-avila-malimbu/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/royal-avila-malimbu/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/royal-avila-malimbu/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/segara-lombok-serangan",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/segara-lombok-serangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/segara-lombok-serangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/segara-lombok-serangan.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/segara-lombok-serangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/segara-lombok-serangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/segara-lombok-serangan/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/segara-lombok-serangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/segara-lombok-serangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/segara-lombok-serangan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/segara-lombok-serangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/segara-lombok-serangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sempiak-seaside-resort",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sempiak-seaside-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sempiak-seaside-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sempiak-seaside-resort.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sempiak-seaside-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sempiak-seaside-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sempiak-seaside-resort/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sempiak-seaside-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sempiak-seaside-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sempiak-seaside-resort/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sempiak-seaside-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sempiak-seaside-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/senja-wellness-selong-selo",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/senja-wellness-selong-selo/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/senja-wellness-selong-selo/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/senja-wellness-selong-selo.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/senja-wellness-selong-selo/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/senja-wellness-selong-selo/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/senja-wellness-selong-selo/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/senja-wellness-selong-selo/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/senja-wellness-selong-selo/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/senja-wellness-selong-selo/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/senja-wellness-selong-selo/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/senja-wellness-selong-selo/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seri-resort-spa-retreat-space-gili-meno",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seri-resort-spa-retreat-space-gili-meno.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seri-resort-spa-retreat-space-gili-meno/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seri-resort-spa-retreat-space-gili-meno/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seri-resort-spa-retreat-space-gili-meno/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seven-secrets-resort-nipah",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seven-secrets-resort-nipah/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seven-secrets-resort-nipah/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seven-secrets-resort-nipah.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seven-secrets-resort-nipah/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seven-secrets-resort-nipah/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seven-secrets-resort-nipah/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seven-secrets-resort-nipah/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seven-secrets-resort-nipah/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/seven-secrets-resort-nipah/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/seven-secrets-resort-nipah/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/seven-secrets-resort-nipah/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shanti-yoga-lombok-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shanti-yoga-lombok-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shanti-yoga-lombok-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shanti-yoga-lombok-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shanti-yoga-lombok-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sheraton-senggigi-beach-resort",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sheraton-senggigi-beach-resort.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sheraton-senggigi-beach-resort/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sheraton-senggigi-beach-resort/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sheraton-senggigi-beach-resort/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shri-sanctuary-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shri-sanctuary-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shri-sanctuary-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shri-sanctuary-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shri-sanctuary-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shri-sanctuary-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shri-sanctuary-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shri-sanctuary-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shri-sanctuary-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/shri-sanctuary-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/shri-sanctuary-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/shri-sanctuary-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/slow-spa-and-yoga-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/slow-spa-and-yoga-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/slow-spa-and-yoga-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/slow-spa-and-yoga-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/slow-spa-and-yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soma-house-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/soma-house-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/soma-house-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soma-house-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/soma-house-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/soma-house-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soma-house-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/soma-house-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/soma-house-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soma-house-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/soma-house-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/soma-house-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/somewhere-lombok-are-guling",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/somewhere-lombok-are-guling/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/somewhere-lombok-are-guling/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/somewhere-lombok-are-guling.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/somewhere-lombok-are-guling/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/somewhere-lombok-are-guling/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/somewhere-lombok-are-guling/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/somewhere-lombok-are-guling/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/somewhere-lombok-are-guling/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/somewhere-lombok-are-guling/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/somewhere-lombok-are-guling/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/somewhere-lombok-are-guling/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soraya-yoga-wellness-center-gili-trawangan",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soraya-yoga-wellness-center-gili-trawangan.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soraya-yoga-wellness-center-gili-trawangan/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/soraya-yoga-wellness-center-gili-trawangan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sudamala-senggigi",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sudamala-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sudamala-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sudamala-senggigi.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sudamala-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sudamala-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sudamala-senggigi/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sudamala-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sudamala-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sudamala-senggigi/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sudamala-senggigi/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sudamala-senggigi/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sunset-beach-yoga-gili-trawangan",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sunset-beach-yoga-gili-trawangan.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sunset-beach-yoga-gili-trawangan/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/sunset-beach-yoga-gili-trawangan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/sunset-beach-yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/surf-camp-lombok-gerupuk",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/surf-camp-lombok-gerupuk.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/surf-camp-lombok-gerupuk/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/surf-camp-lombok-gerupuk/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/surf-camp-lombok-gerupuk/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tampah-hills-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tampah-hills-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tampah-hills-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tampah-hills-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tampah-hills-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tampah-hills-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tampah-hills-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tampah-hills-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tampah-hills-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tampah-hills-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tampah-hills-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tampah-hills-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tetebatu-retreats-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tetebatu-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tetebatu-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tetebatu-retreats-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tetebatu-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tetebatu-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tetebatu-retreats-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tetebatu-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tetebatu-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tetebatu-retreats-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tetebatu-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tetebatu-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-lombok-lodge-medana",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-lombok-lodge-medana.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-lombok-lodge-medana/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-lombok-lodge-medana/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-sira-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/the-sira-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/the-sira-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-sira-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/the-sira-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/the-sira-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-sira-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/the-sira-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/the-sira-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/the-sira-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/the-sira-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/the-sira-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/thrive-holistic-healing-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/thrive-holistic-healing-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/thrive-holistic-healing-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/thrive-holistic-healing-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/thrive-holistic-healing-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tunak-resort-gunung-tunak",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tunak-resort-gunung-tunak.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tunak-resort-gunung-tunak/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/tunak-resort-gunung-tunak/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/tunak-resort-gunung-tunak/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/vayam-boutique-resort-gili-asahan",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/vayam-boutique-resort-gili-asahan.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/vayam-boutique-resort-gili-asahan/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/vayam-boutique-resort-gili-asahan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/vayam-boutique-resort-gili-asahan/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xanadu-surf-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xanadu-surf-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xanadu-surf-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xanadu-surf-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xanadu-surf-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xeno-fit-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xeno-fit-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xeno-fit-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xeno-fit-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xeno-fit-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xhale-retreat-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xhale-retreat-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xhale-retreat-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xhale-retreat-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xhale-retreat-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xhale-retreat-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xhale-retreat-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xhale-retreat-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xhale-retreat-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/xhale-retreat-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/xhale-retreat-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/xhale-retreat-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/zora-yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/zora-yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/zora-yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/facilitators/zora-yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/facilitators/zora-yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/breathwork",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/breathwork/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/breathwork/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/breathwork.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/breathwork/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/breathwork/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/breathwork/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/breathwork/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/breathwork/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/breathwork/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/breathwork/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/breathwork/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/massage",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/massage/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/massage/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/massage.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/massage/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/massage/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/massage/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/massage/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/massage/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/massage/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/massage/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/massage/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/meditation",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/meditation/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/meditation/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/meditation.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/meditation/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/meditation/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/meditation/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/meditation/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/meditation/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/meditation/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/meditation/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/meditation/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/reiki",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/reiki/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/reiki/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/reiki.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/reiki/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/reiki/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/reiki/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/reiki/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/reiki/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/reiki/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/reiki/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/reiki/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/retreats",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/retreats/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/retreats/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/retreats.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/retreats/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/retreats/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/retreats/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/retreats/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/retreats/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/retreats/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/retreats/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/retreats/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/sound-healing",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/sound-healing/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/sound-healing/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/sound-healing.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/sound-healing/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/sound-healing/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/sound-healing/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/sound-healing/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/sound-healing/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/sound-healing/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/sound-healing/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/sound-healing/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/yoga",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/yoga/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/yoga/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/yoga.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/yoga/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/yoga/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/yoga/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/yoga/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/yoga/",
       "statusCode": 301
     },
     {
       "source": "/holistic-practices/yoga/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-practices/yoga/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-practices/yoga/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/bali-or-lombok-yoga-wellness",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/bali-or-lombok-yoga-wellness.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/bali-or-lombok-yoga-wellness/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/bali-or-lombok-yoga-wellness/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/best-holistic-things-to-do-in-lombok-after-bali/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
       "statusCode": 301
     },
     {
       "source": "/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
+      "destination": "https://holistictribe.org/lombok/guide/holistic-travel-guides/tetebatu-lombok-nature-meditation-slow-travel/",
       "statusCode": 301
     },
     {
       "source": "/index.html",
-      "destination": "https://holistictribe.net/lombok/",
+      "destination": "https://holistictribe.org/lombok/",
       "statusCode": 301
     },
     {
       "source": "/massage-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/massage-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/massage-lombok/",
       "statusCode": 301
     },
     {
       "source": "/massage-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/massage-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/massage-lombok/",
       "statusCode": 301
     },
     {
       "source": "/massage-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/massage-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/massage-lombok/",
       "statusCode": 301
     },
     {
       "source": "/massage-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/massage-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/massage-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sitemap.xml",
-      "destination": "https://holistictribe.net/sitemap.xml",
+      "destination": "https://holistictribe.org/sitemap.xml",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-lombok/",
       "statusCode": 301
     },
     {
       "source": "/sound-healing-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/sound-healing-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/sound-healing-lombok/",
       "statusCode": 301
     },
     {
       "source": "/whatsapp",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/",
       "statusCode": 301
     },
     {
       "source": "/whatsapp.html",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/channel.css",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/channel.css",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/channel.css",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/good-morning-lombok.webp",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/good-morning-lombok.webp",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/good-morning-lombok.webp",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/holistic-tribe-lombok-qr.png",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/holistic-tribe-lombok-qr.png",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/holistic-tribe-lombok-qr.png",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/",
       "statusCode": 301
     },
     {
       "source": "/whatsapp/sample.js",
-      "destination": "https://holistictribe.net/lombok/guide/whatsapp/sample.js",
+      "destination": "https://holistictribe.org/lombok/guide/whatsapp/sample.js",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-air",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-air.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-air/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-air/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-air/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-air/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-trawangan",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-trawangan.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-trawangan/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/yoga-gili-trawangan/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-gili-trawangan/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-gili-trawangan/",
       "statusCode": 301
     },
     {
       "source": "/yoga-kuta-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-kuta-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-kuta-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-kuta-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-kuta-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-kuta-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-retreats-lombok",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-retreats-lombok.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-retreats-lombok/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-retreats-lombok/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-retreats-lombok/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-retreats-lombok/",
       "statusCode": 301
     },
     {
       "source": "/yoga-wellness-gili-islands",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-wellness-gili-islands/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-wellness-gili-islands/",
       "statusCode": 301
     },
     {
       "source": "/yoga-wellness-gili-islands.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-wellness-gili-islands/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-wellness-gili-islands/",
       "statusCode": 301
     },
     {
       "source": "/yoga-wellness-gili-islands/",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-wellness-gili-islands/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-wellness-gili-islands/",
       "statusCode": 301
     },
     {
       "source": "/yoga-wellness-gili-islands/index.html",
-      "destination": "https://holistictribe.net/lombok/guide/yoga-wellness-gili-islands/",
+      "destination": "https://holistictribe.org/lombok/guide/yoga-wellness-gili-islands/",
       "statusCode": 301
     }
   ],
